@@ -4,9 +4,9 @@
   "station_id": 20,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "source": "https://www.radioutopia.org.es/parrilla-2026/",
-  "notes": "Generado automáticamente desde https://www.radioutopia.org.es/parrilla-2026/ (snapshot 2026-11-28); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.radioutopia.org.es/parrilla-2026/ (snapshot 2026-11-29); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -116,10 +116,6 @@
     },
     "la-linterna-de-diogenes": {
       "title": "La Linterna de Diógenes",
-      "category": "directo"
-    },
-    "profesor-chiflado": {
-      "title": "Profesor Chiflado",
       "category": "directo"
     },
     "especiales-radionovelas-y-teatro-leido": {
@@ -375,12 +371,6 @@
           "start": "08:00",
           "end": "10:00",
           "show_id": "la-linterna-de-diogenes",
-          "live": false
-        },
-        {
-          "start": "13:30",
-          "end": "14:30",
-          "show_id": "profesor-chiflado",
           "live": false
         },
         {
