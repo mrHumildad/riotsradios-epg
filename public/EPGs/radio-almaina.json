@@ -4,9 +4,9 @@
   "station_id": 23,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "source": "https://radioalmaina.org/programacion/",
-  "notes": "Generado automáticamente desde https://radioalmaina.org/programacion/ (snapshot 2026-11-29); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://radioalmaina.org/programacion/ (snapshot 2026-11-30); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -981,7 +981,7 @@
         {
           "start": "14:00",
           "end": "15:00",
-          "show_id": "la-linterna-de-diogenes",
+          "show_id": "musica",
           "live": false
         },
         {
@@ -993,7 +993,7 @@
         {
           "start": "16:00",
           "end": "17:00",
-          "show_id": "talento-malgastado",
+          "show_id": "la-linterna-de-diogenes",
           "live": false
         },
         {

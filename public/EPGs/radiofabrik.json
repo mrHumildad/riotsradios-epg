@@ -4,9 +4,9 @@
   "station_id": 8,
   "schedule_type": "weekly",
   "timezone": "Europe/Vienna",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "source": "https://radiofabrik.at/programm/sendungen/",
-  "notes": "Generado automáticamente desde https://radiofabrik.at/programm/sendungen/ (snapshot 2026-11-29); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://radiofabrik.at/programm/sendungen/ (snapshot 2026-11-30); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -22,12 +22,16 @@
     }
   },
   "shows": {
+    "playlistbattle": {
+      "title": "Playlistbattle",
+      "category": "directo"
+    },
     "nachtschiene": {
       "title": "Nachtschiene",
       "category": "directo"
     },
-    "radiofabrik-von": {
-      "title": "Radiofabrik von",
+    "fruhstucksradio-fruh-aufstehen-mit-markus-dorn": {
+      "title": "Frühstücksradio. Früh aufstehen mit Markus Dorn.",
       "category": "directo"
     },
     "fruhschicht": {
@@ -38,54 +42,32 @@
       "title": "stepping to the a.m.",
       "category": "directo"
     },
-    "playlistbattle": {
-      "title": "Playlistbattle",
+    "schulradiotag": {
+      "title": "Schulradiotag",
       "category": "directo"
     },
-    "die-sportschau-mit-markus-dorn": {
-      "title": "Die Sportschau. Mit Markus Dorn..",
+    "radio-hamraz-persische-literatur-in-farsi": {
+      "title": "Radio Hamraz. Persische Literatur in Farsi.",
       "category": "directo"
     },
-    "die-sonntagsmelodie-evergreens-und-raritaten-aus-einem-gro-e": {
-      "title": "Die Sonntagsmelodie. Evergreens und Raritäten aus einem großen Schellack und LP-Archiv mit Edith Schiller.",
+    "radio-hamraz-das-magazin-fur-farsisprachige-mit-esmaeil-neda": {
+      "title": "Radio Hamraz. Das Magazin für Farsisprachige mit Esmaeil Nedaei.",
       "category": "directo"
     },
-    "senden-benden-bizden-von-dir-von-mir-von-uns": {
-      "title": "Senden Benden Bizden … Von dir, von mir, von uns …",
-      "category": "directo"
-    },
-    "groovy-afternoon": {
-      "title": "Groovy Afternoon",
-      "category": "directo"
-    },
-    "what-s-next-diskussion-musik-unvorhersehbar": {
-      "title": "What's Next - Diskussion? Musik? Unvorhersehbar.",
-      "category": "directo"
-    },
-    "artarium-das-etwas-andere-kunnstbiotop-mit-norbert-k-hund-ch": {
-      "title": "Artarium. Das etwas andere KUNNSTbiotop mit Norbert K. Hund & Christopher Schmall.",
-      "category": "directo"
-    },
-    "panoptikum-bildung-ubernahme-von-radio-agora-karnten": {
-      "title": "Panoptikum Bildung. Übernahme von Radio Agora, Kärnten",
+    "tuning-up-die-musicbox-mit-reflekto-h-ren-eine-musiksendung-": {
+      "title": "Tuning Up – die Musicbox mit Reflekto(h)ren. Eine Musiksendung mit Diskussionsbedarf und Ausflügen ins Hörfeld.",
       "category": "directo"
     }
   },
   "days": [
     {
-      "day": "sunday",
-      "label": "Domingo",
+      "day": "monday",
+      "label": "Lunes",
       "programs": [
         {
           "start": "00:00",
-          "end": "01:00",
-          "show_id": "nachtschiene",
-          "live": false
-        },
-        {
-          "start": "01:00",
           "end": "01:06",
-          "show_id": "radiofabrik-von",
+          "show_id": "playlistbattle",
           "live": false
         },
         {
@@ -97,85 +79,49 @@
         {
           "start": "06:06",
           "end": "07:06",
-          "show_id": "fruhschicht",
+          "show_id": "fruhstucksradio-fruh-aufstehen-mit-markus-dorn",
           "live": false
         },
         {
           "start": "07:06",
-          "end": "08:06",
+          "end": "08:00",
           "show_id": "fruhschicht",
           "live": false
         },
         {
-          "start": "08:06",
-          "end": "09:00",
+          "start": "08:00",
+          "end": "08:30",
           "show_id": "stepping-to-the-a-m",
           "live": false
         },
         {
-          "start": "09:00",
-          "end": "10:06",
-          "show_id": "stepping-to-the-a-m",
+          "start": "08:30",
+          "end": "17:00",
+          "show_id": "schulradiotag",
           "live": false
         },
         {
-          "start": "10:06",
-          "end": "10:36",
+          "start": "17:00",
+          "end": "18:00",
           "show_id": "playlistbattle",
           "live": false
         },
         {
-          "start": "10:36",
-          "end": "11:00",
-          "show_id": "stepping-to-the-a-m",
-          "live": false
-        },
-        {
-          "start": "11:00",
-          "end": "12:00",
-          "show_id": "die-sportschau-mit-markus-dorn",
-          "live": false
-        },
-        {
-          "start": "12:00",
-          "end": "14:06",
-          "show_id": "die-sonntagsmelodie-evergreens-und-raritaten-aus-einem-gro-e",
-          "live": false
-        },
-        {
-          "start": "14:06",
-          "end": "15:00",
-          "show_id": "senden-benden-bizden-von-dir-von-mir-von-uns",
-          "live": false
-        },
-        {
-          "start": "15:00",
-          "end": "16:00",
-          "show_id": "groovy-afternoon",
-          "live": false
-        },
-        {
-          "start": "16:00",
-          "end": "17:06",
-          "show_id": "what-s-next-diskussion-musik-unvorhersehbar",
-          "live": false
-        },
-        {
-          "start": "17:06",
-          "end": "18:00",
-          "show_id": "artarium-das-etwas-andere-kunnstbiotop-mit-norbert-k-hund-ch",
-          "live": false
-        },
-        {
           "start": "18:00",
+          "end": "18:30",
+          "show_id": "playlistbattle",
+          "live": false
+        },
+        {
+          "start": "18:30",
           "end": "19:06",
-          "show_id": "panoptikum-bildung-ubernahme-von-radio-agora-karnten",
+          "show_id": "radio-hamraz-persische-literatur-in-farsi",
           "live": false
         },
         {
           "start": "19:06",
           "end": "20:00",
-          "show_id": "playlistbattle",
+          "show_id": "radio-hamraz-das-magazin-fur-farsisprachige-mit-esmaeil-neda",
           "live": false
         },
         {
@@ -187,19 +133,13 @@
         {
           "start": "21:00",
           "end": "22:00",
-          "show_id": "playlistbattle",
+          "show_id": "tuning-up-die-musicbox-mit-reflekto-h-ren-eine-musiksendung-",
           "live": false
         },
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "playlistbattle",
-          "live": false
-        },
-        {
-          "start": "23:00",
-          "end": "24:00",
-          "show_id": "playlistbattle",
+          "show_id": "nachtschiene",
           "live": false
         }
       ]
