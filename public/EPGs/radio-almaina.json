@@ -4,9 +4,9 @@
   "station_id": 23,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "source": "https://radioalmaina.org/programacion/",
-  "notes": "Generado automáticamente desde https://radioalmaina.org/programacion/ (snapshot 2026-11-30); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://radioalmaina.org/programacion/ (snapshot 2026-12-01); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -26,16 +26,16 @@
       "title": "El Café de Silverio / Latinoamérica Rompe el Cerco",
       "category": "directo"
     },
+    "adolescencia-programada": {
+      "title": "Adolescencia Programada",
+      "category": "directo"
+    },
     "el-cuartelillo": {
       "title": "El Cuartelillo",
       "category": "directo"
     },
     "radio-hortigas-tofus-2-furious": {
       "title": "Radio Hortigas / Tofus 2 Furious",
-      "category": "directo"
-    },
-    "es-la-hora-del-rocanrol": {
-      "title": "Es la Hora del Rocanrol",
       "category": "directo"
     },
     "musica": {
@@ -166,8 +166,8 @@
       "title": "El Canto de la Tripulación",
       "category": "directo"
     },
-    "bano-de-oralidad": {
-      "title": "Baño de Oralidad",
+    "one-philosophy": {
+      "title": "One Philosophy?",
       "category": "directo"
     },
     "el-ultimo-guarino": {
@@ -206,8 +206,8 @@
       "title": "Desde Otras Islas / El Desenterrador",
       "category": "directo"
     },
-    "adolescencia-programada": {
-      "title": "Adolescencia Programada",
+    "taberna-carmela": {
+      "title": "Taberna Carmela",
       "category": "directo"
     },
     "el-gesto-mas-radical": {
@@ -234,10 +234,6 @@
       "title": "Díscola",
       "category": "directo"
     },
-    "taberna-carmela": {
-      "title": "Taberna Carmela",
-      "category": "directo"
-    },
     "epidemia-ultra": {
       "title": "Epidemia Ultra",
       "category": "directo"
@@ -250,8 +246,8 @@
       "title": "Sobrevolando Gaia",
       "category": "directo"
     },
-    "infoalmaina-20-30-22-30": {
-      "title": "InfoAlmaina (20:30- 22:30)",
+    "infoalmaina-directo-20-30-22-30": {
+      "title": "InfoAlmaina (Directo. 20:30- 22:30)",
       "category": "directo"
     },
     "hijos-del-agobio": {
@@ -338,10 +334,6 @@
       "title": "(11:30H - 13:00H) El Desgarramantas / Humanoides Asociados",
       "category": "directo"
     },
-    "the-motherhackers": {
-      "title": "The Motherhackers",
-      "category": "directo"
-    },
     "hardcuore": {
       "title": "HardCuore",
       "category": "directo"
@@ -402,10 +394,6 @@
       "title": "Tune Fi Tune",
       "category": "directo"
     },
-    "conversatorios-del-sahara-occidental-desde-grana": {
-      "title": "Conversatorios del Sáhara Occidental desde Graná",
-      "category": "directo"
-    },
     "menopausia-rebelde-lluvia-con-truenos": {
       "title": "Menopausia Rebelde / Lluvia con Truenos",
       "category": "directo"
@@ -429,19 +417,19 @@
         {
           "start": "01:00",
           "end": "02:00",
-          "show_id": "el-cuartelillo",
+          "show_id": "adolescencia-programada",
           "live": false
         },
         {
           "start": "02:00",
           "end": "03:00",
-          "show_id": "radio-hortigas-tofus-2-furious",
+          "show_id": "el-cuartelillo",
           "live": false
         },
         {
           "start": "03:00",
           "end": "04:00",
-          "show_id": "es-la-hora-del-rocanrol",
+          "show_id": "radio-hortigas-tofus-2-furious",
           "live": false
         },
         {
@@ -459,66 +447,72 @@
         {
           "start": "06:00",
           "end": "07:00",
-          "show_id": "el-salto-radio",
+          "show_id": "musica",
           "live": false
         },
         {
           "start": "07:00",
           "end": "08:00",
-          "show_id": "es-lo-que-hay",
+          "show_id": "el-salto-radio",
           "live": false
         },
         {
           "start": "08:00",
           "end": "09:00",
-          "show_id": "radio-coctelera",
+          "show_id": "es-lo-que-hay",
           "live": false
         },
         {
           "start": "09:00",
           "end": "10:00",
-          "show_id": "debates-de-actualidad",
+          "show_id": "radio-coctelera",
           "live": false
         },
         {
           "start": "10:00",
           "end": "11:00",
-          "show_id": "tiempo-de-jazz-musica-sin-fronteras",
+          "show_id": "debates-de-actualidad",
           "live": false
         },
         {
           "start": "11:00",
           "end": "12:00",
-          "show_id": "rutas-enemigas",
+          "show_id": "tiempo-de-jazz-musica-sin-fronteras",
           "live": false
         },
         {
           "start": "12:00",
           "end": "13:00",
-          "show_id": "la-linterna-de-diogenes",
+          "show_id": "rutas-enemigas",
           "live": false
         },
         {
           "start": "13:00",
           "end": "14:00",
-          "show_id": "podcast-mens-tr-ual",
+          "show_id": "la-linterna-de-diogenes",
           "live": false
         },
         {
           "start": "14:00",
           "end": "15:00",
-          "show_id": "se-calienta-la-ciudad",
+          "show_id": "podcast-mens-tr-ual",
           "live": false
         },
         {
           "start": "15:00",
           "end": "16:00",
-          "show_id": "hoy-desde-aqui",
+          "show_id": "se-calienta-la-ciudad",
           "live": false
         },
         {
           "start": "16:00",
           "end": "17:00",
+          "show_id": "hoy-desde-aqui",
+          "live": false
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
           "show_id": "musica-kasual",
           "live": false
         }
@@ -705,7 +699,7 @@
         {
           "start": "10:00",
           "end": "11:00",
-          "show_id": "bano-de-oralidad",
+          "show_id": "one-philosophy",
           "live": false
         },
         {
@@ -783,7 +777,7 @@
         {
           "start": "02:00",
           "end": "03:00",
-          "show_id": "adolescencia-programada",
+          "show_id": "taberna-carmela",
           "live": false
         },
         {
@@ -873,8 +867,8 @@
         {
           "start": "17:00",
           "end": "18:00",
-          "show_id": "infoalmaina-20-30-22-30",
-          "live": false
+          "show_id": "infoalmaina-directo-20-30-22-30",
+          "live": true
         },
         {
           "start": "18:00",
@@ -1089,7 +1083,7 @@
         {
           "start": "11:00",
           "end": "12:00",
-          "show_id": "the-motherhackers",
+          "show_id": "musica",
           "live": false
         },
         {
@@ -1125,7 +1119,7 @@
         {
           "start": "17:00",
           "end": "18:00",
-          "show_id": "bano-de-oralidad",
+          "show_id": "one-philosophy",
           "live": false
         },
         {
@@ -1245,7 +1239,7 @@
         {
           "start": "14:00",
           "end": "15:00",
-          "show_id": "conversatorios-del-sahara-occidental-desde-grana",
+          "show_id": "hijos-del-agobio",
           "live": false
         },
         {
