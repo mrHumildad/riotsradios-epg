@@ -4,9 +4,9 @@
   "station_id": 130,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-03",
   "source": "https://ecoleganes.org/2018/01/01/parrilla/",
-  "notes": "Generado automáticamente desde https://ecoleganes.org/2018/01/01/parrilla/ (snapshot 2026-12-01); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://ecoleganes.org/2018/01/01/parrilla/ (snapshot 2026-12-03); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -160,6 +160,10 @@
     },
     "coffee-break-iac": {
       "title": "Coffee Break – IAC",
+      "category": "directo"
+    },
+    "la-otra-cara-de-africa": {
+      "title": "La Otra cara de África,",
       "category": "directo"
     },
     "compartiendo": {
@@ -847,7 +851,7 @@
         {
           "start": "03:00",
           "end": "07:00",
-          "show_id": "musica",
+          "show_id": "la-otra-cara-de-africa",
           "live": false
         },
         {
