@@ -4,9 +4,9 @@
   "station_id": 8,
   "schedule_type": "weekly",
   "timezone": "Europe/Vienna",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "source": "https://radiofabrik.at/programm/sendungen/",
-  "notes": "Generado automáticamente desde https://radiofabrik.at/programm/sendungen/ (snapshot 2026-12-03); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://radiofabrik.at/programm/sendungen/ (snapshot 2026-12-04); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -22,8 +22,8 @@
     }
   },
   "shows": {
-    "horenswert-das-radiofabrik-album-der-woche-schnellertollerme": {
-      "title": "Hörenswert. Das Radiofabrik - Album der Woche: Schnellertollermeier - “Shadow Web”",
+    "metallic-underground-alle-arten-von-metal-mit-manfred-thanne": {
+      "title": "Metallic Underground. Alle Arten von Metal mit Manfred Thanner.",
       "category": "directo"
     },
     "nachtschiene": {
@@ -34,92 +34,96 @@
       "title": "Frühschicht",
       "category": "directo"
     },
-    "live-vom-fruhstuckstisch-radio-desayuno-aufwachradio-live-vo": {
-      "title": "Live vom Frühstückstisch - Radio Desayuno. Aufwachradio live vom heimischen Frühstückstisch.",
+    "stimmlagen-das-infomagazin-der-freien-radios-in-osterreich": {
+      "title": "Stimmlagen. Das Infomagazin der Freien Radios in Österreich",
       "category": "directo"
     },
-    "8-nach-8-das-ende-der-nacht-morgenmagazin-mit-robert-schromm": {
-      "title": "8 NACH 8 - DAS ENDE DER NACHT. Morgenmagazin mit Robert Schromm live aus dem Außenstudio Bad Reichenhall.",
+    "wos-sogga-freies-radio-pinzgau": {
+      "title": "Wos sogga? Freies Radio Pinzgau.",
       "category": "directo"
     },
-    "pflegestutzpunkt-die-sendereihe-uber-pflege-und-deren-zukunf": {
-      "title": "Pflegestützpunkt. Die Sendereihe über Pflege und deren Zukunft von Radio Helsinki (Graz).",
+    "radio-lebenshilfe-salzburg-menschen-mit-behinderung-am-wort": {
+      "title": "Radio Lebenshilfe Salzburg. Menschen mit Behinderung am Wort.",
       "category": "directo"
     },
     "stepping-to-the-a-m": {
       "title": "stepping to the a.m.",
       "category": "directo"
     },
-    "as-i-like-it-gute-musik-selten-gespielt-und-gehort": {
-      "title": "As I like it. Gute Musik, selten gespielt und gehört.",
+    "radio-hamraz-das-magazin-fur-farsisprachige-mit-esmaeil-neda": {
+      "title": "Radio Hamraz. Das Magazin für Farsisprachige mit Esmaeil Nedaei.",
+      "category": "directo"
+    },
+    "my-favourite-music-great-music-from-david-hubbles-private-co": {
+      "title": "My favourite Music. Great music from David Hubbles private collection.",
       "category": "directo"
     },
     "hi-noon": {
       "title": "Hi Noon",
       "category": "directo"
     },
-    "good-culture-bad-culture-a-twink-and-a-redhead-walk-into-a-m": {
-      "title": "Good Culture, Bad Culture: A Twink and a Redhead Walk into a Museum...",
+    "unerhort-das-magazin-offen-und-vielschichtig": {
+      "title": "unerhört! Das Magazin - offen und vielschichtig",
       "category": "directo"
     },
-    "global-sounds-spezial-musik-aus-aller-welt": {
-      "title": "Global Sounds Spezial. Musik aus aller Welt.",
+    "horenswert-das-radiofabrik-album-der-woche-jake-bugg-alamo": {
+      "title": "Hörenswert. Das Radiofabrik - Album der Woche: Jake Bugg - \"Alamo\"",
       "category": "directo"
     },
-    "die-stadt-im-blick-die-sendung-uber-baukultur-stadtplanung": {
-      "title": "Die Stadt im Blick. Die Sendung über Baukultur & Stadtplanung",
+    "groovy-afternoon": {
+      "title": "Groovy Afternoon",
       "category": "directo"
     },
-    "fair-play-infosendung-gewidmet-der-nachhaltigkeit-mit-chris-": {
-      "title": "Fair Play. Infosendung gewidmet der Nachhaltigkeit mit Chris Holzer.",
+    "bam-klug-isses-nicht-aber-geil": {
+      "title": "BÄM! - Klug isses nicht. Aber geil!",
       "category": "directo"
     },
-    "stimmlagen-das-infomagazin-der-freien-radios-in-osterreich": {
-      "title": "Stimmlagen. Das Infomagazin der Freien Radios in Österreich",
+    "stadtteilradio-itzling-elisabeth-vorstadt-bewohnerinnen-beri": {
+      "title": "Stadtteilradio Itzling/Elisabeth-Vorstadt. BewohnerInnen berichten aus ihren Stadtteilen.",
       "category": "directo"
     },
-    "was-mit-kultur-die-sendung-der-ig-kultur": {
-      "title": "Was mit Kultur. Die Sendung der IG-Kultur.",
+    "herbstgewitter-musik-fur-beide-ohren": {
+      "title": "Herbstgewitter. Musik für beide Ohren.",
       "category": "directo"
     },
-    "oida-eine-sendereihe-von-und-mit-den-neuen-alten": {
-      "title": "Oida. Eine Sendereihe von und mit den neuen Alten.",
+    "leuchtturm-orientierung-in-wissenschaft-und-technik": {
+      "title": "Leuchtturm. Orientierung in Wissenschaft und Technik.",
+      "category": "directo"
+    },
+    "so-der-wochenkommentar-fur-salzburg": {
+      "title": "so. Der Wochenkommentar für Salzburg",
       "category": "directo"
     },
     "playlistbattle": {
       "title": "Playlistbattle",
       "category": "directo"
     },
-    "lebensfragen-mit-system-tipps-tricks-und-tools-fur-eini-ins-": {
-      "title": "Lebensfragen mit System. Tipps, Tricks und Tools für eini ins Leben.",
+    "mei-gschicht-my-story": {
+      "title": "Mei Gschicht - My Story",
       "category": "directo"
     },
-    "the-sky-is-crying-blues-radio-eine-sendung-der-the-sky-is-cr": {
-      "title": "The Sky Is Crying Blues Radio. Eine Sendung der \"The Sky Is Crying Blues Society\" Salzburg.",
+    "das-plattenkarussell-songs-die-man-im-radio-noch-nicht-zu-ho": {
+      "title": "Das Plattenkarussell. Songs, die man im „Radio“ (noch) nicht zu hören bekommt.",
       "category": "directo"
     },
-    "wurscht-mit-anspruch-diskussionsformat-zu-nutzlosem-wissen-d": {
-      "title": "Wurscht! (mit Anspruch). Diskussionsformat zu nutzlosem Wissen, das nicht wurscht ist.",
+    "gro-artig-records-alternative-lieblingsmusik-mit-su-imhof-un": {
+      "title": "Großartig Records. Alternative Lieblingsmusik mit Su Imhof und Tom Karrer.",
       "category": "directo"
     },
-    "call-and-response-retro-tube-amp-sounds-and-acoustic-interlu": {
-      "title": "Call and Response. Retro tube amp sounds and acoustic interludes.",
-      "category": "directo"
-    },
-    "acme-nipp-on-air-alles-dreht-sich-um-japan": {
-      "title": "Acme.Nipp-on-Air. Alles dreht sich um Japan.",
+    "dream-on-the-soundtrack-of-my-life": {
+      "title": "Dream On. The Soundtrack of my Life.",
       "category": "directo"
     }
   },
   "days": [
     {
-      "day": "thursday",
-      "label": "Jueves",
+      "day": "friday",
+      "label": "Viernes",
       "programs": [
         {
           "start": "00:00",
           "end": "01:06",
-          "show_id": "horenswert-das-radiofabrik-album-der-woche-schnellertollerme",
+          "show_id": "metallic-underground-alle-arten-von-metal-mit-manfred-thanne",
           "live": false
         },
         {
@@ -130,96 +134,102 @@
         },
         {
           "start": "06:06",
-          "end": "07:06",
+          "end": "07:00",
           "show_id": "fruhschicht",
           "live": false
         },
         {
-          "start": "07:06",
-          "end": "07:36",
-          "show_id": "live-vom-fruhstuckstisch-radio-desayuno-aufwachradio-live-vo",
-          "live": true
-        },
-        {
-          "start": "07:36",
-          "end": "08:08",
-          "show_id": "fruhschicht",
+          "start": "07:00",
+          "end": "08:00",
+          "show_id": "stimmlagen-das-infomagazin-der-freien-radios-in-osterreich",
           "live": false
         },
         {
-          "start": "08:08",
+          "start": "08:00",
           "end": "09:00",
-          "show_id": "8-nach-8-das-ende-der-nacht-morgenmagazin-mit-robert-schromm",
-          "live": true
+          "show_id": "wos-sogga-freies-radio-pinzgau",
+          "live": false
         },
         {
           "start": "09:00",
+          "end": "09:30",
+          "show_id": "radio-lebenshilfe-salzburg-menschen-mit-behinderung-am-wort",
+          "live": false
+        },
+        {
+          "start": "09:30",
           "end": "10:06",
-          "show_id": "pflegestutzpunkt-die-sendereihe-uber-pflege-und-deren-zukunf",
+          "show_id": "stepping-to-the-a-m",
           "live": false
         },
         {
           "start": "10:06",
           "end": "11:00",
-          "show_id": "stepping-to-the-a-m",
+          "show_id": "radio-hamraz-das-magazin-fur-farsisprachige-mit-esmaeil-neda",
           "live": false
         },
         {
           "start": "11:00",
           "end": "12:06",
-          "show_id": "as-i-like-it-gute-musik-selten-gespielt-und-gehort",
+          "show_id": "my-favourite-music-great-music-from-david-hubbles-private-co",
           "live": false
         },
         {
           "start": "12:06",
-          "end": "13:00",
+          "end": "12:30",
           "show_id": "hi-noon",
           "live": false
         },
         {
-          "start": "13:00",
+          "start": "12:30",
           "end": "14:06",
-          "show_id": "good-culture-bad-culture-a-twink-and-a-redhead-walk-into-a-m",
+          "show_id": "unerhort-das-magazin-offen-und-vielschichtig",
           "live": false
         },
         {
           "start": "14:06",
           "end": "15:00",
-          "show_id": "global-sounds-spezial-musik-aus-aller-welt",
+          "show_id": "horenswert-das-radiofabrik-album-der-woche-jake-bugg-alamo",
           "live": false
         },
         {
           "start": "15:00",
           "end": "16:00",
-          "show_id": "die-stadt-im-blick-die-sendung-uber-baukultur-stadtplanung",
+          "show_id": "groovy-afternoon",
           "live": false
         },
         {
           "start": "16:00",
           "end": "17:00",
-          "show_id": "fair-play-infosendung-gewidmet-der-nachhaltigkeit-mit-chris-",
+          "show_id": "bam-klug-isses-nicht-aber-geil",
           "live": false
         },
         {
           "start": "17:00",
           "end": "17:30",
-          "show_id": "stimmlagen-das-infomagazin-der-freien-radios-in-osterreich",
+          "show_id": "stadtteilradio-itzling-elisabeth-vorstadt-bewohnerinnen-beri",
           "live": false
         },
         {
           "start": "17:30",
           "end": "18:00",
-          "show_id": "was-mit-kultur-die-sendung-der-ig-kultur",
+          "show_id": "herbstgewitter-musik-fur-beide-ohren",
           "live": false
         },
         {
           "start": "18:00",
-          "end": "18:30",
-          "show_id": "oida-eine-sendereihe-von-und-mit-den-neuen-alten",
+          "end": "19:00",
+          "show_id": "leuchtturm-orientierung-in-wissenschaft-und-technik",
           "live": false
         },
         {
-          "start": "18:30",
+          "start": "19:00",
+          "end": "19:01",
+          "show_id": "so-der-wochenkommentar-fur-salzburg",
+          "live": false
+        },
+        {
+          "start": "19:01",
           "end": "19:06",
           "show_id": "playlistbattle",
           "live": false
@@ -227,31 +237,25 @@
         {
           "start": "19:06",
           "end": "20:00",
-          "show_id": "lebensfragen-mit-system-tipps-tricks-und-tools-fur-eini-ins-",
+          "show_id": "mei-gschicht-my-story",
           "live": false
         },
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "the-sky-is-crying-blues-radio-eine-sendung-der-the-sky-is-cr",
+          "show_id": "das-plattenkarussell-songs-die-man-im-radio-noch-nicht-zu-ho",
           "live": false
         },
         {
           "start": "21:00",
           "end": "22:00",
-          "show_id": "wurscht-mit-anspruch-diskussionsformat-zu-nutzlosem-wissen-d",
+          "show_id": "gro-artig-records-alternative-lieblingsmusik-mit-su-imhof-un",
           "live": false
         },
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "call-and-response-retro-tube-amp-sounds-and-acoustic-interlu",
-          "live": false
-        },
-        {
-          "start": "23:00",
-          "end": "24:00",
-          "show_id": "acme-nipp-on-air-alles-dreht-sich-um-japan",
+          "show_id": "dream-on-the-soundtrack-of-my-life",
           "live": false
         }
       ]
