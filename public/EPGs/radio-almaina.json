@@ -4,9 +4,9 @@
   "station_id": 23,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "source": "https://radioalmaina.org/programacion/",
-  "notes": "Generado automáticamente desde https://radioalmaina.org/programacion/ (snapshot 2026-12-04); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://radioalmaina.org/programacion/ (snapshot 2026-12-05); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -26,16 +26,16 @@
       "title": "El Café de Silverio / Latinoamérica Rompe el Cerco",
       "category": "directo"
     },
-    "adolescencia-programada": {
-      "title": "Adolescencia Programada",
-      "category": "directo"
-    },
     "el-cuartelillo": {
       "title": "El Cuartelillo",
       "category": "directo"
     },
     "radio-hortigas-tofus-2-furious": {
       "title": "Radio Hortigas / Tofus 2 Furious",
+      "category": "directo"
+    },
+    "adolescencia-programada": {
+      "title": "Adolescencia Programada",
       "category": "directo"
     },
     "musica": {
@@ -417,19 +417,19 @@
         {
           "start": "01:00",
           "end": "02:00",
-          "show_id": "adolescencia-programada",
+          "show_id": "el-cuartelillo",
           "live": false
         },
         {
           "start": "02:00",
           "end": "03:00",
-          "show_id": "el-cuartelillo",
+          "show_id": "radio-hortigas-tofus-2-furious",
           "live": false
         },
         {
           "start": "03:00",
           "end": "04:00",
-          "show_id": "radio-hortigas-tofus-2-furious",
+          "show_id": "adolescencia-programada",
           "live": false
         },
         {
@@ -447,72 +447,66 @@
         {
           "start": "06:00",
           "end": "07:00",
-          "show_id": "musica",
+          "show_id": "el-salto-radio",
           "live": false
         },
         {
           "start": "07:00",
           "end": "08:00",
-          "show_id": "el-salto-radio",
+          "show_id": "es-lo-que-hay",
           "live": false
         },
         {
           "start": "08:00",
           "end": "09:00",
-          "show_id": "es-lo-que-hay",
+          "show_id": "radio-coctelera",
           "live": false
         },
         {
           "start": "09:00",
           "end": "10:00",
-          "show_id": "radio-coctelera",
+          "show_id": "debates-de-actualidad",
           "live": false
         },
         {
           "start": "10:00",
           "end": "11:00",
-          "show_id": "debates-de-actualidad",
+          "show_id": "tiempo-de-jazz-musica-sin-fronteras",
           "live": false
         },
         {
           "start": "11:00",
           "end": "12:00",
-          "show_id": "tiempo-de-jazz-musica-sin-fronteras",
+          "show_id": "rutas-enemigas",
           "live": false
         },
         {
           "start": "12:00",
           "end": "13:00",
-          "show_id": "rutas-enemigas",
+          "show_id": "la-linterna-de-diogenes",
           "live": false
         },
         {
           "start": "13:00",
           "end": "14:00",
-          "show_id": "la-linterna-de-diogenes",
+          "show_id": "podcast-mens-tr-ual",
           "live": false
         },
         {
           "start": "14:00",
           "end": "15:00",
-          "show_id": "podcast-mens-tr-ual",
+          "show_id": "se-calienta-la-ciudad",
           "live": false
         },
         {
           "start": "15:00",
           "end": "16:00",
-          "show_id": "se-calienta-la-ciudad",
+          "show_id": "hoy-desde-aqui",
           "live": false
         },
         {
           "start": "16:00",
           "end": "17:00",
-          "show_id": "hoy-desde-aqui",
-          "live": false
-        },
-        {
-          "start": "17:00",
-          "end": "18:00",
           "show_id": "musica-kasual",
           "live": false
         }
