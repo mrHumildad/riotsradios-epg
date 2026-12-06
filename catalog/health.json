@@ -4,20 +4,20 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/mpeg",
-    "latency_ms": 548,
-    "checked_at": "2026-12-05T13:22:54.436Z",
+    "latency_ms": 757,
+    "checked_at": "2026-12-06T13:31:58.092Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.436Z",
+    "last_ok_at": "2026-12-06T13:31:58.092Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 206,
         "content_type": "audio/mpeg",
-        "latency_ms": 548,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 757,
+        "checked_at": "2026-12-06T13:31:58.092Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.092Z"
       }
     }
   },
@@ -26,20 +26,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 597,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 980,
+    "checked_at": "2026-12-06T13:31:58.092Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.092Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 597,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 980,
+        "checked_at": "2026-12-06T13:31:58.092Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.092Z"
       }
     }
   },
@@ -48,20 +48,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 1477,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 2198,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 1477,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 2198,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -70,20 +70,20 @@
     "cors": "origin",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 1065,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1770,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 1065,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1770,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -92,20 +92,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "application/ogg",
-    "latency_ms": 1480,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1790,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "application/ogg",
-        "latency_ms": 1480,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1790,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -114,20 +114,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 1156,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1787,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 1156,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1787,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -136,20 +136,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 1024,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1160,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 1024,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1160,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -158,30 +158,30 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 842,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1281,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 842,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1281,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       },
       "http": {
         "status": "http_only",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 453,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 726,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -190,9 +190,9 @@
     "cors": "any",
     "http_code": 404,
     "content_type": "text/html; charset=utf-8",
-    "latency_ms": 531,
-    "checked_at": "2026-12-05T13:22:54.437Z",
-    "consecutive_failures": 19,
+    "latency_ms": 710,
+    "checked_at": "2026-12-06T13:31:58.093Z",
+    "consecutive_failures": 20,
     "last_ok_at": "2026-11-15T11:58:45.184Z",
     "mirrors": {
       "https": {
@@ -200,9 +200,9 @@
         "cors": "any",
         "http_code": 404,
         "content_type": "text/html; charset=utf-8",
-        "latency_ms": 531,
-        "checked_at": "2026-12-05T13:22:54.437Z",
-        "consecutive_failures": 19,
+        "latency_ms": 710,
+        "checked_at": "2026-12-06T13:31:58.093Z",
+        "consecutive_failures": 20,
         "last_ok_at": "2026-11-15T11:58:45.184Z"
       }
     }
@@ -212,20 +212,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 768,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 980,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 768,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 980,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -234,20 +234,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 766,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1270,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 766,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1270,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -256,20 +256,20 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/mpeg",
-    "latency_ms": 126,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 170,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 206,
         "content_type": "audio/mpeg",
-        "latency_ms": 126,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 170,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -278,20 +278,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 1263,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 832,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 1263,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 832,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -300,20 +300,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "application/ogg",
-    "latency_ms": 1125,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 646,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "http": {
         "status": "http_only",
         "cors": "any",
         "http_code": 200,
         "content_type": "application/ogg",
-        "latency_ms": 1125,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 646,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -322,41 +322,41 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 1023,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 473,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "http": {
         "status": "http_only",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 1023,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 473,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
   "16": {
-    "status": "cors_missing",
+    "status": "unreachable",
     "cors": null,
-    "http_code": 200,
-    "content_type": "audio/mpeg",
-    "latency_ms": 1435,
-    "checked_at": "2026-12-05T13:22:54.437Z",
-    "consecutive_failures": 0,
+    "http_code": null,
+    "content_type": null,
+    "latency_ms": 784,
+    "checked_at": "2026-12-06T13:31:58.093Z",
+    "consecutive_failures": 1,
     "last_ok_at": "2026-12-05T13:22:54.437Z",
     "mirrors": {
       "https": {
-        "status": "cors_missing",
+        "status": "unreachable",
         "cors": null,
-        "http_code": 200,
-        "content_type": "audio/mpeg",
-        "latency_ms": 1435,
-        "checked_at": "2026-12-05T13:22:54.437Z",
-        "consecutive_failures": 0,
+        "http_code": null,
+        "content_type": null,
+        "latency_ms": 784,
+        "checked_at": "2026-12-06T13:31:58.093Z",
+        "consecutive_failures": 1,
         "last_ok_at": "2026-12-05T13:22:54.437Z"
       }
     }
@@ -366,20 +366,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 532,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 525,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "http": {
         "status": "http_only",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 532,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 525,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -388,20 +388,20 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/mpeg",
-    "latency_ms": 127,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 169,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 206,
         "content_type": "audio/mpeg",
-        "latency_ms": 127,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 169,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -410,20 +410,20 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/mpeg",
-    "latency_ms": 721,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 811,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 206,
         "content_type": "audio/mpeg",
-        "latency_ms": 721,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 811,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -432,20 +432,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 560,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 876,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "http": {
         "status": "http_only",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 560,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 876,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -454,20 +454,20 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/mpeg",
-    "latency_ms": 126,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 805,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 206,
         "content_type": "audio/mpeg",
-        "latency_ms": 126,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 805,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -476,20 +476,20 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/mpeg",
-    "latency_ms": 519,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 802,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 206,
         "content_type": "audio/mpeg",
-        "latency_ms": 519,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 802,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -498,9 +498,9 @@
     "cors": null,
     "http_code": null,
     "content_type": null,
-    "latency_ms": 357,
-    "checked_at": "2026-12-05T13:22:54.437Z",
-    "consecutive_failures": 12,
+    "latency_ms": 517,
+    "checked_at": "2026-12-06T13:31:58.093Z",
+    "consecutive_failures": 13,
     "last_ok_at": "2026-11-22T12:37:29.128Z",
     "mirrors": {
       "https": {
@@ -508,9 +508,9 @@
         "cors": null,
         "http_code": null,
         "content_type": null,
-        "latency_ms": 357,
-        "checked_at": "2026-12-05T13:22:54.437Z",
-        "consecutive_failures": 12,
+        "latency_ms": 517,
+        "checked_at": "2026-12-06T13:31:58.093Z",
+        "consecutive_failures": 13,
         "last_ok_at": "2026-11-22T12:37:29.128Z"
       }
     }
@@ -520,20 +520,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 907,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1151,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 907,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1151,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -542,20 +542,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "application/ogg",
-    "latency_ms": 1222,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1231,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "application/ogg",
-        "latency_ms": 1222,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1231,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -564,20 +564,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 878,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 963,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 878,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 963,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -586,42 +586,42 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 227,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 845,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 227,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 845,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
   "38": {
-    "status": "timeout",
-    "cors": null,
-    "http_code": null,
-    "content_type": null,
-    "latency_ms": 10001,
-    "checked_at": "2026-12-05T13:22:54.437Z",
-    "consecutive_failures": 1,
-    "last_ok_at": "2026-12-04T05:15:44.801Z",
+    "status": "ok",
+    "cors": "any",
+    "http_code": 200,
+    "content_type": "audio/mpeg",
+    "latency_ms": 1237,
+    "checked_at": "2026-12-06T13:31:58.093Z",
+    "consecutive_failures": 0,
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
-        "status": "timeout",
-        "cors": null,
-        "http_code": null,
-        "content_type": null,
-        "latency_ms": 10001,
-        "checked_at": "2026-12-05T13:22:54.437Z",
-        "consecutive_failures": 1,
-        "last_ok_at": "2026-12-04T05:15:44.801Z"
+        "status": "ok",
+        "cors": "any",
+        "http_code": 200,
+        "content_type": "audio/mpeg",
+        "latency_ms": 1237,
+        "checked_at": "2026-12-06T13:31:58.093Z",
+        "consecutive_failures": 0,
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -630,20 +630,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "application/ogg",
-    "latency_ms": 1255,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1109,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "application/ogg",
-        "latency_ms": 1255,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1109,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -652,20 +652,20 @@
     "cors": "origin",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 1197,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 905,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 1197,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 905,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -674,9 +674,9 @@
     "cors": "any",
     "http_code": 404,
     "content_type": "text/html; charset=utf-8",
-    "latency_ms": 1057,
-    "checked_at": "2026-12-05T13:22:54.437Z",
-    "consecutive_failures": 22,
+    "latency_ms": 930,
+    "checked_at": "2026-12-06T13:31:58.093Z",
+    "consecutive_failures": 23,
     "last_ok_at": "2026-11-10T10:00:59.435Z",
     "mirrors": {
       "https": {
@@ -684,9 +684,9 @@
         "cors": "any",
         "http_code": 404,
         "content_type": "text/html; charset=utf-8",
-        "latency_ms": 1057,
-        "checked_at": "2026-12-05T13:22:54.437Z",
-        "consecutive_failures": 22,
+        "latency_ms": 930,
+        "checked_at": "2026-12-06T13:31:58.093Z",
+        "consecutive_failures": 23,
         "last_ok_at": "2026-11-10T10:00:59.435Z"
       }
     }
@@ -696,20 +696,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 617,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1156,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 617,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1156,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -718,41 +718,41 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 834,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1012,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 834,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1012,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
   "57": {
-    "status": "ok",
+    "status": "http_5xx",
     "cors": "any",
-    "http_code": 200,
-    "content_type": "audio/aac",
-    "latency_ms": 90,
-    "checked_at": "2026-12-05T13:22:54.437Z",
-    "consecutive_failures": 0,
+    "http_code": 503,
+    "content_type": null,
+    "latency_ms": 393,
+    "checked_at": "2026-12-06T13:31:58.093Z",
+    "consecutive_failures": 1,
     "last_ok_at": "2026-12-05T13:22:54.437Z",
     "mirrors": {
       "https": {
-        "status": "ok",
+        "status": "http_5xx",
         "cors": "any",
-        "http_code": 200,
-        "content_type": "audio/aac",
-        "latency_ms": 90,
-        "checked_at": "2026-12-05T13:22:54.437Z",
-        "consecutive_failures": 0,
+        "http_code": 503,
+        "content_type": null,
+        "latency_ms": 393,
+        "checked_at": "2026-12-06T13:31:58.093Z",
+        "consecutive_failures": 1,
         "last_ok_at": "2026-12-05T13:22:54.437Z"
       }
     }
@@ -762,20 +762,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 755,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 720,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 755,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 720,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -784,30 +784,30 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "application/ogg",
-    "latency_ms": 1338,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1434,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "application/ogg",
-        "latency_ms": 1338,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1434,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       },
       "http": {
         "status": "http_only",
         "cors": "any",
         "http_code": 200,
         "content_type": "application/ogg",
-        "latency_ms": 1188,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1136,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -816,20 +816,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 658,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 562,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 658,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 562,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -838,20 +838,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 100,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 549,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 100,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 549,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -860,20 +860,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 1208,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1552,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 1208,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1552,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -882,20 +882,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/aac",
-    "latency_ms": 349,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 796,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/aac",
-        "latency_ms": 349,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 796,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -904,20 +904,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 806,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 744,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 806,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 744,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -926,20 +926,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 299,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 374,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 299,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 374,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -948,20 +948,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 332,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1794,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 332,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1794,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -970,20 +970,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 357,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 429,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "http": {
         "status": "http_only",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 357,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 429,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -992,20 +992,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 795,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 934,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 795,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 934,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -1014,20 +1014,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 174,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 405,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.093Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 174,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 405,
+        "checked_at": "2026-12-06T13:31:58.093Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.093Z"
       }
     }
   },
@@ -1036,30 +1036,30 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/aac",
-    "latency_ms": 455,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 544,
+    "checked_at": "2026-12-06T13:31:58.093Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z"
+    "last_ok_at": "2026-12-06T13:31:58.093Z"
   },
   "123": {
     "status": "http_only",
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 622,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 915,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "http": {
         "status": "http_only",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 622,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 915,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1068,20 +1068,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/aacp",
-    "latency_ms": 582,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 763,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/aacp",
-        "latency_ms": 582,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 763,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1090,20 +1090,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 868,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 931,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 868,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 931,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1112,20 +1112,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 666,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 768,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 666,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 768,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1134,20 +1134,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 1006,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1084,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 1006,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1084,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1156,20 +1156,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 614,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 920,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 614,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 920,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1178,20 +1178,20 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/mpeg",
-    "latency_ms": 529,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 714,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 206,
         "content_type": "audio/mpeg",
-        "latency_ms": 529,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 714,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1200,20 +1200,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 748,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 742,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 748,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 742,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1222,20 +1222,20 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/mpeg",
-    "latency_ms": 701,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 804,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 206,
         "content_type": "audio/mpeg",
-        "latency_ms": 701,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 804,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1244,20 +1244,20 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/mpeg",
-    "latency_ms": 561,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 782,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 206,
         "content_type": "audio/mpeg",
-        "latency_ms": 561,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 782,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1266,20 +1266,20 @@
     "cors": "origin",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 614,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 812,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 614,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 812,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1288,20 +1288,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 869,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1352,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 869,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1352,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1310,20 +1310,20 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/mpeg",
-    "latency_ms": 623,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 908,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 206,
         "content_type": "audio/mpeg",
-        "latency_ms": 623,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 908,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1332,20 +1332,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 836,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1131,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 836,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1131,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1354,20 +1354,20 @@
     "cors": "origin",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 520,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 904,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 520,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 904,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1376,20 +1376,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/aacp",
-    "latency_ms": 1269,
-    "checked_at": "2026-12-05T13:22:54.437Z",
+    "latency_ms": 1775,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.437Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/aacp",
-        "latency_ms": 1269,
-        "checked_at": "2026-12-05T13:22:54.437Z",
+        "latency_ms": 1775,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.437Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1398,20 +1398,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 612,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 880,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 612,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 880,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1420,20 +1420,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "application/ogg",
-    "latency_ms": 684,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 705,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "application/ogg",
-        "latency_ms": 684,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 705,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1442,20 +1442,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/aacp",
-    "latency_ms": 532,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 769,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/aacp",
-        "latency_ms": 532,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 769,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1464,20 +1464,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 615,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 770,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 615,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 770,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1486,20 +1486,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 99,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 269,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 99,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 269,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1508,20 +1508,20 @@
     "cors": "origin",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 761,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 810,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 761,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 810,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1530,20 +1530,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 665,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 861,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 665,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 861,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1552,20 +1552,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/aac",
-    "latency_ms": 896,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 1208,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/aac",
-        "latency_ms": 896,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 1208,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1574,20 +1574,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 264,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 366,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 264,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 366,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1596,20 +1596,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 967,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 1185,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 967,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 1185,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1618,20 +1618,20 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/mpeg",
-    "latency_ms": 280,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 387,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 206,
         "content_type": "audio/mpeg",
-        "latency_ms": 280,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 387,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1640,20 +1640,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 747,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 1054,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 747,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 1054,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1662,20 +1662,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 908,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 988,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 908,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 988,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1684,30 +1684,30 @@
     "cors": "origin",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 1126,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 1594,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 1126,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 1594,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       },
       "http": {
         "status": "http_only",
-        "cors": null,
-        "http_code": 503,
-        "content_type": null,
-        "latency_ms": 696,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "cors": "any",
+        "http_code": 200,
+        "content_type": "audio/mpeg",
+        "latency_ms": 917,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1716,20 +1716,20 @@
     "cors": "origin",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 1185,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 1121,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 1185,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 1121,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1738,20 +1738,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg; charset=UTF-8",
-    "latency_ms": 644,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 819,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg; charset=UTF-8",
-        "latency_ms": 644,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 819,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1760,20 +1760,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 1000,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 1187,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 1000,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 1187,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1782,62 +1782,62 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 437,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 827,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 437,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 827,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       },
       "http": {
         "status": "http_only",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 258,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 695,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
   "157": {
-    "status": "http_4xx",
-    "cors": null,
-    "http_code": 404,
-    "content_type": "text/xml; charset=utf-8",
-    "latency_ms": 420,
-    "checked_at": "2026-12-05T13:22:54.438Z",
-    "consecutive_failures": 2,
-    "last_ok_at": "2026-12-03T03:52:08.088Z",
+    "status": "ok",
+    "cors": "origin",
+    "http_code": 200,
+    "content_type": "audio/mpeg",
+    "latency_ms": 815,
+    "checked_at": "2026-12-06T13:31:58.094Z",
+    "consecutive_failures": 0,
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
-        "status": "http_4xx",
-        "cors": null,
-        "http_code": 404,
-        "content_type": "text/xml; charset=utf-8",
-        "latency_ms": 420,
-        "checked_at": "2026-12-05T13:22:54.438Z",
-        "consecutive_failures": 2,
-        "last_ok_at": "2026-12-03T03:52:08.088Z"
+        "status": "ok",
+        "cors": "origin",
+        "http_code": 200,
+        "content_type": "audio/mpeg",
+        "latency_ms": 815,
+        "checked_at": "2026-12-06T13:31:58.094Z",
+        "consecutive_failures": 0,
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       },
       "http": {
         "status": "http_only",
         "cors": "origin",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 271,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 358,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1846,30 +1846,30 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 545,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 2531,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 545,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 2531,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       },
       "http": {
         "status": "http_only",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 380,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 2417,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1878,20 +1878,20 @@
     "cors": null,
     "http_code": 200,
     "content_type": "audio/aacp",
-    "latency_ms": 844,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 3067,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "cors_missing",
         "cors": null,
         "http_code": 200,
         "content_type": "audio/aacp",
-        "latency_ms": 844,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 3067,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1900,20 +1900,20 @@
     "cors": "origin",
     "http_code": 206,
     "content_type": "audio/mpeg",
-    "latency_ms": 571,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 2315,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 206,
         "content_type": "audio/mpeg",
-        "latency_ms": 571,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 2315,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1922,20 +1922,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 151,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 1897,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 151,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 1897,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1944,20 +1944,20 @@
     "cors": "origin",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 188,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 1826,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "origin",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 188,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 1826,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1966,20 +1966,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mp3",
-    "latency_ms": 976,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 731,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mp3",
-        "latency_ms": 976,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 731,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   },
@@ -1988,20 +1988,20 @@
     "cors": "any",
     "http_code": 200,
     "content_type": "audio/mpeg",
-    "latency_ms": 238,
-    "checked_at": "2026-12-05T13:22:54.438Z",
+    "latency_ms": 514,
+    "checked_at": "2026-12-06T13:31:58.094Z",
     "consecutive_failures": 0,
-    "last_ok_at": "2026-12-05T13:22:54.438Z",
+    "last_ok_at": "2026-12-06T13:31:58.094Z",
     "mirrors": {
       "https": {
         "status": "ok",
         "cors": "any",
         "http_code": 200,
         "content_type": "audio/mpeg",
-        "latency_ms": 238,
-        "checked_at": "2026-12-05T13:22:54.438Z",
+        "latency_ms": 514,
+        "checked_at": "2026-12-06T13:31:58.094Z",
         "consecutive_failures": 0,
-        "last_ok_at": "2026-12-05T13:22:54.438Z"
+        "last_ok_at": "2026-12-06T13:31:58.094Z"
       }
     }
   }
