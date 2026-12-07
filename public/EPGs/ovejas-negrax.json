@@ -4,9 +4,9 @@
   "station_id": 131,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "source": "https://sapo.radiobot.org/parrilla_cards.php?station=ovejas",
-  "notes": "Generado automáticamente desde https://sapo.radiobot.org/parrilla_cards.php?station=ovejas (snapshot 2026-12-06); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://sapo.radiobot.org/parrilla_cards.php?station=ovejas (snapshot 2026-12-07); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -44,6 +44,10 @@
     },
     "dando-un-repaso-al-panorama-musical-del-estado-e-internacion": {
       "title": "dando un repaso al panorama musical del estado e internacional, dando una vuelta por grupos de #rock #punk #ska #metal #punkrock #hc y disfr",
+      "category": "directo"
+    },
+    "skandalo-en-las-ondas-es-un-programa-de-radio-centrado-en-el": {
+      "title": "Skándalo en las ondas es un programa de radio centrado en el ska, reggae y rocksteady, con algunos toques de soul. Desde lo que se hacía en",
       "category": "directo"
     },
     "programa-sobre-el-punk-y-sus-derivados-emitido-desde-iruna-e": {
@@ -101,8 +105,8 @@
   },
   "days": [
     {
-      "day": "sunday",
-      "label": "Domingo",
+      "day": "monday",
+      "label": "Lunes",
       "programs": [
         {
           "start": "00:00",
@@ -136,8 +140,14 @@
         },
         {
           "start": "05:00",
-          "end": "07:00",
+          "end": "06:00",
           "show_id": "dando-un-repaso-al-panorama-musical-del-estado-e-internacion",
+          "live": false
+        },
+        {
+          "start": "06:00",
+          "end": "07:00",
+          "show_id": "skandalo-en-las-ondas-es-un-programa-de-radio-centrado-en-el",
           "live": false
         },
         {

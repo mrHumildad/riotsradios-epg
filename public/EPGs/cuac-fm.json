@@ -4,9 +4,9 @@
   "station_id": 126,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "source": "https://cuacfm.org/radioco/programmes/",
-  "notes": "Generado automáticamente desde https://cuacfm.org/radioco/programmes/ (snapshot 2026-12-06); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://cuacfm.org/radioco/programmes/ (snapshot 2026-12-07); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -38,12 +38,16 @@
       "title": "oras en el 103.4 FM y en http://cuacfm.org/directo.",
       "category": "directo"
     },
+    "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r": {
+      "title": ", con Cintia García, Cristina Varela, Guillermo Gantes y Ramón Rivas.",
+      "category": "directo"
+    },
     "rs-en-cuac-fm-103-4": {
       "title": "rs., en Cuac FM 103.4.",
       "category": "directo"
     },
-    "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r": {
-      "title": ", con Cintia García, Cristina Varela, Guillermo Gantes y Ramón Rivas.",
+    "alternando-con-radio-prometea-participaron-tamen-entre-outra": {
+      "title": ", alternando con Radio Prometea. Participaron tamén, entre outras persoas, Pepe Lado, Mariola Mourelo e Carmen Cotelo coa sección «Carmen Cr",
       "category": "directo"
     }
   },
@@ -77,6 +81,12 @@
           "live": true
         },
         {
+          "start": "21:00",
+          "end": "22:00",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "live": false
+        },
+        {
           "start": "22:00",
           "end": "23:00",
           "show_id": "rs-en-cuac-fm-103-4",
@@ -85,7 +95,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "show_id": "alternando-con-radio-prometea-participaron-tamen-entre-outra",
           "live": false
         }
       ]
@@ -119,6 +129,12 @@
           "live": true
         },
         {
+          "start": "21:00",
+          "end": "22:00",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "live": false
+        },
+        {
           "start": "22:00",
           "end": "23:00",
           "show_id": "rs-en-cuac-fm-103-4",
@@ -127,7 +143,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "show_id": "alternando-con-radio-prometea-participaron-tamen-entre-outra",
           "live": false
         }
       ]
@@ -161,6 +177,12 @@
           "live": true
         },
         {
+          "start": "21:00",
+          "end": "22:00",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "live": false
+        },
+        {
           "start": "22:00",
           "end": "23:00",
           "show_id": "rs-en-cuac-fm-103-4",
@@ -169,7 +191,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "show_id": "alternando-con-radio-prometea-participaron-tamen-entre-outra",
           "live": false
         }
       ]
@@ -203,6 +225,12 @@
           "live": true
         },
         {
+          "start": "21:00",
+          "end": "22:00",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "live": false
+        },
+        {
           "start": "22:00",
           "end": "23:00",
           "show_id": "rs-en-cuac-fm-103-4",
@@ -211,7 +239,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "show_id": "alternando-con-radio-prometea-participaron-tamen-entre-outra",
           "live": false
         }
       ]
@@ -245,6 +273,12 @@
           "live": true
         },
         {
+          "start": "21:00",
+          "end": "22:00",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "live": false
+        },
+        {
           "start": "22:00",
           "end": "23:00",
           "show_id": "rs-en-cuac-fm-103-4",
@@ -253,7 +287,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "show_id": "alternando-con-radio-prometea-participaron-tamen-entre-outra",
           "live": false
         }
       ]
