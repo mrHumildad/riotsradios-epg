@@ -4,9 +4,9 @@
   "station_id": 8,
   "schedule_type": "weekly",
   "timezone": "Europe/Vienna",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "source": "https://radiofabrik.at/programm/sendungen/",
-  "notes": "Generado automáticamente desde https://radiofabrik.at/programm/sendungen/ (snapshot 2026-12-07); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://radiofabrik.at/programm/sendungen/ (snapshot 2026-12-08); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -22,8 +22,8 @@
     }
   },
   "shows": {
-    "playlistbattle": {
-      "title": "Playlistbattle",
+    "earl-s-black-ear-plough-anspruchsvolle-rockmusik-aus-genreub": {
+      "title": "Earl's Black Ear Plough. Anspruchsvolle Rockmusik aus genreübergreifenden Grenzbereichen.",
       "category": "directo"
     },
     "radiofabrik-von": {
@@ -34,76 +34,76 @@
       "title": "Nachtschiene",
       "category": "directo"
     },
-    "fruhstucksradio-fruh-aufstehen-mit-markus-dorn": {
-      "title": "Frühstücksradio. Früh aufstehen mit Markus Dorn.",
-      "category": "directo"
-    },
     "fruhschicht": {
       "title": "Frühschicht",
+      "category": "directo"
+    },
+    "kultradio-von-und-fur-kulturarbeiter-innen-und-ihre-institut": {
+      "title": "KULTradio. von und für Kulturarbeiter*innen und ihre Institutionen.",
+      "category": "directo"
+    },
+    "horbare-alpen-der-cipra-podcast-interviews-hintergrundgespra": {
+      "title": "Hörbare Alpen: Der CIPRA Podcast. Interviews, Hintergrundgespräche, Reportagen und Stimmen aus allen Alpenländern.",
       "category": "directo"
     },
     "stepping-to-the-a-m": {
       "title": "stepping to the a.m.",
       "category": "directo"
     },
-    "let-s-netz-der-chaostalk-technik-web-politik": {
-      "title": "Let's Netz. Der Chaostalk: Technik Web Politik",
-      "category": "directo"
-    },
-    "senden-benden-bizden-von-dir-von-mir-von-uns": {
-      "title": "Senden Benden Bizden … Von dir, von mir, von uns …",
-      "category": "directo"
-    },
-    "flower-power-radio-die-legendarsten-hits-der-60er-und-70er-j": {
-      "title": "Flower Power Radio. Die legendärsten Hits der 60er und 70er Jahre.",
+    "radiokappchen-marchen-und-geschichten-fur-jung-alt": {
+      "title": "Radiokäppchen. Märchen und Geschichten für Jung & Alt.",
       "category": "directo"
     },
     "hi-noon": {
       "title": "Hi Noon",
       "category": "directo"
     },
-    "the-rocking-50s-eine-stunde-hillbilly-rockabilly-und-rock-n-": {
-      "title": "The Rocking 50s. Eine Stunde Hillbilly, Rockabilly und Rock 'n' roll mit Erik van de Meerakker.",
+    "groovy-afternoon": {
+      "title": "Groovy Afternoon",
       "category": "directo"
     },
-    "dorfradio-die-sendung-der-dorfzeitung-com": {
-      "title": "Dorfradio. Die Sendung der Dorfzeitung.com",
+    "radio-rockhouse-aktuelle-konzerttermine-interviews-house-inf": {
+      "title": "Radio Rockhouse. Aktuelle Konzerttermine, Interviews, House-Infos und mehr.",
       "category": "directo"
     },
-    "respektiere-salzburgs-erstes-tierrechtsradio": {
-      "title": "RespekTiere. Salzburgs erstes Tierrechtsradio.",
+    "playlistbattle": {
+      "title": "Playlistbattle",
       "category": "directo"
     },
-    "radio-hamraz-persische-literatur-in-farsi": {
-      "title": "Radio Hamraz. Persische Literatur in Farsi.",
+    "frozine-das-akustische-infomagazin-von-radio-fro-in-linz": {
+      "title": "FROzine. Das akustische Infomagazin von Radio FRO in Linz.",
       "category": "directo"
     },
-    "radio-hamraz-das-magazin-fur-farsisprachige-mit-esmaeil-neda": {
-      "title": "Radio Hamraz. Das Magazin für Farsisprachige mit Esmaeil Nedaei.",
+    "das-radiofabrik-interview-zeit-zum-reden-zeit-zum-zuhoren": {
+      "title": "Das Radiofabrik Interview. Zeit zum Reden, Zeit zum Zuhören.",
       "category": "directo"
     },
-    "dabazap-radio-aus-der-wuhlkiste-nachrichten-aus-der-erfunden": {
-      "title": "Dabazap – Radio aus der Wühlkiste. Nachrichten aus der erfundenen und wirklichen Wirklichkeit",
+    "cit-let-s-talk-about": {
+      "title": "CIT - Let's talk about...",
       "category": "directo"
     },
-    "tuning-up-die-musicbox-mit-reflekto-h-ren-eine-musiksendung-": {
-      "title": "Tuning Up – die Musicbox mit Reflekto(h)ren. Eine Musiksendung mit Diskussionsbedarf und Ausflügen ins Hörfeld.",
+    "kopfhorer-lieder-aus-sechs-jahrzehnten-popularer-musik": {
+      "title": "Kopfhörer. Lieder aus sechs Jahrzehnten populärer Musik",
       "category": "directo"
     },
-    "lauter-klabauter-musik-fur-glitzernden-budenzauber-und-entsp": {
-      "title": "Lauter Klabauter. Musik für glitzernden Budenzauber und entspanntes Tanzvergnügen.",
+    "don-t-spook-the-horse-die-sendung-ohne-pferd": {
+      "title": "Don't spook the Horse. Die Sendung ohne Pferd.",
+      "category": "directo"
+    },
+    "ras-sound-radio-roots-reggae-mit-cooler-ruler-cause-a-tree-c": {
+      "title": "Ras Sound Radio. Roots Reggae mit Cooler Ruler - 'cause a tree cannot grow without roots.",
       "category": "directo"
     }
   },
   "days": [
     {
-      "day": "monday",
-      "label": "Lunes",
+      "day": "tuesday",
+      "label": "Martes",
       "programs": [
         {
           "start": "00:00",
           "end": "01:00",
-          "show_id": "playlistbattle",
+          "show_id": "earl-s-black-ear-plough-anspruchsvolle-rockmusik-aus-genreub",
           "live": false
         },
         {
@@ -120,98 +120,128 @@
         },
         {
           "start": "06:06",
-          "end": "07:06",
-          "show_id": "fruhstucksradio-fruh-aufstehen-mit-markus-dorn",
-          "live": false
-        },
-        {
-          "start": "07:06",
-          "end": "08:00",
+          "end": "07:00",
           "show_id": "fruhschicht",
           "live": false
         },
         {
-          "start": "08:00",
+          "start": "07:00",
+          "end": "07:30",
+          "show_id": "kultradio-von-und-fur-kulturarbeiter-innen-und-ihre-institut",
+          "live": false
+        },
+        {
+          "start": "07:30",
+          "end": "07:57",
+          "show_id": "horbare-alpen-der-cipra-podcast-interviews-hintergrundgespra",
+          "live": false
+        },
+        {
+          "start": "07:57",
           "end": "09:00",
           "show_id": "stepping-to-the-a-m",
           "live": false
         },
         {
           "start": "09:00",
+          "end": "09:30",
+          "show_id": "radiokappchen-marchen-und-geschichten-fur-jung-alt",
+          "live": false
+        },
+        {
+          "start": "09:30",
           "end": "10:06",
-          "show_id": "let-s-netz-der-chaostalk-technik-web-politik",
+          "show_id": "stepping-to-the-a-m",
           "live": false
         },
         {
           "start": "10:06",
           "end": "11:00",
-          "show_id": "senden-benden-bizden-von-dir-von-mir-von-uns",
+          "show_id": "stepping-to-the-a-m",
           "live": false
         },
         {
           "start": "11:00",
           "end": "12:06",
-          "show_id": "flower-power-radio-die-legendarsten-hits-der-60er-und-70er-j",
+          "show_id": "earl-s-black-ear-plough-anspruchsvolle-rockmusik-aus-genreub",
           "live": false
         },
         {
           "start": "12:06",
-          "end": "15:00",
+          "end": "14:06",
           "show_id": "hi-noon",
+          "live": false
+        },
+        {
+          "start": "14:06",
+          "end": "15:00",
+          "show_id": "groovy-afternoon",
           "live": false
         },
         {
           "start": "15:00",
           "end": "16:00",
-          "show_id": "the-rocking-50s-eine-stunde-hillbilly-rockabilly-und-rock-n-",
+          "show_id": "radio-rockhouse-aktuelle-konzerttermine-interviews-house-inf",
           "live": false
         },
         {
           "start": "16:00",
-          "end": "17:00",
+          "end": "16:30",
           "show_id": "playlistbattle",
           "live": false
         },
         {
+          "start": "16:30",
+          "end": "17:00",
+          "show_id": "groovy-afternoon",
+          "live": false
+        },
+        {
           "start": "17:00",
+          "end": "17:50",
+          "show_id": "frozine-das-akustische-infomagazin-von-radio-fro-in-linz",
+          "live": false
+        },
+        {
+          "start": "17:50",
           "end": "18:00",
-          "show_id": "dorfradio-die-sendung-der-dorfzeitung-com",
+          "show_id": "playlistbattle",
           "live": false
         },
         {
           "start": "18:00",
           "end": "18:30",
-          "show_id": "respektiere-salzburgs-erstes-tierrechtsradio",
+          "show_id": "playlistbattle",
           "live": false
         },
         {
           "start": "18:30",
           "end": "19:06",
-          "show_id": "radio-hamraz-persische-literatur-in-farsi",
+          "show_id": "das-radiofabrik-interview-zeit-zum-reden-zeit-zum-zuhoren",
           "live": false
         },
         {
           "start": "19:06",
           "end": "20:00",
-          "show_id": "radio-hamraz-das-magazin-fur-farsisprachige-mit-esmaeil-neda",
+          "show_id": "cit-let-s-talk-about",
           "live": false
         },
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "dabazap-radio-aus-der-wuhlkiste-nachrichten-aus-der-erfunden",
+          "show_id": "kopfhorer-lieder-aus-sechs-jahrzehnten-popularer-musik",
           "live": false
         },
         {
           "start": "21:00",
           "end": "22:00",
-          "show_id": "tuning-up-die-musicbox-mit-reflekto-h-ren-eine-musiksendung-",
+          "show_id": "don-t-spook-the-horse-die-sendung-ohne-pferd",
           "live": false
         },
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "lauter-klabauter-musik-fur-glitzernden-budenzauber-und-entsp",
+          "show_id": "ras-sound-radio-roots-reggae-mit-cooler-ruler-cause-a-tree-c",
           "live": false
         }
       ]
