@@ -4,9 +4,9 @@
   "station_id": 142,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "source": "https://www.agorasolradio.org/programacion/",
-  "notes": "Generado automáticamente desde https://www.agorasolradio.org/programacion/ (snapshot 2026-12-08); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.agorasolradio.org/programacion/ (snapshot 2026-12-09); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -34,20 +34,16 @@
       "title": "Ágora Sesión Kasual",
       "category": "directo"
     },
-    "radikal-sonoro": {
-      "title": "Radikal Sonoro",
-      "category": "directo"
-    },
     "anonimos-autenticos": {
       "title": "Anónimos Auténticos",
       "category": "directo"
     },
-    "salto-al-vacio": {
-      "title": "Salto al vacío",
-      "category": "directo"
-    },
     "ensenando-los-dientes": {
       "title": "Enseñando los dientes",
+      "category": "directo"
+    },
+    "salto-al-vacio": {
+      "title": "Salto al vacío",
       "category": "directo"
     },
     "raras-musicas": {
@@ -56,6 +52,10 @@
     },
     "teoria-de-cuerdos": {
       "title": "Teoría de cuerdos",
+      "category": "directo"
+    },
+    "radikal-sonoro": {
+      "title": "Radikal Sonoro",
       "category": "directo"
     },
     "la-contratertulia": {
@@ -90,10 +90,6 @@
       "title": "Zona del Metal",
       "category": "directo"
     },
-    "mas-que-una-intencion": {
-      "title": "Más que una intención",
-      "category": "directo"
-    },
     "el-gesto-mas-radical": {
       "title": "El Gesto Más Radical",
       "category": "directo"
@@ -125,13 +121,6 @@
           "end": "22:00",
           "show_id": "agora-sesion-kasual",
           "live": false
-        },
-        {
-          "start": "22:30",
-          "end": "00:00",
-          "show_id": "radikal-sonoro",
-          "live": false,
-          "crosses_midnight": true
         }
       ]
     },
@@ -146,15 +135,15 @@
           "live": false
         },
         {
-          "start": "19:30",
-          "end": "20:30",
-          "show_id": "salto-al-vacio",
+          "start": "17:00",
+          "end": "18:00",
+          "show_id": "ensenando-los-dientes",
           "live": false
         },
         {
-          "start": "21:30",
-          "end": "22:30",
-          "show_id": "ensenando-los-dientes",
+          "start": "19:30",
+          "end": "20:30",
+          "show_id": "salto-al-vacio",
           "live": false
         }
       ]
@@ -173,6 +162,12 @@
           "start": "17:30",
           "end": "18:30",
           "show_id": "teoria-de-cuerdos",
+          "live": false
+        },
+        {
+          "start": "20:00",
+          "end": "22:00",
+          "show_id": "radikal-sonoro",
           "live": false
         },
         {
@@ -239,12 +234,6 @@
           "start": "17:30",
           "end": "20:00",
           "show_id": "zona-del-metal",
-          "live": false
-        },
-        {
-          "start": "22:00",
-          "end": "23:00",
-          "show_id": "mas-que-una-intencion",
           "live": false
         }
       ]

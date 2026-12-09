@@ -4,9 +4,9 @@
   "station_id": 8,
   "schedule_type": "weekly",
   "timezone": "Europe/Vienna",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "source": "https://radiofabrik.at/programm/sendungen/",
-  "notes": "Generado automáticamente desde https://radiofabrik.at/programm/sendungen/ (snapshot 2026-12-08); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://radiofabrik.at/programm/sendungen/ (snapshot 2026-12-09); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -22,8 +22,8 @@
     }
   },
   "shows": {
-    "earl-s-black-ear-plough-anspruchsvolle-rockmusik-aus-genreub": {
-      "title": "Earl's Black Ear Plough. Anspruchsvolle Rockmusik aus genreübergreifenden Grenzbereichen.",
+    "trains-bells-das-zitatengestober-im-freien-radio": {
+      "title": "Trains&Bells. Das Zitatengestöber im Freien Radio.",
       "category": "directo"
     },
     "radiofabrik-von": {
@@ -38,72 +38,80 @@
       "title": "Frühschicht",
       "category": "directo"
     },
-    "kultradio-von-und-fur-kulturarbeiter-innen-und-ihre-institut": {
-      "title": "KULTradio. von und für Kulturarbeiter*innen und ihre Institutionen.",
-      "category": "directo"
-    },
-    "horbare-alpen-der-cipra-podcast-interviews-hintergrundgespra": {
-      "title": "Hörbare Alpen: Der CIPRA Podcast. Interviews, Hintergrundgespräche, Reportagen und Stimmen aus allen Alpenländern.",
-      "category": "directo"
-    },
     "stepping-to-the-a-m": {
       "title": "stepping to the a.m.",
       "category": "directo"
     },
-    "radiokappchen-marchen-und-geschichten-fur-jung-alt": {
-      "title": "Radiokäppchen. Märchen und Geschichten für Jung & Alt.",
+    "das-rote-mikro": {
+      "title": "Das rote Mikro",
+      "category": "directo"
+    },
+    "die-sonntagsmelodie-evergreens-und-raritaten-aus-einem-gro-e": {
+      "title": "Die Sonntagsmelodie. Evergreens und Raritäten aus einem großen Schellack und LP-Archiv mit Edith Schiller.",
       "category": "directo"
     },
     "hi-noon": {
       "title": "Hi Noon",
       "category": "directo"
     },
+    "ptasie-radio-vogelradio-die-sendung-aus-der-polnischen-schul": {
+      "title": "Ptasie Radio - Vogelradio - Die Sendung aus der Polnischen Schule in Salzburg",
+      "category": "directo"
+    },
     "groovy-afternoon": {
       "title": "Groovy Afternoon",
       "category": "directo"
     },
-    "radio-rockhouse-aktuelle-konzerttermine-interviews-house-inf": {
-      "title": "Radio Rockhouse. Aktuelle Konzerttermine, Interviews, House-Infos und mehr.",
+    "punk-in-a-box-a-metal-box-full-of-punk-from-the-90s": {
+      "title": "PUNK IN A BOX. A metal box full of Punk from the 90s.",
+      "category": "directo"
+    },
+    "ich-gesund-das-gesundheitsmagazin": {
+      "title": "Ich, gesund! Das Gesundheitsmagazin.",
+      "category": "directo"
+    },
+    "radio-attac-eine-andere-welt-ist-moglich-ubernahme-von-radio": {
+      "title": "radio%attac. Eine andere Welt ist möglich (Übernahme von Radio Orange, Wien).",
+      "category": "directo"
+    },
+    "gesprachsfunken-facetten-vieler-leben": {
+      "title": "Gesprächsfunken. Facetten vieler Leben",
       "category": "directo"
     },
     "playlistbattle": {
       "title": "Playlistbattle",
       "category": "directo"
     },
-    "frozine-das-akustische-infomagazin-von-radio-fro-in-linz": {
-      "title": "FROzine. Das akustische Infomagazin von Radio FRO in Linz.",
+    "flow-on-air-salzburg-kennen-lernen": {
+      "title": "Flow on Air: Salzburg kennen - lernen",
       "category": "directo"
     },
-    "das-radiofabrik-interview-zeit-zum-reden-zeit-zum-zuhoren": {
-      "title": "Das Radiofabrik Interview. Zeit zum Reden, Zeit zum Zuhören.",
+    "zwiespalt-der-guten-laune-satirische-betrachtungen": {
+      "title": "Zwiespalt der guten Laune. Satirische Betrachtungen..",
       "category": "directo"
     },
-    "cit-let-s-talk-about": {
-      "title": "CIT - Let's talk about...",
+    "die-gotterfunk-studiosessions-salzburger-bands-musikschaffen": {
+      "title": "Die Götterfunk Studiosessions. Salzburger Bands & Musikschaffende in Bild und Ton on Air.",
       "category": "directo"
     },
-    "kopfhorer-lieder-aus-sechs-jahrzehnten-popularer-musik": {
-      "title": "Kopfhörer. Lieder aus sechs Jahrzehnten populärer Musik",
+    "show-de-toilette-die-sendung-mit-dem-dystopischen-duo": {
+      "title": "Show de Toilette. Die Sendung mit dem Dystopischen Duo",
       "category": "directo"
     },
-    "don-t-spook-the-horse-die-sendung-ohne-pferd": {
-      "title": "Don't spook the Horse. Die Sendung ohne Pferd.",
-      "category": "directo"
-    },
-    "ras-sound-radio-roots-reggae-mit-cooler-ruler-cause-a-tree-c": {
-      "title": "Ras Sound Radio. Roots Reggae mit Cooler Ruler - 'cause a tree cannot grow without roots.",
+    "mitternachtsreigen-the-soundtrack-of-your-night": {
+      "title": "Mitternachtsreigen. The Soundtrack of Your Night",
       "category": "directo"
     }
   },
   "days": [
     {
-      "day": "tuesday",
-      "label": "Martes",
+      "day": "wednesday",
+      "label": "Miércoles",
       "programs": [
         {
           "start": "00:00",
           "end": "01:00",
-          "show_id": "earl-s-black-ear-plough-anspruchsvolle-rockmusik-aus-genreub",
+          "show_id": "trains-bells-das-zitatengestober-im-freien-radio",
           "live": false
         },
         {
@@ -126,36 +134,24 @@
         },
         {
           "start": "07:00",
-          "end": "07:30",
-          "show_id": "kultradio-von-und-fur-kulturarbeiter-innen-und-ihre-institut",
+          "end": "08:37",
+          "show_id": "fruhschicht",
           "live": false
         },
         {
-          "start": "07:30",
-          "end": "07:57",
-          "show_id": "horbare-alpen-der-cipra-podcast-interviews-hintergrundgespra",
-          "live": false
-        },
-        {
-          "start": "07:57",
+          "start": "08:37",
           "end": "09:00",
           "show_id": "stepping-to-the-a-m",
           "live": false
         },
         {
           "start": "09:00",
-          "end": "09:30",
-          "show_id": "radiokappchen-marchen-und-geschichten-fur-jung-alt",
+          "end": "10:00",
+          "show_id": "das-rote-mikro",
           "live": false
         },
         {
-          "start": "09:30",
-          "end": "10:06",
-          "show_id": "stepping-to-the-a-m",
-          "live": false
-        },
-        {
-          "start": "10:06",
+          "start": "10:00",
           "end": "11:00",
           "show_id": "stepping-to-the-a-m",
           "live": false
@@ -163,7 +159,7 @@
         {
           "start": "11:00",
           "end": "12:06",
-          "show_id": "earl-s-black-ear-plough-anspruchsvolle-rockmusik-aus-genreub",
+          "show_id": "die-sonntagsmelodie-evergreens-und-raritaten-aus-einem-gro-e",
           "live": false
         },
         {
@@ -174,6 +170,12 @@
         },
         {
           "start": "14:06",
+          "end": "14:55",
+          "show_id": "ptasie-radio-vogelradio-die-sendung-aus-der-polnischen-schul",
+          "live": false
+        },
+        {
+          "start": "14:55",
           "end": "15:00",
           "show_id": "groovy-afternoon",
           "live": false
@@ -181,67 +183,67 @@
         {
           "start": "15:00",
           "end": "16:00",
-          "show_id": "radio-rockhouse-aktuelle-konzerttermine-interviews-house-inf",
+          "show_id": "punk-in-a-box-a-metal-box-full-of-punk-from-the-90s",
           "live": false
         },
         {
           "start": "16:00",
-          "end": "16:30",
-          "show_id": "playlistbattle",
-          "live": false
-        },
-        {
-          "start": "16:30",
           "end": "17:00",
-          "show_id": "groovy-afternoon",
+          "show_id": "ich-gesund-das-gesundheitsmagazin",
           "live": false
         },
         {
           "start": "17:00",
-          "end": "17:50",
-          "show_id": "frozine-das-akustische-infomagazin-von-radio-fro-in-linz",
+          "end": "17:30",
+          "show_id": "radio-attac-eine-andere-welt-ist-moglich-ubernahme-von-radio",
           "live": false
         },
         {
-          "start": "17:50",
-          "end": "18:00",
-          "show_id": "playlistbattle",
-          "live": false
-        },
-        {
-          "start": "18:00",
+          "start": "17:30",
           "end": "18:30",
-          "show_id": "playlistbattle",
+          "show_id": "gesprachsfunken-facetten-vieler-leben",
           "live": false
         },
         {
           "start": "18:30",
-          "end": "19:06",
-          "show_id": "das-radiofabrik-interview-zeit-zum-reden-zeit-zum-zuhoren",
+          "end": "19:00",
+          "show_id": "playlistbattle",
           "live": false
         },
         {
-          "start": "19:06",
+          "start": "19:00",
           "end": "20:00",
-          "show_id": "cit-let-s-talk-about",
+          "show_id": "flow-on-air-salzburg-kennen-lernen",
           "live": false
         },
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "kopfhorer-lieder-aus-sechs-jahrzehnten-popularer-musik",
+          "show_id": "zwiespalt-der-guten-laune-satirische-betrachtungen",
           "live": false
         },
         {
           "start": "21:00",
+          "end": "21:54",
+          "show_id": "die-gotterfunk-studiosessions-salzburger-bands-musikschaffen",
+          "live": false
+        },
+        {
+          "start": "21:54",
           "end": "22:00",
-          "show_id": "don-t-spook-the-horse-die-sendung-ohne-pferd",
+          "show_id": "playlistbattle",
           "live": false
         },
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "ras-sound-radio-roots-reggae-mit-cooler-ruler-cause-a-tree-c",
+          "show_id": "show-de-toilette-die-sendung-mit-dem-dystopischen-duo",
+          "live": false
+        },
+        {
+          "start": "23:00",
+          "end": "24:00",
+          "show_id": "mitternachtsreigen-the-soundtrack-of-your-night",
           "live": false
         }
       ]
