@@ -4,9 +4,9 @@
   "station_id": 142,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "source": "https://www.agorasolradio.org/programacion/",
-  "notes": "Generado automáticamente desde https://www.agorasolradio.org/programacion/ (snapshot 2026-12-10); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.agorasolradio.org/programacion/ (snapshot 2026-12-11); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -22,6 +22,10 @@
     }
   },
   "shows": {
+    "istericas-o-historicas": {
+      "title": "istéricas... ¿o históricas?",
+      "category": "directo"
+    },
     "tiempo-de-jazz": {
       "title": "Tiempo de Jazz",
       "category": "directo"
@@ -104,6 +108,12 @@
       "day": "monday",
       "label": "Lunes",
       "programs": [
+        {
+          "start": "14:30",
+          "end": "15:30",
+          "show_id": "istericas-o-historicas",
+          "live": false
+        },
         {
           "start": "16:00",
           "end": "18:00",
