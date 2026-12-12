@@ -4,9 +4,9 @@
   "station_id": 20,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "source": "https://www.radioutopia.org.es/parrilla-2026/",
-  "notes": "Generado automáticamente desde https://www.radioutopia.org.es/parrilla-2026/ (snapshot 2026-12-11); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.radioutopia.org.es/parrilla-2026/ (snapshot 2026-12-12); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -148,10 +148,6 @@
     },
     "primera-segunda-y-tercera-semana-de-mes": {
       "title": "Primera, segunda y tercera semana de mes",
-      "category": "directo"
-    },
-    "frecuencia-fantasma": {
-      "title": "Frecuencia Fantasma",
       "category": "directo"
     },
     "descontrol-sonoro": {
@@ -432,12 +428,6 @@
           "start": "16:00",
           "end": "17:00",
           "show_id": "especiales-radionovelas-y-teatro-leido",
-          "live": false
-        },
-        {
-          "start": "17:00",
-          "end": "19:00",
-          "show_id": "frecuencia-fantasma",
           "live": false
         },
         {
