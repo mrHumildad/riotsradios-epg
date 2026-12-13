@@ -4,9 +4,9 @@
   "station_id": 17,
   "schedule_type": "weekly",
   "timezone": "Europe/Paris",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "source": "https://radio-libertaire.org/podcast/z_commun/tableau.php",
-  "notes": "Generado automáticamente desde https://radio-libertaire.org/podcast/z_commun/tableau.php (snapshot 2026-12-12); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://radio-libertaire.org/podcast/z_commun/tableau.php (snapshot 2026-12-13); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -24,6 +24,10 @@
   "shows": {
     "nuit-noire-2eme-partie": {
       "title": "Nuit noire (2ème partie)",
+      "category": "directo"
+    },
+    "femmes-libres-rediff": {
+      "title": "Femmes libres (rediff)",
       "category": "directo"
     },
     "lundi-matin": {
@@ -58,6 +62,10 @@
       "title": "Nuit noire (1ère partie)",
       "category": "directo"
     },
+    "faites-nous-des-chansons-rediff": {
+      "title": "Faites-nous des chansons (rediff)",
+      "category": "directo"
+    },
     "un-classique-s-il-vous-plait": {
       "title": "Un classique, s’il vous plaît !",
       "category": "directo"
@@ -88,6 +96,10 @@
     },
     "wreck-this-mess": {
       "title": "Wreck this mess",
+      "category": "directo"
+    },
+    "bulles-noires-rediff": {
+      "title": "Bulles noires (rediff)",
       "category": "directo"
     },
     "l-entonnoir": {
@@ -126,6 +138,10 @@
       "title": "Blues en liberté",
       "category": "directo"
     },
+    "chroniques-rebelles-rediff": {
+      "title": "Chroniques rebelles (rediff)",
+      "category": "directo"
+    },
     "livres-en-luttes": {
       "title": "Livres en luttes",
       "category": "directo"
@@ -140,6 +156,10 @@
     },
     "bibliomanie": {
       "title": "Bibliomanie",
+      "category": "directo"
+    },
+    "l-autre-voix-de-l-amerique-rediff": {
+      "title": "L’Autre Voix de l’Amérique (rediff)",
       "category": "directo"
     },
     "si-vis-pacem": {
@@ -162,8 +182,16 @@
       "title": "Sure shots",
       "category": "directo"
     },
+    "trous-noirs-rediff": {
+      "title": "Trous Noirs (rediff)",
+      "category": "directo"
+    },
     "medias-et-antifascisme": {
       "title": "Médias et antifascisme",
+      "category": "directo"
+    },
+    "le-proton-se-rebiffe-rediff": {
+      "title": "Le proton se rebiffe (rediff)",
       "category": "directo"
     },
     "les-oreilles-libres": {
@@ -184,6 +212,10 @@
     },
     "les-amis-d-orwell": {
       "title": "Les amis d’Orwell",
+      "category": "directo"
+    },
+    "ideaux-et-debats-rediff": {
+      "title": "Idéaux et débats (rediff)",
       "category": "directo"
     },
     "reveil-hip-hop": {
@@ -258,8 +290,14 @@
       "programs": [
         {
           "start": "00:30",
-          "end": "11:00",
+          "end": "09:00",
           "show_id": "nuit-noire-2eme-partie",
+          "live": false
+        },
+        {
+          "start": "09:00",
+          "end": "11:00",
+          "show_id": "femmes-libres-rediff",
           "live": false
         },
         {
@@ -317,6 +355,12 @@
       "label": "Martes",
       "programs": [
         {
+          "start": "08:30",
+          "end": "10:30",
+          "show_id": "faites-nous-des-chansons-rediff",
+          "live": false
+        },
+        {
           "start": "10:30",
           "end": "12:30",
           "show_id": "un-classique-s-il-vous-plait",
@@ -370,6 +414,12 @@
       "day": "wednesday",
       "label": "Miércoles",
       "programs": [
+        {
+          "start": "07:30",
+          "end": "09:30",
+          "show_id": "bulles-noires-rediff",
+          "live": false
+        },
         {
           "start": "09:30",
           "end": "10:30",
@@ -431,6 +481,12 @@
       "label": "Jueves",
       "programs": [
         {
+          "start": "09:00",
+          "end": "11:00",
+          "show_id": "chroniques-rebelles-rediff",
+          "live": false
+        },
+        {
           "start": "11:00",
           "end": "12:00",
           "show_id": "livres-en-luttes",
@@ -450,8 +506,14 @@
         },
         {
           "start": "15:00",
-          "end": "18:00",
+          "end": "16:30",
           "show_id": "bibliomanie",
+          "live": false
+        },
+        {
+          "start": "16:30",
+          "end": "18:00",
+          "show_id": "l-autre-voix-de-l-amerique-rediff",
           "live": false
         },
         {
@@ -486,14 +548,26 @@
       "programs": [
         {
           "start": "00:00",
-          "end": "11:30",
+          "end": "09:30",
           "show_id": "sure-shots",
           "live": false
         },
         {
+          "start": "09:30",
+          "end": "11:30",
+          "show_id": "trous-noirs-rediff",
+          "live": false
+        },
+        {
           "start": "11:30",
-          "end": "14:30",
+          "end": "13:00",
           "show_id": "medias-et-antifascisme",
+          "live": false
+        },
+        {
+          "start": "13:00",
+          "end": "14:30",
+          "show_id": "le-proton-se-rebiffe-rediff",
           "live": false
         },
         {
@@ -522,8 +596,14 @@
         },
         {
           "start": "21:00",
-          "end": "21:30",
+          "end": "22:30",
           "show_id": "les-amis-d-orwell",
+          "live": false
+        },
+        {
+          "start": "22:30",
+          "end": "23:00",
+          "show_id": "ideaux-et-debats-rediff",
           "live": false
         }
       ]
