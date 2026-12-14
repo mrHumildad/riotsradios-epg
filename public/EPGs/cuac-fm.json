@@ -4,9 +4,9 @@
   "station_id": 126,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "source": "https://cuacfm.org/radioco/programmes/",
-  "notes": "Generado automáticamente desde https://cuacfm.org/radioco/programmes/ (snapshot 2026-12-13); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://cuacfm.org/radioco/programmes/ (snapshot 2026-12-14); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -42,8 +42,8 @@
       "title": ", con Cintia García, Cristina Varela, Guillermo Gantes y Ramón Rivas.",
       "category": "directo"
     },
-    "rs-en-cuac-fm-103-4": {
-      "title": "rs., en Cuac FM 103.4.",
+    "desde-el-14-de-octubre-de-2009-de-esa-epoca-solo-se-conserva": {
+      "title": "desde el 14 de octubre de 2009. De esa época solo se conservan los diez programas de marzo a mayo de 2010 que el propio equipo subió a iVoox",
       "category": "directo"
     },
     "alternando-con-radio-prometea-participaron-tamen-entre-outra": {
@@ -89,7 +89,7 @@
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "rs-en-cuac-fm-103-4",
+          "show_id": "desde-el-14-de-octubre-de-2009-de-esa-epoca-solo-se-conserva",
           "live": false
         },
         {
@@ -137,7 +137,7 @@
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "rs-en-cuac-fm-103-4",
+          "show_id": "desde-el-14-de-octubre-de-2009-de-esa-epoca-solo-se-conserva",
           "live": false
         },
         {
@@ -185,7 +185,7 @@
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "rs-en-cuac-fm-103-4",
+          "show_id": "desde-el-14-de-octubre-de-2009-de-esa-epoca-solo-se-conserva",
           "live": false
         },
         {
@@ -233,7 +233,7 @@
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "rs-en-cuac-fm-103-4",
+          "show_id": "desde-el-14-de-octubre-de-2009-de-esa-epoca-solo-se-conserva",
           "live": false
         },
         {
@@ -281,7 +281,7 @@
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "rs-en-cuac-fm-103-4",
+          "show_id": "desde-el-14-de-octubre-de-2009-de-esa-epoca-solo-se-conserva",
           "live": false
         },
         {
