@@ -4,9 +4,9 @@
   "station_id": 131,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "source": "https://sapo.radiobot.org/parrilla_cards.php?station=ovejas",
-  "notes": "Generado automáticamente desde https://sapo.radiobot.org/parrilla_cards.php?station=ovejas (snapshot 2026-12-14); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://sapo.radiobot.org/parrilla_cards.php?station=ovejas (snapshot 2026-12-16); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -46,8 +46,8 @@
       "title": "dando un repaso al panorama musical del estado e internacional, dando una vuelta por grupos de #rock #punk #ska #metal #punkrock #hc y disfr",
       "category": "directo"
     },
-    "skandalo-en-las-ondas-es-un-programa-de-radio-centrado-en-el": {
-      "title": "Skándalo en las ondas es un programa de radio centrado en el ska, reggae y rocksteady, con algunos toques de soul. Desde lo que se hacía en",
+    "ahora-en-directo": {
+      "title": "▶️ AHORA EN DIRECTO",
       "category": "directo"
     },
     "programa-sobre-el-punk-y-sus-derivados-emitido-desde-iruna-e": {
@@ -105,8 +105,8 @@
   },
   "days": [
     {
-      "day": "monday",
-      "label": "Lunes",
+      "day": "wednesday",
+      "label": "Miércoles",
       "programs": [
         {
           "start": "00:00",
@@ -147,8 +147,8 @@
         {
           "start": "06:00",
           "end": "07:00",
-          "show_id": "skandalo-en-las-ondas-es-un-programa-de-radio-centrado-en-el",
-          "live": false
+          "show_id": "ahora-en-directo",
+          "live": true
         },
         {
           "start": "07:00",

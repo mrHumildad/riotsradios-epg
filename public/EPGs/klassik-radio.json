@@ -4,9 +4,9 @@
   "station_id": 150,
   "schedule_type": "weekly",
   "timezone": "Europe/Berlin",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "source": "https://www.klassikradio.de/programm/",
-  "notes": "Generado automáticamente desde https://www.klassikradio.de/programm/ (snapshot 2026-12-14); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.klassikradio.de/programm/ (snapshot 2026-12-16); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -44,10 +44,6 @@
     },
     "klara-jager": {
       "title": "Klara Jäger",
-      "category": "directo"
-    },
-    "thomas-ohrner": {
-      "title": "Thomas Ohrner",
       "category": "directo"
     },
     "klassik-radio-movie-evita-helling": {
@@ -145,7 +141,7 @@
         {
           "start": "07:00",
           "end": "12:00",
-          "show_id": "thomas-ohrner",
+          "show_id": "stefan-ibelshauser",
           "live": false
         },
         {
@@ -193,7 +189,7 @@
         {
           "start": "07:00",
           "end": "12:00",
-          "show_id": "thomas-ohrner",
+          "show_id": "stefan-ibelshauser",
           "live": false
         },
         {

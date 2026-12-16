@@ -4,9 +4,9 @@
   "station_id": 126,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "source": "https://cuacfm.org/radioco/programmes/",
-  "notes": "Generado automáticamente desde https://cuacfm.org/radioco/programmes/ (snapshot 2026-12-14); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://cuacfm.org/radioco/programmes/ (snapshot 2026-12-16); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -22,6 +22,10 @@
     }
   },
   "shows": {
+    "temporadas": {
+      "title": "(temporadas",
+      "category": "directo"
+    },
     "mas-informacion": {
       "title": "Más Información",
       "category": "directo"
@@ -30,20 +34,24 @@
       "title": "Más La Cafetera en:",
       "category": "directo"
     },
-    "de-la-manana-en-el-103-4-de-cuac-fm": {
-      "title": "de la mañana en el 103.4 de CUAC FM",
-      "category": "directo"
-    },
     "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo": {
       "title": "oras en el 103.4 FM y en http://cuacfm.org/directo.",
       "category": "directo"
     },
-    "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r": {
-      "title": ", con Cintia García, Cristina Varela, Guillermo Gantes y Ramón Rivas.",
+    "de-la-manana-en-el-103-4-de-cuac-fm": {
+      "title": "de la mañana en el 103.4 de CUAC FM",
       "category": "directo"
     },
-    "desde-el-14-de-octubre-de-2009-de-esa-epoca-solo-se-conserva": {
-      "title": "desde el 14 de octubre de 2009. De esa época solo se conservan los diez programas de marzo a mayo de 2010 que el propio equipo subió a iVoox",
+    "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa": {
+      "title": "desde finales de 2009 hasta junio de 2014; en su última etapa se presentó también como «La mar de cosas». Paco Dotras falleció en septiembre",
+      "category": "directo"
+    },
+    "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor": {
+      "title": ", hasta mayo de 2014), y volvió en octubre de 2022 con la temporada 9. De la primera etapa se conservan la sesión de Frances Lerouge (2012),",
+      "category": "directo"
+    },
+    "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r": {
+      "title": ", con Cintia García, Cristina Varela, Guillermo Gantes y Ramón Rivas.",
       "category": "directo"
     },
     "alternando-con-radio-prometea-participaron-tamen-entre-outra": {
@@ -57,6 +65,12 @@
       "label": "Lunes",
       "programs": [
         {
+          "start": "01:00",
+          "end": "08:00",
+          "show_id": "temporadas",
+          "live": false
+        },
+        {
           "start": "11:00",
           "end": "12:00",
           "show_id": "mas-informacion",
@@ -69,6 +83,12 @@
           "live": false
         },
         {
+          "start": "18:00",
+          "end": "19:00",
+          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
+          "live": true
+        },
+        {
           "start": "19:00",
           "end": "20:00",
           "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
@@ -77,19 +97,19 @@
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
-          "live": true
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
         },
         {
           "start": "21:00",
           "end": "22:00",
-          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "show_id": "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor",
           "live": false
         },
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "desde-el-14-de-octubre-de-2009-de-esa-epoca-solo-se-conserva",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
           "live": false
         },
         {
@@ -105,6 +125,12 @@
       "label": "Martes",
       "programs": [
         {
+          "start": "01:00",
+          "end": "08:00",
+          "show_id": "temporadas",
+          "live": false
+        },
+        {
           "start": "11:00",
           "end": "12:00",
           "show_id": "mas-informacion",
@@ -117,6 +143,12 @@
           "live": false
         },
         {
+          "start": "18:00",
+          "end": "19:00",
+          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
+          "live": true
+        },
+        {
           "start": "19:00",
           "end": "20:00",
           "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
@@ -125,19 +157,19 @@
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
-          "live": true
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
         },
         {
           "start": "21:00",
           "end": "22:00",
-          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "show_id": "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor",
           "live": false
         },
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "desde-el-14-de-octubre-de-2009-de-esa-epoca-solo-se-conserva",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
           "live": false
         },
         {
@@ -153,6 +185,12 @@
       "label": "Miércoles",
       "programs": [
         {
+          "start": "01:00",
+          "end": "08:00",
+          "show_id": "temporadas",
+          "live": false
+        },
+        {
           "start": "11:00",
           "end": "12:00",
           "show_id": "mas-informacion",
@@ -165,6 +203,12 @@
           "live": false
         },
         {
+          "start": "18:00",
+          "end": "19:00",
+          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
+          "live": true
+        },
+        {
           "start": "19:00",
           "end": "20:00",
           "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
@@ -173,19 +217,19 @@
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
-          "live": true
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
         },
         {
           "start": "21:00",
           "end": "22:00",
-          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "show_id": "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor",
           "live": false
         },
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "desde-el-14-de-octubre-de-2009-de-esa-epoca-solo-se-conserva",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
           "live": false
         },
         {
@@ -201,6 +245,12 @@
       "label": "Jueves",
       "programs": [
         {
+          "start": "01:00",
+          "end": "08:00",
+          "show_id": "temporadas",
+          "live": false
+        },
+        {
           "start": "11:00",
           "end": "12:00",
           "show_id": "mas-informacion",
@@ -213,6 +263,12 @@
           "live": false
         },
         {
+          "start": "18:00",
+          "end": "19:00",
+          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
+          "live": true
+        },
+        {
           "start": "19:00",
           "end": "20:00",
           "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
@@ -221,19 +277,19 @@
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
-          "live": true
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
         },
         {
           "start": "21:00",
           "end": "22:00",
-          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "show_id": "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor",
           "live": false
         },
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "desde-el-14-de-octubre-de-2009-de-esa-epoca-solo-se-conserva",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
           "live": false
         },
         {
@@ -249,6 +305,12 @@
       "label": "Viernes",
       "programs": [
         {
+          "start": "01:00",
+          "end": "08:00",
+          "show_id": "temporadas",
+          "live": false
+        },
+        {
           "start": "11:00",
           "end": "12:00",
           "show_id": "mas-informacion",
@@ -261,6 +323,12 @@
           "live": false
         },
         {
+          "start": "18:00",
+          "end": "19:00",
+          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
+          "live": true
+        },
+        {
           "start": "19:00",
           "end": "20:00",
           "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
@@ -269,19 +337,19 @@
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
-          "live": true
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
         },
         {
           "start": "21:00",
           "end": "22:00",
-          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "show_id": "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor",
           "live": false
         },
         {
           "start": "22:00",
           "end": "23:00",
-          "show_id": "desde-el-14-de-octubre-de-2009-de-esa-epoca-solo-se-conserva",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
           "live": false
         },
         {
