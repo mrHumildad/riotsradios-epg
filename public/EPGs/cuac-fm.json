@@ -4,9 +4,9 @@
   "station_id": 126,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "source": "https://cuacfm.org/radioco/programmes/",
-  "notes": "Generado automáticamente desde https://cuacfm.org/radioco/programmes/ (snapshot 2026-12-16); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://cuacfm.org/radioco/programmes/ (snapshot 2026-12-17); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -34,16 +34,24 @@
       "title": "Más La Cafetera en:",
       "category": "directo"
     },
-    "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo": {
-      "title": "oras en el 103.4 FM y en http://cuacfm.org/directo.",
-      "category": "directo"
-    },
-    "de-la-manana-en-el-103-4-de-cuac-fm": {
-      "title": "de la mañana en el 103.4 de CUAC FM",
+    "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-": {
+      "title": "de enero a mayo de 2014. Se conservan trece programas, uno de ellos incompleto, recuperados de iVoox y de las grabaciones de la emisora; los",
       "category": "directo"
     },
     "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa": {
       "title": "desde finales de 2009 hasta junio de 2014; en su última etapa se presentó también como «La mar de cosas». Paco Dotras falleció en septiembre",
+      "category": "directo"
+    },
+    "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo": {
+      "title": "oras en el 103.4 FM y en http://cuacfm.org/directo.",
+      "category": "directo"
+    },
+    "se-conservan-42-de-los-45-programas-del-0-al-44-recuperados-": {
+      "title": ". Se conservan 42 de los 45 programas (del 0 al 44), recuperados de su archivo en archive.org, SoundCloud y Mixcloud; en RadioCo la ...",
+      "category": "directo"
+    },
+    "desde-2010-se-conservan-los-33-programas-de-diciembre-de-201": {
+      "title": "desde 2010. Se conservan los 33 programas de diciembre de 2011 a julio de 2012, recuperados en 2026 de sus podcasts en Podomatic e iVoox.",
       "category": "directo"
     },
     "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor": {
@@ -54,8 +62,8 @@
       "title": ", con Cintia García, Cristina Varela, Guillermo Gantes y Ramón Rivas.",
       "category": "directo"
     },
-    "alternando-con-radio-prometea-participaron-tamen-entre-outra": {
-      "title": ", alternando con Radio Prometea. Participaron tamén, entre outras persoas, Pepe Lado, Mariola Mourelo e Carmen Cotelo coa sección «Carmen Cr",
+    "ata-xuno-de-2015-cinco-tempadas-e-155-edicions-so-sei-que-no": {
+      "title": "ata xuño de 2015: cinco tempadas e 155 edicións. «Só sei que non sei nada, pero se quero, algo podo conhecer.»",
       "category": "directo"
     }
   },
@@ -83,6 +91,18 @@
           "live": false
         },
         {
+          "start": "15:00",
+          "end": "16:00",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "live": false
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
+        },
+        {
           "start": "18:00",
           "end": "19:00",
           "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
@@ -91,13 +111,13 @@
         {
           "start": "19:00",
           "end": "20:00",
-          "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
+          "show_id": "se-conservan-42-de-los-45-programas-del-0-al-44-recuperados-",
           "live": false
         },
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "show_id": "desde-2010-se-conservan-los-33-programas-de-diciembre-de-201",
           "live": false
         },
         {
@@ -115,7 +135,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "alternando-con-radio-prometea-participaron-tamen-entre-outra",
+          "show_id": "ata-xuno-de-2015-cinco-tempadas-e-155-edicions-so-sei-que-no",
           "live": false
         }
       ]
@@ -143,6 +163,18 @@
           "live": false
         },
         {
+          "start": "15:00",
+          "end": "16:00",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "live": false
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
+        },
+        {
           "start": "18:00",
           "end": "19:00",
           "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
@@ -151,13 +183,13 @@
         {
           "start": "19:00",
           "end": "20:00",
-          "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
+          "show_id": "se-conservan-42-de-los-45-programas-del-0-al-44-recuperados-",
           "live": false
         },
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "show_id": "desde-2010-se-conservan-los-33-programas-de-diciembre-de-201",
           "live": false
         },
         {
@@ -175,7 +207,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "alternando-con-radio-prometea-participaron-tamen-entre-outra",
+          "show_id": "ata-xuno-de-2015-cinco-tempadas-e-155-edicions-so-sei-que-no",
           "live": false
         }
       ]
@@ -203,6 +235,18 @@
           "live": false
         },
         {
+          "start": "15:00",
+          "end": "16:00",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "live": false
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
+        },
+        {
           "start": "18:00",
           "end": "19:00",
           "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
@@ -211,13 +255,13 @@
         {
           "start": "19:00",
           "end": "20:00",
-          "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
+          "show_id": "se-conservan-42-de-los-45-programas-del-0-al-44-recuperados-",
           "live": false
         },
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "show_id": "desde-2010-se-conservan-los-33-programas-de-diciembre-de-201",
           "live": false
         },
         {
@@ -235,7 +279,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "alternando-con-radio-prometea-participaron-tamen-entre-outra",
+          "show_id": "ata-xuno-de-2015-cinco-tempadas-e-155-edicions-so-sei-que-no",
           "live": false
         }
       ]
@@ -263,6 +307,18 @@
           "live": false
         },
         {
+          "start": "15:00",
+          "end": "16:00",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "live": false
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
+        },
+        {
           "start": "18:00",
           "end": "19:00",
           "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
@@ -271,13 +327,13 @@
         {
           "start": "19:00",
           "end": "20:00",
-          "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
+          "show_id": "se-conservan-42-de-los-45-programas-del-0-al-44-recuperados-",
           "live": false
         },
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "show_id": "desde-2010-se-conservan-los-33-programas-de-diciembre-de-201",
           "live": false
         },
         {
@@ -295,7 +351,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "alternando-con-radio-prometea-participaron-tamen-entre-outra",
+          "show_id": "ata-xuno-de-2015-cinco-tempadas-e-155-edicions-so-sei-que-no",
           "live": false
         }
       ]
@@ -323,6 +379,18 @@
           "live": false
         },
         {
+          "start": "15:00",
+          "end": "16:00",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "live": false
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
+        },
+        {
           "start": "18:00",
           "end": "19:00",
           "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
@@ -331,13 +399,13 @@
         {
           "start": "19:00",
           "end": "20:00",
-          "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
+          "show_id": "se-conservan-42-de-los-45-programas-del-0-al-44-recuperados-",
           "live": false
         },
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "show_id": "desde-2010-se-conservan-los-33-programas-de-diciembre-de-201",
           "live": false
         },
         {
@@ -355,7 +423,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "alternando-con-radio-prometea-participaron-tamen-entre-outra",
+          "show_id": "ata-xuno-de-2015-cinco-tempadas-e-155-edicions-so-sei-que-no",
           "live": false
         }
       ]
