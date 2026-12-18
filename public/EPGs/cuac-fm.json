@@ -4,9 +4,9 @@
   "station_id": 126,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "source": "https://cuacfm.org/radioco/programmes/",
-  "notes": "Generado automáticamente desde https://cuacfm.org/radioco/programmes/ (snapshot 2026-12-17); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://cuacfm.org/radioco/programmes/ (snapshot 2026-12-18); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -34,8 +34,8 @@
       "title": "Más La Cafetera en:",
       "category": "directo"
     },
-    "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-": {
-      "title": "de enero a mayo de 2014. Se conservan trece programas, uno de ellos incompleto, recuperados de iVoox y de las grabaciones de la emisora; los",
+    "de-abril-a-junio-de-2014-los-programas-se-han-recuperado-de-": {
+      "title": "de abril a junio de 2014. Los programas se han recuperado de las grabaciones de la emisora.",
       "category": "directo"
     },
     "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa": {
@@ -46,8 +46,8 @@
       "title": "oras en el 103.4 FM y en http://cuacfm.org/directo.",
       "category": "directo"
     },
-    "se-conservan-42-de-los-45-programas-del-0-al-44-recuperados-": {
-      "title": ". Se conservan 42 de los 45 programas (del 0 al 44), recuperados de su archivo en archive.org, SoundCloud y Mixcloud; en RadioCo la ...",
+    "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-": {
+      "title": "de enero a mayo de 2014. Se conservan trece programas, uno de ellos incompleto, recuperados de iVoox y de las grabaciones de la emisora; los",
       "category": "directo"
     },
     "desde-2010-se-conservan-los-33-programas-de-diciembre-de-201": {
@@ -62,8 +62,8 @@
       "title": ", con Cintia García, Cristina Varela, Guillermo Gantes y Ramón Rivas.",
       "category": "directo"
     },
-    "ata-xuno-de-2015-cinco-tempadas-e-155-edicions-so-sei-que-no": {
-      "title": "ata xuño de 2015: cinco tempadas e 155 edicións. «Só sei que non sei nada, pero se quero, algo podo conhecer.»",
+    "entre-decembro-de-2012-e-xuno-de-2013-os-programas-recuperar": {
+      "title": "entre decembro de 2012 e xuño de 2013. Os programas recuperáronse do podcast do programa en iVoox.",
       "category": "directo"
     }
   },
@@ -93,7 +93,7 @@
         {
           "start": "15:00",
           "end": "16:00",
-          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "show_id": "de-abril-a-junio-de-2014-los-programas-se-han-recuperado-de-",
           "live": false
         },
         {
@@ -111,7 +111,7 @@
         {
           "start": "19:00",
           "end": "20:00",
-          "show_id": "se-conservan-42-de-los-45-programas-del-0-al-44-recuperados-",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
           "live": false
         },
         {
@@ -135,7 +135,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "ata-xuno-de-2015-cinco-tempadas-e-155-edicions-so-sei-que-no",
+          "show_id": "entre-decembro-de-2012-e-xuno-de-2013-os-programas-recuperar",
           "live": false
         }
       ]
@@ -165,7 +165,7 @@
         {
           "start": "15:00",
           "end": "16:00",
-          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "show_id": "de-abril-a-junio-de-2014-los-programas-se-han-recuperado-de-",
           "live": false
         },
         {
@@ -183,7 +183,7 @@
         {
           "start": "19:00",
           "end": "20:00",
-          "show_id": "se-conservan-42-de-los-45-programas-del-0-al-44-recuperados-",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
           "live": false
         },
         {
@@ -207,7 +207,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "ata-xuno-de-2015-cinco-tempadas-e-155-edicions-so-sei-que-no",
+          "show_id": "entre-decembro-de-2012-e-xuno-de-2013-os-programas-recuperar",
           "live": false
         }
       ]
@@ -237,7 +237,7 @@
         {
           "start": "15:00",
           "end": "16:00",
-          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "show_id": "de-abril-a-junio-de-2014-los-programas-se-han-recuperado-de-",
           "live": false
         },
         {
@@ -255,7 +255,7 @@
         {
           "start": "19:00",
           "end": "20:00",
-          "show_id": "se-conservan-42-de-los-45-programas-del-0-al-44-recuperados-",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
           "live": false
         },
         {
@@ -279,7 +279,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "ata-xuno-de-2015-cinco-tempadas-e-155-edicions-so-sei-que-no",
+          "show_id": "entre-decembro-de-2012-e-xuno-de-2013-os-programas-recuperar",
           "live": false
         }
       ]
@@ -309,7 +309,7 @@
         {
           "start": "15:00",
           "end": "16:00",
-          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "show_id": "de-abril-a-junio-de-2014-los-programas-se-han-recuperado-de-",
           "live": false
         },
         {
@@ -327,7 +327,7 @@
         {
           "start": "19:00",
           "end": "20:00",
-          "show_id": "se-conservan-42-de-los-45-programas-del-0-al-44-recuperados-",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
           "live": false
         },
         {
@@ -351,7 +351,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "ata-xuno-de-2015-cinco-tempadas-e-155-edicions-so-sei-que-no",
+          "show_id": "entre-decembro-de-2012-e-xuno-de-2013-os-programas-recuperar",
           "live": false
         }
       ]
@@ -381,7 +381,7 @@
         {
           "start": "15:00",
           "end": "16:00",
-          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "show_id": "de-abril-a-junio-de-2014-los-programas-se-han-recuperado-de-",
           "live": false
         },
         {
@@ -399,7 +399,7 @@
         {
           "start": "19:00",
           "end": "20:00",
-          "show_id": "se-conservan-42-de-los-45-programas-del-0-al-44-recuperados-",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
           "live": false
         },
         {
@@ -423,7 +423,7 @@
         {
           "start": "23:00",
           "end": "24:00",
-          "show_id": "ata-xuno-de-2015-cinco-tempadas-e-155-edicions-so-sei-que-no",
+          "show_id": "entre-decembro-de-2012-e-xuno-de-2013-os-programas-recuperar",
           "live": false
         }
       ]
