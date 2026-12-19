@@ -1,0 +1,432 @@
+{
+  "version": "2.0",
+  "station": "Cuac FM",
+  "station_id": 126,
+  "schedule_type": "weekly",
+  "timezone": "Europe/Madrid",
+  "last_updated": "2026-12-19",
+  "source": "https://cuacfm.org/radioco/programmes/",
+  "notes": "Generado automáticamente desde https://cuacfm.org/radioco/programmes/ (snapshot 2026-12-19); revisar data/epg-report.json.",
+  "generator": "scripts/convert-raw-epg.mjs",
+  "metadata": {
+    "categories": {
+      "musica": "Música",
+      "directo": "Directo",
+      "podcast": "Podcast / repetición",
+      "especial": "Especial",
+      "taller": "Taller / educación"
+    },
+    "default_filler": {
+      "title": "Música",
+      "category": "musica"
+    }
+  },
+  "shows": {
+    "temporadas": {
+      "title": "(temporadas",
+      "category": "directo"
+    },
+    "mas-informacion": {
+      "title": "Más Información",
+      "category": "directo"
+    },
+    "de-la-manana-en-el-103-4-de-cuac-fm": {
+      "title": "de la mañana en el 103.4 de CUAC FM",
+      "category": "directo"
+    },
+    "de-abril-a-junio-de-2014-los-programas-se-han-recuperado-de-": {
+      "title": "de abril a junio de 2014. Los programas se han recuperado de las grabaciones de la emisora.",
+      "category": "directo"
+    },
+    "desde": {
+      "title": "desde ...",
+      "category": "directo"
+    },
+    "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo": {
+      "title": "oras en el 103.4 FM y en http://cuacfm.org/directo.",
+      "category": "directo"
+    },
+    "a-antiga-hora-de-malo-sera-en-xuno-de-2010-pasou-aos-mercore": {
+      "title": ", á antiga hora de Malo Será; en xuño de 2010 pasou aos mércores ás 20 h e seguiu ata comezos de 2011, cando volveu Malo Será v.2. Consérvan",
+      "category": "directo"
+    },
+    "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa": {
+      "title": "desde finales de 2009 hasta junio de 2014; en su última etapa se presentó también como «La mar de cosas». Paco Dotras falleció en septiembre",
+      "category": "directo"
+    },
+    "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor": {
+      "title": ", hasta mayo de 2014), y volvió en octubre de 2022 con la temporada 9. De la primera etapa se conservan la sesión de Frances Lerouge (2012),",
+      "category": "directo"
+    },
+    "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r": {
+      "title": ", con Cintia García, Cristina Varela, Guillermo Gantes y Ramón Rivas.",
+      "category": "directo"
+    },
+    "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-": {
+      "title": "de enero a mayo de 2014. Se conservan trece programas, uno de ellos incompleto, recuperados de iVoox y de las grabaciones de la emisora; los",
+      "category": "directo"
+    }
+  },
+  "days": [
+    {
+      "day": "monday",
+      "label": "Lunes",
+      "programs": [
+        {
+          "start": "01:00",
+          "end": "08:00",
+          "show_id": "temporadas",
+          "live": false
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "show_id": "mas-informacion",
+          "live": false
+        },
+        {
+          "start": "12:00",
+          "end": "14:00",
+          "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
+          "live": false
+        },
+        {
+          "start": "15:00",
+          "end": "16:00",
+          "show_id": "de-abril-a-junio-de-2014-los-programas-se-han-recuperado-de-",
+          "live": false
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "show_id": "desde",
+          "live": false
+        },
+        {
+          "start": "18:00",
+          "end": "19:00",
+          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
+          "live": true
+        },
+        {
+          "start": "19:00",
+          "end": "20:00",
+          "show_id": "a-antiga-hora-de-malo-sera-en-xuno-de-2010-pasou-aos-mercore",
+          "live": false
+        },
+        {
+          "start": "20:00",
+          "end": "21:00",
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
+        },
+        {
+          "start": "21:00",
+          "end": "22:00",
+          "show_id": "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor",
+          "live": false
+        },
+        {
+          "start": "22:00",
+          "end": "23:00",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "live": false
+        },
+        {
+          "start": "23:00",
+          "end": "24:00",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "live": false
+        }
+      ]
+    },
+    {
+      "day": "tuesday",
+      "label": "Martes",
+      "programs": [
+        {
+          "start": "01:00",
+          "end": "08:00",
+          "show_id": "temporadas",
+          "live": false
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "show_id": "mas-informacion",
+          "live": false
+        },
+        {
+          "start": "12:00",
+          "end": "14:00",
+          "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
+          "live": false
+        },
+        {
+          "start": "15:00",
+          "end": "16:00",
+          "show_id": "de-abril-a-junio-de-2014-los-programas-se-han-recuperado-de-",
+          "live": false
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "show_id": "desde",
+          "live": false
+        },
+        {
+          "start": "18:00",
+          "end": "19:00",
+          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
+          "live": true
+        },
+        {
+          "start": "19:00",
+          "end": "20:00",
+          "show_id": "a-antiga-hora-de-malo-sera-en-xuno-de-2010-pasou-aos-mercore",
+          "live": false
+        },
+        {
+          "start": "20:00",
+          "end": "21:00",
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
+        },
+        {
+          "start": "21:00",
+          "end": "22:00",
+          "show_id": "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor",
+          "live": false
+        },
+        {
+          "start": "22:00",
+          "end": "23:00",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "live": false
+        },
+        {
+          "start": "23:00",
+          "end": "24:00",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "live": false
+        }
+      ]
+    },
+    {
+      "day": "wednesday",
+      "label": "Miércoles",
+      "programs": [
+        {
+          "start": "01:00",
+          "end": "08:00",
+          "show_id": "temporadas",
+          "live": false
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "show_id": "mas-informacion",
+          "live": false
+        },
+        {
+          "start": "12:00",
+          "end": "14:00",
+          "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
+          "live": false
+        },
+        {
+          "start": "15:00",
+          "end": "16:00",
+          "show_id": "de-abril-a-junio-de-2014-los-programas-se-han-recuperado-de-",
+          "live": false
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "show_id": "desde",
+          "live": false
+        },
+        {
+          "start": "18:00",
+          "end": "19:00",
+          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
+          "live": true
+        },
+        {
+          "start": "19:00",
+          "end": "20:00",
+          "show_id": "a-antiga-hora-de-malo-sera-en-xuno-de-2010-pasou-aos-mercore",
+          "live": false
+        },
+        {
+          "start": "20:00",
+          "end": "21:00",
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
+        },
+        {
+          "start": "21:00",
+          "end": "22:00",
+          "show_id": "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor",
+          "live": false
+        },
+        {
+          "start": "22:00",
+          "end": "23:00",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "live": false
+        },
+        {
+          "start": "23:00",
+          "end": "24:00",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "live": false
+        }
+      ]
+    },
+    {
+      "day": "thursday",
+      "label": "Jueves",
+      "programs": [
+        {
+          "start": "01:00",
+          "end": "08:00",
+          "show_id": "temporadas",
+          "live": false
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "show_id": "mas-informacion",
+          "live": false
+        },
+        {
+          "start": "12:00",
+          "end": "14:00",
+          "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
+          "live": false
+        },
+        {
+          "start": "15:00",
+          "end": "16:00",
+          "show_id": "de-abril-a-junio-de-2014-los-programas-se-han-recuperado-de-",
+          "live": false
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "show_id": "desde",
+          "live": false
+        },
+        {
+          "start": "18:00",
+          "end": "19:00",
+          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
+          "live": true
+        },
+        {
+          "start": "19:00",
+          "end": "20:00",
+          "show_id": "a-antiga-hora-de-malo-sera-en-xuno-de-2010-pasou-aos-mercore",
+          "live": false
+        },
+        {
+          "start": "20:00",
+          "end": "21:00",
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
+        },
+        {
+          "start": "21:00",
+          "end": "22:00",
+          "show_id": "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor",
+          "live": false
+        },
+        {
+          "start": "22:00",
+          "end": "23:00",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "live": false
+        },
+        {
+          "start": "23:00",
+          "end": "24:00",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "live": false
+        }
+      ]
+    },
+    {
+      "day": "friday",
+      "label": "Viernes",
+      "programs": [
+        {
+          "start": "01:00",
+          "end": "08:00",
+          "show_id": "temporadas",
+          "live": false
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "show_id": "mas-informacion",
+          "live": false
+        },
+        {
+          "start": "12:00",
+          "end": "14:00",
+          "show_id": "de-la-manana-en-el-103-4-de-cuac-fm",
+          "live": false
+        },
+        {
+          "start": "15:00",
+          "end": "16:00",
+          "show_id": "de-abril-a-junio-de-2014-los-programas-se-han-recuperado-de-",
+          "live": false
+        },
+        {
+          "start": "17:00",
+          "end": "18:00",
+          "show_id": "desde",
+          "live": false
+        },
+        {
+          "start": "18:00",
+          "end": "19:00",
+          "show_id": "oras-en-el-103-4-fm-y-en-http-cuacfm-org-directo",
+          "live": true
+        },
+        {
+          "start": "19:00",
+          "end": "20:00",
+          "show_id": "a-antiga-hora-de-malo-sera-en-xuno-de-2010-pasou-aos-mercore",
+          "live": false
+        },
+        {
+          "start": "20:00",
+          "end": "21:00",
+          "show_id": "desde-finales-de-2009-hasta-junio-de-2014-en-su-ultima-etapa",
+          "live": false
+        },
+        {
+          "start": "21:00",
+          "end": "22:00",
+          "show_id": "hasta-mayo-de-2014-y-volvio-en-octubre-de-2022-con-la-tempor",
+          "live": false
+        },
+        {
+          "start": "22:00",
+          "end": "23:00",
+          "show_id": "con-cintia-garcia-cristina-varela-guillermo-gantes-y-ramon-r",
+          "live": false
+        },
+        {
+          "start": "23:00",
+          "end": "24:00",
+          "show_id": "de-enero-a-mayo-de-2014-se-conservan-trece-programas-uno-de-",
+          "live": false
+        }
+      ]
+    }
+  ]
+}
