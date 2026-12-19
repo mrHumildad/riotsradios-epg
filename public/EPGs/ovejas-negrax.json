@@ -4,9 +4,9 @@
   "station_id": 131,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "source": "https://sapo.radiobot.org/parrilla_cards.php?station=ovejas",
-  "notes": "Generado automáticamente desde https://sapo.radiobot.org/parrilla_cards.php?station=ovejas (snapshot 2026-12-18); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://sapo.radiobot.org/parrilla_cards.php?station=ovejas (snapshot 2026-12-19); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -70,9 +70,9 @@
       "title": "Servicio diario de noticias de radio y TV",
       "category": "directo"
     },
-    "dr-decker-veterano-en-el-mundo-de-la-radio-musical-dirige-y-": {
-      "title": "Dr Decker, veterano en el mundo de la radio musical, dirige y presenta este podcast dedicado a las músicas de raíz negra, poniendo especial",
-      "category": "especial"
+    "ahora-en-directo": {
+      "title": "▶️ AHORA EN DIRECTO",
+      "category": "directo"
     },
     "programa-de-ska-de-mexico": {
       "title": "Programa de ska de México",
@@ -105,8 +105,8 @@
   },
   "days": [
     {
-      "day": "friday",
-      "label": "Viernes",
+      "day": "saturday",
+      "label": "Sábado",
       "programs": [
         {
           "start": "00:00",
@@ -183,8 +183,8 @@
         {
           "start": "13:00",
           "end": "14:00",
-          "show_id": "dr-decker-veterano-en-el-mundo-de-la-radio-musical-dirige-y-",
-          "live": false
+          "show_id": "ahora-en-directo",
+          "live": true
         },
         {
           "start": "14:00",

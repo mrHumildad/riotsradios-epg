@@ -4,9 +4,9 @@
   "station_id": 150,
   "schedule_type": "weekly",
   "timezone": "Europe/Berlin",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "source": "https://www.klassikradio.de/programm/",
-  "notes": "Generado automáticamente desde https://www.klassikradio.de/programm/ (snapshot 2026-12-18); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.klassikradio.de/programm/ (snapshot 2026-12-19); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -54,6 +54,10 @@
       "title": "Farah Losch",
       "category": "directo"
     },
+    "nina-voges": {
+      "title": "Nina Voges",
+      "category": "directo"
+    },
     "die-till-bronner-show": {
       "title": "Die Till Brönner Show",
       "category": "directo"
@@ -62,24 +66,12 @@
       "title": "Sabrina Gander Wochenende",
       "category": "directo"
     },
-    "klara-jager-wochenende": {
-      "title": "Klara Jäger Wochenende",
-      "category": "directo"
-    },
-    "spezial": {
-      "title": "Spezial",
-      "category": "directo"
-    },
-    "gesunde-stunde": {
-      "title": "Gesunde Stunde",
+    "nina-voges-wochenende": {
+      "title": "Nina Voges Wochenende",
       "category": "directo"
     },
     "kirche": {
       "title": "Kirche",
-      "category": "directo"
-    },
-    "nina-voges-wochenende": {
-      "title": "Nina Voges Wochenende",
       "category": "directo"
     },
     "lesezeit": {
@@ -303,7 +295,7 @@
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "klara-jager",
+          "show_id": "nina-voges",
           "live": false
         },
         {
@@ -344,20 +336,14 @@
         },
         {
           "start": "13:00",
-          "end": "17:00",
-          "show_id": "klara-jager-wochenende",
-          "live": false
-        },
-        {
-          "start": "17:00",
           "end": "18:00",
-          "show_id": "spezial",
+          "show_id": "nina-voges-wochenende",
           "live": false
         },
         {
           "start": "18:00",
           "end": "19:00",
-          "show_id": "gesunde-stunde",
+          "show_id": "klassik-radio-spezial",
           "live": false
         },
         {
