@@ -4,9 +4,9 @@
   "station_id": 129,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "source": "https://radioargayo.github.io/",
-  "notes": "Generado automáticamente desde https://radioargayo.github.io/ (snapshot 2026-12-19); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://radioargayo.github.io/ (snapshot 2026-12-20); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -28,10 +28,6 @@
     },
     "menopausia-rebelde": {
       "title": "Menopausia Rebelde",
-      "category": "directo"
-    },
-    "hardcuore": {
-      "title": "HardCuore",
       "category": "directo"
     },
     "cafe-de-silverio": {
@@ -102,10 +98,6 @@
       "title": "Steppin",
       "category": "directo"
     },
-    "la-tertulia-de-las-comadres": {
-      "title": "La Tertulia de las Comadres",
-      "category": "directo"
-    },
     "de-raiz": {
       "title": "De Raíz",
       "category": "directo"
@@ -122,20 +114,12 @@
       "title": "ai ai ai",
       "category": "directo"
     },
-    "jazz-primitivo": {
-      "title": "Jazz Primitivo",
-      "category": "directo"
-    },
     "caipirinha-libre": {
       "title": "Caipirinha Libre",
       "category": "directo"
     },
     "fuera-de-campo": {
       "title": "Fuera de Campo",
-      "category": "directo"
-    },
-    "coranimal": {
-      "title": "Coranimal",
       "category": "directo"
     },
     "noche-de-rock": {
@@ -162,12 +146,6 @@
           "start": "13:00",
           "end": "14:00",
           "show_id": "menopausia-rebelde",
-          "live": false
-        },
-        {
-          "start": "15:00",
-          "end": "16:00",
-          "show_id": "hardcuore",
           "live": false
         },
         {
@@ -291,12 +269,6 @@
           "live": false
         },
         {
-          "start": "13:00",
-          "end": "14:00",
-          "show_id": "la-tertulia-de-las-comadres",
-          "live": false
-        },
-        {
           "start": "15:00",
           "end": "16:00",
           "show_id": "de-raiz",
@@ -333,12 +305,6 @@
       "label": "Viernes",
       "programs": [
         {
-          "start": "09:00",
-          "end": "10:00",
-          "show_id": "jazz-primitivo",
-          "live": false
-        },
-        {
           "start": "10:00",
           "end": "11:00",
           "show_id": "caipirinha-libre",
@@ -348,18 +314,6 @@
           "start": "13:00",
           "end": "14:00",
           "show_id": "fuera-de-campo",
-          "live": false
-        },
-        {
-          "start": "15:00",
-          "end": "16:00",
-          "show_id": "coranimal",
-          "live": false
-        },
-        {
-          "start": "17:00",
-          "end": "18:00",
-          "show_id": "la-tertulia-de-las-comadres",
           "live": false
         },
         {

@@ -4,9 +4,9 @@
   "station_id": 131,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "source": "https://sapo.radiobot.org/parrilla_cards.php?station=ovejas",
-  "notes": "Generado automáticamente desde https://sapo.radiobot.org/parrilla_cards.php?station=ovejas (snapshot 2026-12-19); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://sapo.radiobot.org/parrilla_cards.php?station=ovejas (snapshot 2026-12-20); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -46,10 +46,6 @@
       "title": "dando un repaso al panorama musical del estado e internacional, dando una vuelta por grupos de #rock #punk #ska #metal #punkrock #hc y disfr",
       "category": "directo"
     },
-    "skandalo-en-las-ondas-es-un-programa-de-radio-centrado-en-el": {
-      "title": "Skándalo en las ondas es un programa de radio centrado en el ska, reggae y rocksteady, con algunos toques de soul. Desde lo que se hacía en",
-      "category": "directo"
-    },
     "programa-sobre-el-punk-y-sus-derivados-emitido-desde-iruna-e": {
       "title": "Programa sobre el punk y sus derivados emitido desde Iruña, Euskal Herria.",
       "category": "directo"
@@ -58,8 +54,8 @@
       "title": "Nueva etapa en formato podcast de RADIO CRIMEN en IROLA IRRATIA 107.5FM en Bilbao. Punk, hardcore, oi!, postpunk 70s, 80s, 90s, 00s, 10s y 2",
       "category": "directo"
     },
-    "programa-radiofonico-de-entrevistas-y-monograficos-sobre-mov": {
-      "title": "Programa radiofónico de entrevistas y monográficos sobre movimientos sociales y contracultura que se emite los sábados de",
+    "ahora-en-directo": {
+      "title": "▶️ AHORA EN DIRECTO",
       "category": "directo"
     },
     "madrid-reggae-station-es-tu-podcast-reggae-dancehall-produci": {
@@ -70,9 +66,9 @@
       "title": "Servicio diario de noticias de radio y TV",
       "category": "directo"
     },
-    "ahora-en-directo": {
-      "title": "▶️ AHORA EN DIRECTO",
-      "category": "directo"
+    "dr-decker-veterano-en-el-mundo-de-la-radio-musical-dirige-y-": {
+      "title": "Dr Decker, veterano en el mundo de la radio musical, dirige y presenta este podcast dedicado a las músicas de raíz negra, poniendo especial",
+      "category": "especial"
     },
     "programa-de-ska-de-mexico": {
       "title": "Programa de ska de México",
@@ -105,8 +101,8 @@
   },
   "days": [
     {
-      "day": "saturday",
-      "label": "Sábado",
+      "day": "sunday",
+      "label": "Domingo",
       "programs": [
         {
           "start": "00:00",
@@ -140,14 +136,8 @@
         },
         {
           "start": "05:00",
-          "end": "06:00",
-          "show_id": "dando-un-repaso-al-panorama-musical-del-estado-e-internacion",
-          "live": false
-        },
-        {
-          "start": "06:00",
           "end": "07:00",
-          "show_id": "skandalo-en-las-ondas-es-un-programa-de-radio-centrado-en-el",
+          "show_id": "dando-un-repaso-al-panorama-musical-del-estado-e-internacion",
           "live": false
         },
         {
@@ -165,8 +155,8 @@
         {
           "start": "09:00",
           "end": "11:00",
-          "show_id": "programa-radiofonico-de-entrevistas-y-monograficos-sobre-mov",
-          "live": false
+          "show_id": "ahora-en-directo",
+          "live": true
         },
         {
           "start": "11:00",
@@ -183,8 +173,8 @@
         {
           "start": "13:00",
           "end": "14:00",
-          "show_id": "ahora-en-directo",
-          "live": true
+          "show_id": "dr-decker-veterano-en-el-mundo-de-la-radio-musical-dirige-y-",
+          "live": false
         },
         {
           "start": "14:00",

@@ -4,9 +4,9 @@
   "station_id": 17,
   "schedule_type": "weekly",
   "timezone": "Europe/Paris",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "source": "https://radio-libertaire.org/podcast/z_commun/tableau.php",
-  "notes": "Generado automáticamente desde https://radio-libertaire.org/podcast/z_commun/tableau.php (snapshot 2026-12-19); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://radio-libertaire.org/podcast/z_commun/tableau.php (snapshot 2026-12-20); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -110,12 +110,12 @@
       "title": "Le temps des poètes",
       "category": "directo"
     },
-    "compositrices": {
-      "title": "Compositrices",
+    "bibliomanie-rediff": {
+      "title": "Bibliomanie (rediff)",
       "category": "directo"
     },
-    "flemmardise-et-reveil-mots": {
-      "title": "Flemmardise et rêveil mots",
+    "compositrices-du-classique-et-du-jazz": {
+      "title": "Compositrices du classique et du jazz",
       "category": "directo"
     },
     "le-ferre-club": {
@@ -158,10 +158,6 @@
       "title": "Bibliomanie",
       "category": "directo"
     },
-    "l-autre-voix-de-l-amerique-rediff": {
-      "title": "L’Autre Voix de l’Amérique (rediff)",
-      "category": "directo"
-    },
     "si-vis-pacem": {
       "title": "Si vis pacem",
       "category": "directo"
@@ -184,6 +180,10 @@
     },
     "trous-noirs-rediff": {
       "title": "Trous Noirs (rediff)",
+      "category": "directo"
+    },
+    "l-autre-voix-de-l-amerique-rediff": {
+      "title": "L’Autre Voix de l’Amérique (rediff)",
       "category": "directo"
     },
     "medias-et-antifascisme": {
@@ -435,13 +435,13 @@
         {
           "start": "12:30",
           "end": "14:00",
-          "show_id": "compositrices",
+          "show_id": "bibliomanie-rediff",
           "live": false
         },
         {
           "start": "14:00",
           "end": "16:00",
-          "show_id": "flemmardise-et-reveil-mots",
+          "show_id": "compositrices-du-classique-et-du-jazz",
           "live": false
         },
         {
@@ -506,14 +506,8 @@
         },
         {
           "start": "15:00",
-          "end": "16:30",
-          "show_id": "bibliomanie",
-          "live": false
-        },
-        {
-          "start": "16:30",
           "end": "18:00",
-          "show_id": "l-autre-voix-de-l-amerique-rediff",
+          "show_id": "bibliomanie",
           "live": false
         },
         {
@@ -548,14 +542,20 @@
       "programs": [
         {
           "start": "00:00",
-          "end": "09:30",
+          "end": "08:00",
           "show_id": "sure-shots",
           "live": false
         },
         {
-          "start": "09:30",
-          "end": "11:30",
+          "start": "08:00",
+          "end": "10:00",
           "show_id": "trous-noirs-rediff",
+          "live": false
+        },
+        {
+          "start": "10:00",
+          "end": "11:30",
+          "show_id": "l-autre-voix-de-l-amerique-rediff",
           "live": false
         },
         {
