@@ -4,9 +4,9 @@
   "station_id": 17,
   "schedule_type": "weekly",
   "timezone": "Europe/Paris",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "source": "https://radio-libertaire.org/podcast/z_commun/tableau.php",
-  "notes": "Generado automáticamente desde https://radio-libertaire.org/podcast/z_commun/tableau.php (snapshot 2026-12-20); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://radio-libertaire.org/podcast/z_commun/tableau.php (snapshot 2026-12-21); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -156,6 +156,10 @@
     },
     "bibliomanie": {
       "title": "Bibliomanie",
+      "category": "directo"
+    },
+    "la-memoire-sociale": {
+      "title": "La mémoire sociale",
       "category": "directo"
     },
     "si-vis-pacem": {
@@ -506,8 +510,14 @@
         },
         {
           "start": "15:00",
-          "end": "18:00",
+          "end": "16:30",
           "show_id": "bibliomanie",
+          "live": false
+        },
+        {
+          "start": "16:30",
+          "end": "18:00",
+          "show_id": "la-memoire-sociale",
           "live": false
         },
         {

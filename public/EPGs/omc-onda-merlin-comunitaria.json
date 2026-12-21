@@ -4,9 +4,9 @@
   "station_id": 132,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "source": "https://omcradio.org/programacion/",
-  "notes": "Generado automáticamente desde https://omcradio.org/programacion/ (snapshot 2026-12-20); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://omcradio.org/programacion/ (snapshot 2026-12-21); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -52,6 +52,10 @@
     },
     "poesia-radioactiva": {
       "title": "Poesía Radioactiva",
+      "category": "directo"
+    },
+    "delicias-para-el-alma": {
+      "title": "Delicias para el alma",
       "category": "directo"
     },
     "la-letra-capital": {
@@ -145,6 +149,10 @@
     "tropikalia-siberia-fm": {
       "title": "Tropikalia Siberia FM",
       "category": "directo"
+    },
+    "delicias-weekend": {
+      "title": "Delicias Weekend",
+      "category": "directo"
     }
   },
   "days": [
@@ -198,6 +206,12 @@
           "start": "19:00",
           "end": "20:00",
           "show_id": "poesia-radioactiva",
+          "live": false
+        },
+        {
+          "start": "20:00",
+          "end": "21:00",
+          "show_id": "delicias-para-el-alma",
           "live": false
         },
         {
@@ -555,6 +569,12 @@
           "start": "10:00",
           "end": "11:00",
           "show_id": "kyomusfera",
+          "live": false
+        },
+        {
+          "start": "11:00",
+          "end": "12:00",
+          "show_id": "delicias-weekend",
           "live": false
         },
         {

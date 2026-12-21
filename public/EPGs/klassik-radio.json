@@ -4,9 +4,9 @@
   "station_id": 150,
   "schedule_type": "weekly",
   "timezone": "Europe/Berlin",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "source": "https://www.klassikradio.de/programm/",
-  "notes": "Generado automáticamente desde https://www.klassikradio.de/programm/ (snapshot 2026-12-20); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.klassikradio.de/programm/ (snapshot 2026-12-21); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -22,6 +22,14 @@
     }
   },
   "shows": {
+    "klara-jager": {
+      "title": "Klara Jäger",
+      "category": "directo"
+    },
+    "thomas-ohrner": {
+      "title": "Thomas Ohrner",
+      "category": "directo"
+    },
     "stefan-ibelshauser": {
       "title": "Stefan Ibelshäuser",
       "category": "directo"
@@ -42,9 +50,9 @@
       "title": "Klassik Radio Dreams",
       "category": "directo"
     },
-    "klara-jager": {
-      "title": "Klara Jäger",
-      "category": "directo"
+    "musik-nonstop": {
+      "title": "Musik NonStop",
+      "category": "musica"
     },
     "klassik-radio-movie-evita-helling": {
       "title": "Klassik Radio Movie (Evita Helling)",
@@ -88,6 +96,18 @@
       "day": "monday",
       "label": "Lunes",
       "programs": [
+        {
+          "start": "06:00",
+          "end": "07:00",
+          "show_id": "klara-jager",
+          "live": false
+        },
+        {
+          "start": "07:00",
+          "end": "12:00",
+          "show_id": "thomas-ohrner",
+          "live": false
+        },
         {
           "start": "12:00",
           "end": "13:00",
@@ -133,7 +153,7 @@
         {
           "start": "07:00",
           "end": "12:00",
-          "show_id": "stefan-ibelshauser",
+          "show_id": "thomas-ohrner",
           "live": false
         },
         {
@@ -181,7 +201,7 @@
         {
           "start": "07:00",
           "end": "12:00",
-          "show_id": "stefan-ibelshauser",
+          "show_id": "thomas-ohrner",
           "live": false
         },
         {
@@ -199,7 +219,7 @@
         {
           "start": "18:00",
           "end": "19:00",
-          "show_id": "klassik-radio-spezial",
+          "show_id": "musik-nonstop",
           "live": false
         },
         {

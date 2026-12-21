@@ -4,9 +4,9 @@
   "station_id": 20,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "source": "https://www.radioutopia.org.es/parrilla-2026/",
-  "notes": "Generado automáticamente desde https://www.radioutopia.org.es/parrilla-2026/ (snapshot 2026-12-20); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.radioutopia.org.es/parrilla-2026/ (snapshot 2026-12-21); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -22,6 +22,30 @@
     }
   },
   "shows": {
+    "olvida-tu-equipaje": {
+      "title": "Olvida tu equipaje",
+      "category": "directo"
+    },
+    "bienvenido-a-los-90": {
+      "title": "Bienvenido a los 90",
+      "category": "directo"
+    },
+    "submundo-mensual": {
+      "title": "Submundo (Mensual)",
+      "category": "directo"
+    },
+    "las-peliculas-de-la-jose": {
+      "title": "Las Películas de la José",
+      "category": "directo"
+    },
+    "otra-movida": {
+      "title": "Otra Movida",
+      "category": "directo"
+    },
+    "coracao-lusofono": {
+      "title": "Coração Lusófono",
+      "category": "directo"
+    },
     "mas-que-jazz": {
       "title": "Más que Jazz",
       "category": "directo"
@@ -46,6 +70,22 @@
       "title": "Rimas y Acordes",
       "category": "directo"
     },
+    "el-confiscador-de-sonajeros": {
+      "title": "El Confiscador de sonajeros",
+      "category": "directo"
+    },
+    "rocanroleando": {
+      "title": "Rocanroleando",
+      "category": "directo"
+    },
+    "descontrol-sonoro": {
+      "title": "Descontrol Sonoro",
+      "category": "directo"
+    },
+    "clases-en-lucha": {
+      "title": "Clases en Lucha",
+      "category": "directo"
+    },
     "atrevete-a-pensar": {
       "title": "Atrévete a Pensar",
       "category": "directo"
@@ -66,6 +106,10 @@
       "title": "Wetinpas contra el odio",
       "category": "directo"
     },
+    "pioneros": {
+      "title": "Pioneros",
+      "category": "directo"
+    },
     "la-proxima-estacion": {
       "title": "La Próxima Estación",
       "category": "directo"
@@ -84,6 +128,10 @@
     },
     "viviendo-sobrios": {
       "title": "Viviendo Sobrios",
+      "category": "directo"
+    },
+    "pongamos-que-hablo-de-mensual": {
+      "title": "Pongamos que Hablo De… (Mensual)",
       "category": "directo"
     },
     "blowin-in-the-american-winds": {
@@ -110,10 +158,6 @@
       "title": "Tertulia de Utópicos",
       "category": "directo"
     },
-    "el-confiscador-de-sonajeros": {
-      "title": "El Confiscador de sonajeros",
-      "category": "directo"
-    },
     "la-linterna-de-diogenes": {
       "title": "La Linterna de Diógenes",
       "category": "directo"
@@ -126,20 +170,8 @@
       "title": "La Butaca Sonora",
       "category": "directo"
     },
-    "las-peliculas-de-la-jose": {
-      "title": "Las Películas de la José",
-      "category": "directo"
-    },
-    "olvida-tu-equipaje": {
-      "title": "Olvida tu equipaje",
-      "category": "directo"
-    },
     "corazon-cerrado": {
       "title": "Corazón cerrado",
-      "category": "directo"
-    },
-    "submundo-mensual": {
-      "title": "Submundo (Mensual)",
       "category": "directo"
     },
     "alcosse-parkinson": {
@@ -148,18 +180,6 @@
     },
     "primera-segunda-y-tercera-semana-de-mes": {
       "title": "Primera, segunda y tercera semana de mes",
-      "category": "directo"
-    },
-    "descontrol-sonoro": {
-      "title": "Descontrol Sonoro",
-      "category": "directo"
-    },
-    "rocanroleando": {
-      "title": "Rocanroleando",
-      "category": "directo"
-    },
-    "coracao-lusofono": {
-      "title": "Coração Lusófono",
       "category": "directo"
     },
     "planeta-musica": {
@@ -174,22 +194,6 @@
       "title": "Una semana al mes",
       "category": "directo"
     },
-    "rebobinando-quincenal": {
-      "title": "Rebobinando (Quincenal)",
-      "category": "directo"
-    },
-    "pioneros": {
-      "title": "Pioneros",
-      "category": "directo"
-    },
-    "otra-movida": {
-      "title": "Otra Movida",
-      "category": "directo"
-    },
-    "clases-en-lucha": {
-      "title": "Clases en Lucha",
-      "category": "directo"
-    },
     "sobrevivir-al-descalabro-quincenal": {
       "title": "Sobrevivir al Descalabro (Quincenal)",
       "category": "directo"
@@ -200,6 +204,42 @@
       "day": "monday",
       "label": "Lunes",
       "programs": [
+        {
+          "start": "00:00",
+          "end": "01:30",
+          "show_id": "olvida-tu-equipaje",
+          "live": false
+        },
+        {
+          "start": "02:00",
+          "end": "04:30",
+          "show_id": "bienvenido-a-los-90",
+          "live": false
+        },
+        {
+          "start": "06:00",
+          "end": "07:00",
+          "show_id": "submundo-mensual",
+          "live": false
+        },
+        {
+          "start": "07:30",
+          "end": "08:30",
+          "show_id": "las-peliculas-de-la-jose",
+          "live": false
+        },
+        {
+          "start": "08:30",
+          "end": "09:30",
+          "show_id": "otra-movida",
+          "live": false
+        },
+        {
+          "start": "09:30",
+          "end": "10:30",
+          "show_id": "coracao-lusofono",
+          "live": false
+        },
         {
           "start": "12:00",
           "end": "13:00",
@@ -244,6 +284,36 @@
       "label": "Martes",
       "programs": [
         {
+          "start": "00:00",
+          "end": "01:30",
+          "show_id": "el-confiscador-de-sonajeros",
+          "live": false
+        },
+        {
+          "start": "03:30",
+          "end": "04:30",
+          "show_id": "rocanroleando",
+          "live": false
+        },
+        {
+          "start": "05:00",
+          "end": "06:00",
+          "show_id": "descontrol-sonoro",
+          "live": false
+        },
+        {
+          "start": "08:00",
+          "end": "09:30",
+          "show_id": "es-lo-que-hay-sanse-quincenal",
+          "live": false
+        },
+        {
+          "start": "09:30",
+          "end": "10:30",
+          "show_id": "clases-en-lucha",
+          "live": false
+        },
+        {
           "start": "13:00",
           "end": "14:00",
           "show_id": "atrevete-a-pensar",
@@ -280,6 +350,36 @@
       "label": "Miércoles",
       "programs": [
         {
+          "start": "00:00",
+          "end": "01:30",
+          "show_id": "los-mundos-de-utopia",
+          "live": false
+        },
+        {
+          "start": "01:30",
+          "end": "02:30",
+          "show_id": "mas-que-jazz",
+          "live": false
+        },
+        {
+          "start": "03:00",
+          "end": "04:00",
+          "show_id": "rimas-y-acordes",
+          "live": false
+        },
+        {
+          "start": "04:00",
+          "end": "06:30",
+          "show_id": "la-pedalera",
+          "live": false
+        },
+        {
+          "start": "06:30",
+          "end": "08:30",
+          "show_id": "pioneros",
+          "live": false
+        },
+        {
           "start": "08:30",
           "end": "11:00",
           "show_id": "la-proxima-estacion",
@@ -315,6 +415,24 @@
       "day": "thursday",
       "label": "Jueves",
       "programs": [
+        {
+          "start": "00:00",
+          "end": "03:00",
+          "show_id": "trovador-urbano",
+          "live": false
+        },
+        {
+          "start": "04:30",
+          "end": "06:00",
+          "show_id": "pongamos-que-hablo-de-mensual",
+          "live": false
+        },
+        {
+          "start": "06:00",
+          "end": "07:00",
+          "show_id": "porque-nos-gusta-el-flamenco",
+          "live": false
+        },
         {
           "start": "08:00",
           "end": "09:30",
@@ -364,6 +482,18 @@
       "label": "Viernes",
       "programs": [
         {
+          "start": "02:00",
+          "end": "03:00",
+          "show_id": "4-gatos-al-fresco",
+          "live": false
+        },
+        {
+          "start": "07:00",
+          "end": "08:00",
+          "show_id": "wetinpas-contra-el-odio",
+          "live": false
+        },
+        {
           "start": "08:00",
           "end": "10:00",
           "show_id": "la-linterna-de-diogenes",
@@ -410,6 +540,30 @@
           "start": "00:00",
           "end": "01:00",
           "show_id": "submundo-mensual",
+          "live": false
+        },
+        {
+          "start": "02:00",
+          "end": "03:00",
+          "show_id": "viviendo-sobrios",
+          "live": false
+        },
+        {
+          "start": "03:00",
+          "end": "04:30",
+          "show_id": "musica-para-el-bunker",
+          "live": false
+        },
+        {
+          "start": "05:30",
+          "end": "07:00",
+          "show_id": "tertulia-de-utopicos",
+          "live": false
+        },
+        {
+          "start": "07:00",
+          "end": "08:30",
+          "show_id": "las-puertas-del-infierno",
           "live": false
         },
         {
@@ -461,6 +615,18 @@
           "live": false
         },
         {
+          "start": "05:30",
+          "end": "06:30",
+          "show_id": "la-butaca-sonora",
+          "live": false
+        },
+        {
+          "start": "06:30",
+          "end": "08:30",
+          "show_id": "corazon-cerrado",
+          "live": false
+        },
+        {
           "start": "08:30",
           "end": "10:00",
           "show_id": "oficios-y-recuerdos",
@@ -470,12 +636,6 @@
           "start": "10:00",
           "end": "11:30",
           "show_id": "una-semana-al-mes",
-          "live": false
-        },
-        {
-          "start": "12:00",
-          "end": "14:00",
-          "show_id": "rebobinando-quincenal",
           "live": false
         },
         {
