@@ -4,9 +4,9 @@
   "station_id": 150,
   "schedule_type": "weekly",
   "timezone": "Europe/Berlin",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "source": "https://www.klassikradio.de/programm/",
-  "notes": "Generado automáticamente desde https://www.klassikradio.de/programm/ (snapshot 2026-12-22); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.klassikradio.de/programm/ (snapshot 2026-12-23); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -22,8 +22,24 @@
     }
   },
   "shows": {
+    "alexandra-berger": {
+      "title": "Alexandra Berger",
+      "category": "directo"
+    },
     "klara-jager": {
       "title": "Klara Jäger",
+      "category": "directo"
+    },
+    "gesunde-stunde": {
+      "title": "Gesunde Stunde",
+      "category": "directo"
+    },
+    "klassik-radio-dreams": {
+      "title": "Klassik Radio Dreams",
+      "category": "directo"
+    },
+    "klassik-radio-spezial": {
+      "title": "Klassik Radio Spezial",
       "category": "directo"
     },
     "thomas-ohrner": {
@@ -34,40 +50,40 @@
       "title": "Stefan Ibelshäuser",
       "category": "directo"
     },
-    "alexandra-berger": {
-      "title": "Alexandra Berger",
+    "heilig-abend-mit-thomas-ohrner": {
+      "title": "Heilig Abend mit Thomas Ohrner",
       "category": "directo"
     },
-    "klassik-radio-spezial": {
-      "title": "Klassik Radio Spezial",
-      "category": "directo"
-    },
-    "furioso": {
-      "title": "Furioso",
-      "category": "directo"
-    },
-    "klassik-radio-dreams": {
-      "title": "Klassik Radio Dreams",
+    "heilig-abend-mit-alexandra-berger": {
+      "title": "Heilig Abend mit Alexandra Berger",
       "category": "directo"
     },
     "musik-nonstop": {
       "title": "Musik NonStop",
       "category": "musica"
     },
-    "klassik-radio-movie-evita-helling": {
-      "title": "Klassik Radio Movie (Evita Helling)",
+    "weihnachten-mit-stefan-ibelshauser": {
+      "title": "Weihnachten mit Stefan Ibelshäuser",
       "category": "directo"
     },
-    "farah-losch": {
-      "title": "Farah Losch",
-      "category": "directo"
-    },
-    "nina-voges": {
-      "title": "Nina Voges",
+    "weihnachten-mit-klara-jager": {
+      "title": "Weihnachten mit Klara Jäger",
       "category": "directo"
     },
     "die-till-bronner-show": {
       "title": "Die Till Brönner Show",
+      "category": "directo"
+    },
+    "weihnachten-mit-sabrina-gander": {
+      "title": "Weihnachten mit Sabrina Gander",
+      "category": "directo"
+    },
+    "johann-sebastian-bach-weihnachtsoratorium-20-00-uhr": {
+      "title": "Johann Sebastian Bach - Weihnachtsoratorium 20:00 Uhr",
+      "category": "directo"
+    },
+    "kirche": {
+      "title": "Kirche",
       "category": "directo"
     },
     "sabrina-gander-wochenende": {
@@ -76,14 +92,6 @@
     },
     "nina-voges-wochenende": {
       "title": "Nina Voges Wochenende",
-      "category": "directo"
-    },
-    "kirche": {
-      "title": "Kirche",
-      "category": "directo"
-    },
-    "lesezeit": {
-      "title": "Lesezeit",
       "category": "directo"
     },
     "klassik-radio-konzertabend": {
@@ -97,43 +105,25 @@
       "label": "Lunes",
       "programs": [
         {
-          "start": "06:00",
-          "end": "07:00",
-          "show_id": "klara-jager",
-          "live": false
-        },
-        {
           "start": "07:00",
-          "end": "12:00",
-          "show_id": "thomas-ohrner",
-          "live": false
-        },
-        {
-          "start": "12:00",
           "end": "13:00",
-          "show_id": "stefan-ibelshauser",
+          "show_id": "alexandra-berger",
           "live": false
         },
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "alexandra-berger",
+          "show_id": "klara-jager",
           "live": false
         },
         {
           "start": "18:00",
           "end": "19:00",
-          "show_id": "klassik-radio-spezial",
+          "show_id": "gesunde-stunde",
           "live": false
         },
         {
           "start": "19:00",
-          "end": "20:00",
-          "show_id": "furioso",
-          "live": false
-        },
-        {
-          "start": "20:00",
           "end": "22:00",
           "show_id": "klassik-radio-dreams",
           "live": false
@@ -145,27 +135,15 @@
       "label": "Martes",
       "programs": [
         {
-          "start": "06:00",
-          "end": "07:00",
-          "show_id": "klara-jager",
-          "live": false
-        },
-        {
           "start": "07:00",
-          "end": "12:00",
-          "show_id": "thomas-ohrner",
-          "live": false
-        },
-        {
-          "start": "12:00",
           "end": "13:00",
-          "show_id": "stefan-ibelshauser",
+          "show_id": "alexandra-berger",
           "live": false
         },
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "alexandra-berger",
+          "show_id": "klara-jager",
           "live": false
         },
         {
@@ -176,12 +154,6 @@
         },
         {
           "start": "19:00",
-          "end": "20:00",
-          "show_id": "furioso",
-          "live": false
-        },
-        {
-          "start": "20:00",
           "end": "22:00",
           "show_id": "klassik-radio-dreams",
           "live": false
@@ -219,17 +191,11 @@
         {
           "start": "18:00",
           "end": "19:00",
-          "show_id": "musik-nonstop",
+          "show_id": "klassik-radio-spezial",
           "live": false
         },
         {
           "start": "19:00",
-          "end": "20:00",
-          "show_id": "furioso",
-          "live": false
-        },
-        {
-          "start": "20:00",
           "end": "22:00",
           "show_id": "klassik-radio-dreams",
           "live": false
@@ -241,51 +207,27 @@
       "label": "Jueves",
       "programs": [
         {
-          "start": "06:00",
-          "end": "07:00",
-          "show_id": "klara-jager",
-          "live": false
-        },
-        {
           "start": "07:00",
-          "end": "12:00",
-          "show_id": "stefan-ibelshauser",
-          "live": false
-        },
-        {
-          "start": "12:00",
           "end": "13:00",
-          "show_id": "stefan-ibelshauser",
+          "show_id": "heilig-abend-mit-thomas-ohrner",
           "live": false
         },
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "alexandra-berger",
+          "show_id": "heilig-abend-mit-alexandra-berger",
           "live": false
         },
         {
           "start": "18:00",
           "end": "19:00",
-          "show_id": "klassik-radio-spezial",
+          "show_id": "musik-nonstop",
           "live": false
         },
         {
           "start": "19:00",
-          "end": "20:00",
-          "show_id": "furioso",
-          "live": false
-        },
-        {
-          "start": "20:00",
           "end": "22:00",
-          "show_id": "klassik-radio-movie-evita-helling",
-          "live": false
-        },
-        {
-          "start": "22:00",
-          "end": "23:00",
-          "show_id": "farah-losch",
+          "show_id": "klassik-radio-dreams",
           "live": false
         }
       ]
@@ -295,39 +237,21 @@
       "label": "Viernes",
       "programs": [
         {
-          "start": "06:00",
-          "end": "07:00",
-          "show_id": "klara-jager",
-          "live": false
-        },
-        {
           "start": "07:00",
-          "end": "12:00",
-          "show_id": "stefan-ibelshauser",
-          "live": false
-        },
-        {
-          "start": "12:00",
           "end": "13:00",
-          "show_id": "stefan-ibelshauser",
+          "show_id": "weihnachten-mit-stefan-ibelshauser",
           "live": false
         },
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "nina-voges",
+          "show_id": "weihnachten-mit-klara-jager",
           "live": false
         },
         {
           "start": "18:00",
           "end": "19:00",
-          "show_id": "klassik-radio-spezial",
-          "live": false
-        },
-        {
-          "start": "19:00",
-          "end": "20:00",
-          "show_id": "furioso",
+          "show_id": "musik-nonstop",
           "live": false
         },
         {
@@ -344,32 +268,32 @@
       "programs": [
         {
           "start": "07:00",
-          "end": "12:00",
-          "show_id": "sabrina-gander-wochenende",
-          "live": false
-        },
-        {
-          "start": "12:00",
           "end": "13:00",
-          "show_id": "stefan-ibelshauser",
+          "show_id": "weihnachten-mit-sabrina-gander",
           "live": false
         },
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "nina-voges-wochenende",
+          "show_id": "weihnachten-mit-klara-jager",
           "live": false
         },
         {
           "start": "18:00",
           "end": "19:00",
-          "show_id": "klassik-radio-spezial",
+          "show_id": "musik-nonstop",
           "live": false
         },
         {
           "start": "19:00",
-          "end": "22:00",
+          "end": "20:00",
           "show_id": "klassik-radio-dreams",
+          "live": false
+        },
+        {
+          "start": "20:00",
+          "end": "23:00",
+          "show_id": "johann-sebastian-bach-weihnachtsoratorium-20-00-uhr",
           "live": false
         }
       ]
@@ -379,37 +303,19 @@
       "label": "Domingo",
       "programs": [
         {
-          "start": "06:00",
-          "end": "07:00",
+          "start": "07:00",
+          "end": "08:00",
           "show_id": "kirche",
           "live": false
         },
         {
-          "start": "07:00",
-          "end": "12:00",
+          "start": "08:00",
+          "end": "13:00",
           "show_id": "sabrina-gander-wochenende",
           "live": false
         },
         {
-          "start": "12:00",
-          "end": "13:00",
-          "show_id": "stefan-ibelshauser",
-          "live": false
-        },
-        {
           "start": "13:00",
-          "end": "14:00",
-          "show_id": "nina-voges-wochenende",
-          "live": false
-        },
-        {
-          "start": "14:00",
-          "end": "15:00",
-          "show_id": "lesezeit",
-          "live": false
-        },
-        {
-          "start": "15:00",
           "end": "18:00",
           "show_id": "nina-voges-wochenende",
           "live": false
@@ -417,7 +323,7 @@
         {
           "start": "18:00",
           "end": "19:00",
-          "show_id": "klassik-radio-spezial",
+          "show_id": "musik-nonstop",
           "live": false
         },
         {

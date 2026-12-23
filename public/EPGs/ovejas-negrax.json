@@ -4,9 +4,9 @@
   "station_id": 131,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "source": "https://sapo.radiobot.org/parrilla_cards.php?station=ovejas",
-  "notes": "Generado automáticamente desde https://sapo.radiobot.org/parrilla_cards.php?station=ovejas (snapshot 2026-12-22); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://sapo.radiobot.org/parrilla_cards.php?station=ovejas (snapshot 2026-12-23); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -70,8 +70,8 @@
       "title": "Dr Decker, veterano en el mundo de la radio musical, dirige y presenta este podcast dedicado a las músicas de raíz negra, poniendo especial",
       "category": "especial"
     },
-    "programa-de-ska-de-mexico": {
-      "title": "Programa de ska de México",
+    "ahora-en-directo": {
+      "title": "▶️ AHORA EN DIRECTO",
       "category": "directo"
     },
     "este-programa-de-radio-es-la-musica-detras-del-podcast-histo": {
@@ -101,8 +101,8 @@
   },
   "days": [
     {
-      "day": "tuesday",
-      "label": "Martes",
+      "day": "wednesday",
+      "label": "Miércoles",
       "programs": [
         {
           "start": "00:00",
@@ -179,8 +179,8 @@
         {
           "start": "14:00",
           "end": "15:00",
-          "show_id": "programa-de-ska-de-mexico",
-          "live": false
+          "show_id": "ahora-en-directo",
+          "live": true
         },
         {
           "start": "15:00",
