@@ -4,9 +4,9 @@
   "station_id": 150,
   "schedule_type": "weekly",
   "timezone": "Europe/Berlin",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "source": "https://www.klassikradio.de/programm/",
-  "notes": "Generado automáticamente desde https://www.klassikradio.de/programm/ (snapshot 2026-12-27); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.klassikradio.de/programm/ (snapshot 2026-12-28); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -42,52 +42,32 @@
       "title": "Klassik Radio Spezial",
       "category": "directo"
     },
-    "thomas-ohrner": {
-      "title": "Thomas Ohrner",
-      "category": "directo"
-    },
-    "stefan-ibelshauser": {
-      "title": "Stefan Ibelshäuser",
-      "category": "directo"
-    },
-    "heilig-abend-mit-thomas-ohrner": {
-      "title": "Heilig Abend mit Thomas Ohrner",
-      "category": "directo"
-    },
-    "heilig-abend-mit-alexandra-berger": {
-      "title": "Heilig Abend mit Alexandra Berger",
-      "category": "directo"
-    },
     "musik-nonstop": {
       "title": "Musik NonStop",
       "category": "musica"
     },
-    "weihnachten-mit-stefan-ibelshauser": {
-      "title": "Weihnachten mit Stefan Ibelshäuser",
+    "sabrina-gander": {
+      "title": "Sabrina Gander",
       "category": "directo"
     },
-    "weihnachten-mit-klara-jager": {
-      "title": "Weihnachten mit Klara Jäger",
+    "nina-voges": {
+      "title": "Nina Voges",
       "category": "directo"
     },
     "die-till-bronner-show": {
       "title": "Die Till Brönner Show",
       "category": "directo"
     },
-    "weihnachten-mit-sabrina-gander": {
-      "title": "Weihnachten mit Sabrina Gander",
+    "sabrina-gander-wochenende": {
+      "title": "Sabrina Gander Wochenende",
       "category": "directo"
     },
-    "johann-sebastian-bach-weihnachtsoratorium-20-00-uhr": {
-      "title": "Johann Sebastian Bach - Weihnachtsoratorium 20:00 Uhr",
+    "klara-jager-wochenende": {
+      "title": "Klara Jäger Wochenende",
       "category": "directo"
     },
     "kirche": {
       "title": "Kirche",
-      "category": "directo"
-    },
-    "sabrina-gander-wochenende": {
-      "title": "Sabrina Gander Wochenende",
       "category": "directo"
     },
     "nina-voges-wochenende": {
@@ -165,27 +145,15 @@
       "label": "Miércoles",
       "programs": [
         {
-          "start": "06:00",
-          "end": "07:00",
-          "show_id": "klara-jager",
-          "live": false
-        },
-        {
           "start": "07:00",
-          "end": "12:00",
-          "show_id": "thomas-ohrner",
-          "live": false
-        },
-        {
-          "start": "12:00",
           "end": "13:00",
-          "show_id": "stefan-ibelshauser",
+          "show_id": "alexandra-berger",
           "live": false
         },
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "alexandra-berger",
+          "show_id": "klara-jager",
           "live": false
         },
         {
@@ -209,13 +177,13 @@
         {
           "start": "07:00",
           "end": "13:00",
-          "show_id": "heilig-abend-mit-thomas-ohrner",
+          "show_id": "alexandra-berger",
           "live": false
         },
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "heilig-abend-mit-alexandra-berger",
+          "show_id": "klara-jager",
           "live": false
         },
         {
@@ -239,13 +207,13 @@
         {
           "start": "07:00",
           "end": "13:00",
-          "show_id": "weihnachten-mit-stefan-ibelshauser",
+          "show_id": "sabrina-gander",
           "live": false
         },
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "weihnachten-mit-klara-jager",
+          "show_id": "nina-voges",
           "live": false
         },
         {
@@ -267,15 +235,15 @@
       "label": "Sábado",
       "programs": [
         {
-          "start": "07:00",
+          "start": "08:00",
           "end": "13:00",
-          "show_id": "weihnachten-mit-sabrina-gander",
+          "show_id": "sabrina-gander-wochenende",
           "live": false
         },
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "weihnachten-mit-klara-jager",
+          "show_id": "klara-jager-wochenende",
           "live": false
         },
         {
@@ -286,14 +254,8 @@
         },
         {
           "start": "19:00",
-          "end": "20:00",
+          "end": "22:00",
           "show_id": "klassik-radio-dreams",
-          "live": false
-        },
-        {
-          "start": "20:00",
-          "end": "23:00",
-          "show_id": "johann-sebastian-bach-weihnachtsoratorium-20-00-uhr",
           "live": false
         }
       ]

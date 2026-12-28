@@ -4,9 +4,9 @@
   "station_id": 20,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "source": "https://www.radioutopia.org.es/parrilla-2026/",
-  "notes": "Generado automáticamente desde https://www.radioutopia.org.es/parrilla-2026/ (snapshot 2026-12-27); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.radioutopia.org.es/parrilla-2026/ (snapshot 2026-12-28); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -180,6 +180,10 @@
     },
     "primera-segunda-y-tercera-semana-de-mes": {
       "title": "Primera, segunda y tercera semana de mes",
+      "category": "directo"
+    },
+    "lor-k-eterno-quincenal": {
+      "title": "Lor-K Eterno (Quincenal)",
       "category": "directo"
     },
     "planeta-musica": {
@@ -585,6 +589,12 @@
           "live": false
         },
         {
+          "start": "17:30",
+          "end": "18:30",
+          "show_id": "lor-k-eterno-quincenal",
+          "live": false
+        },
+        {
           "start": "19:00",
           "end": "20:00",
           "show_id": "descontrol-sonoro",
@@ -612,6 +622,12 @@
           "start": "00:00",
           "end": "01:00",
           "show_id": "planeta-musica",
+          "live": false
+        },
+        {
+          "start": "03:30",
+          "end": "04:30",
+          "show_id": "lor-k-eterno-quincenal",
           "live": false
         },
         {
