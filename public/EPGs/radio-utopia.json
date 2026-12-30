@@ -4,9 +4,9 @@
   "station_id": 20,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "source": "https://www.radioutopia.org.es/parrilla-2026/",
-  "notes": "Generado automáticamente desde https://www.radioutopia.org.es/parrilla-2026/ (snapshot 2026-12-29); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.radioutopia.org.es/parrilla-2026/ (snapshot 2026-12-30); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -156,6 +156,10 @@
     },
     "tertulia-de-utopicos": {
       "title": "Tertulia de Utópicos",
+      "category": "directo"
+    },
+    "clasicos-sin-etiqueta-quincenal": {
+      "title": "Clásicos Sin Etiqueta (Quincenal)",
       "category": "directo"
     },
     "la-linterna-de-diogenes": {
@@ -486,6 +490,12 @@
       "label": "Viernes",
       "programs": [
         {
+          "start": "00:00",
+          "end": "01:30",
+          "show_id": "clasicos-sin-etiqueta-quincenal",
+          "live": false
+        },
+        {
           "start": "02:00",
           "end": "03:00",
           "show_id": "4-gatos-al-fresco",
@@ -652,6 +662,12 @@
           "start": "10:00",
           "end": "11:30",
           "show_id": "una-semana-al-mes",
+          "live": false
+        },
+        {
+          "start": "12:00",
+          "end": "13:30",
+          "show_id": "clasicos-sin-etiqueta-quincenal",
           "live": false
         },
         {
