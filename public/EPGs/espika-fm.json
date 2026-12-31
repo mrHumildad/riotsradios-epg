@@ -4,10 +4,10 @@
   "station_id": 73,
   "schedule_type": "weekly",
   "timezone": "America/Montevideo",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "source": "https://colectivoespika.sejuntalagente.org/wp-content/uploads/2011/03/EspikaFM-Programacion.jpg",
   "contact": "espikafm@sejuntalagente.org",
-  "notes": "Generado automáticamente desde https://colectivoespika.sejuntalagente.org/wp-content/uploads/2011/03/EspikaFM-Programacion.jpg (snapshot 2026-12-30); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://colectivoespika.sejuntalagente.org/wp-content/uploads/2011/03/EspikaFM-Programacion.jpg (snapshot 2026-12-31); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -51,10 +51,6 @@
       "title": "Tango",
       "category": "directo"
     },
-    "no-cantos-comprometidos-cantos-comprometidos-cantos-comprome": {
-      "title": "no Cantos Comprometidos Cantos Comprometidos Cantos Comprometidos Cantos Comprometidos Cantos Comprometidos Cantos Comprometidos Cantos Comprometidos",
-      "category": "directo"
-    },
     "voces-del-cabildo": {
       "title": "Voces del Cabildo",
       "category": "directo"
@@ -87,12 +83,12 @@
       "title": "Rock 80 - 90",
       "category": "directo"
     },
-    "radio-mandinga": {
-      "title": "Radio Mandinga",
-      "category": "directo"
-    },
     "rock-ingles": {
       "title": "Rock Inglés",
+      "category": "directo"
+    },
+    "radio-mandinga": {
+      "title": "Radio Mandinga",
       "category": "directo"
     },
     "ultratech": {
@@ -103,16 +99,12 @@
       "title": "Aire Mojado",
       "category": "directo"
     },
-    "ecos-clandestino": {
-      "title": "Ecos Clandestino",
-      "category": "directo"
-    },
-    "cantos-comprometidos": {
-      "title": "Cantos Comprometidos",
-      "category": "directo"
-    },
     "copados-noche": {
       "title": "Copados Noche",
+      "category": "directo"
+    },
+    "ecos-clandestino": {
+      "title": "Ecos Clandestino",
       "category": "directo"
     },
     "tornillo": {
@@ -181,14 +173,8 @@
         },
         {
           "start": "08:00",
-          "end": "10:00",
-          "show_id": "tango",
-          "live": false
-        },
-        {
-          "start": "10:00",
           "end": "10:30",
-          "show_id": "no-cantos-comprometidos-cantos-comprometidos-cantos-comprome",
+          "show_id": "tango",
           "live": false
         },
         {
@@ -266,7 +252,7 @@
         {
           "start": "20:30",
           "end": "21:00",
-          "show_id": "radio-mandinga",
+          "show_id": "informativo-pulsar",
           "live": false
         },
         {
@@ -409,14 +395,8 @@
         },
         {
           "start": "20:00",
-          "end": "20:30",
-          "show_id": "rock-80-90-2",
-          "live": false
-        },
-        {
-          "start": "20:30",
           "end": "21:00",
-          "show_id": "informativo-pulsar",
+          "show_id": "rock-80-90-2",
           "live": false
         },
         {
@@ -434,7 +414,7 @@
         {
           "start": "22:00",
           "end": "22:30",
-          "show_id": "ecos-clandestino",
+          "show_id": "copados-noche",
           "live": false
         },
         {
@@ -493,14 +473,8 @@
         },
         {
           "start": "08:00",
-          "end": "10:00",
-          "show_id": "tango",
-          "live": false
-        },
-        {
-          "start": "10:00",
           "end": "10:30",
-          "show_id": "cantos-comprometidos",
+          "show_id": "tango",
           "live": false
         },
         {
@@ -578,18 +552,12 @@
         {
           "start": "22:00",
           "end": "22:30",
-          "show_id": "copados-noche",
+          "show_id": "distorsionados",
           "live": false
         },
         {
           "start": "22:30",
-          "end": "23:00",
-          "show_id": "reggae",
-          "live": false
-        },
-        {
-          "start": "23:00",
-          "end": "24:00",
+          "end": "23:30",
           "show_id": "reggae",
           "live": false
         }
@@ -637,14 +605,8 @@
         },
         {
           "start": "08:00",
-          "end": "10:00",
-          "show_id": "tango",
-          "live": false
-        },
-        {
-          "start": "10:00",
           "end": "10:30",
-          "show_id": "cantos-comprometidos",
+          "show_id": "tango",
           "live": false
         },
         {
@@ -704,7 +666,7 @@
         {
           "start": "20:00",
           "end": "21:00",
-          "show_id": "rock-80-90-2",
+          "show_id": "radio-mandinga",
           "live": false
         },
         {
@@ -715,14 +677,14 @@
         },
         {
           "start": "21:30",
-          "end": "22:00",
-          "show_id": "rock-ingles",
+          "end": "22:30",
+          "show_id": "ecos-clandestino",
           "live": false
         },
         {
-          "start": "22:00",
-          "end": "23:00",
-          "show_id": "distorsionados",
+          "start": "22:30",
+          "end": "23:30",
+          "show_id": "reggae",
           "live": false
         }
       ]
@@ -829,8 +791,14 @@
         },
         {
           "start": "21:00",
-          "end": "22:00",
+          "end": "21:30",
           "show_id": "informativo-pulsar",
+          "live": false
+        },
+        {
+          "start": "21:30",
+          "end": "22:30",
+          "show_id": "rock-ingles",
           "live": false
         }
       ]
@@ -925,8 +893,20 @@
         },
         {
           "start": "18:00",
-          "end": "19:00",
+          "end": "20:00",
           "show_id": "rock-80-90",
+          "live": false
+        },
+        {
+          "start": "20:00",
+          "end": "21:00",
+          "show_id": "rock-80-90-2",
+          "live": false
+        },
+        {
+          "start": "21:00",
+          "end": "22:00",
+          "show_id": "informativo-pulsar",
           "live": false
         }
       ]
