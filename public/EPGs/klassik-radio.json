@@ -4,9 +4,9 @@
   "station_id": 150,
   "schedule_type": "weekly",
   "timezone": "Europe/Berlin",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "source": "https://www.klassikradio.de/programm/",
-  "notes": "Generado automáticamente desde https://www.klassikradio.de/programm/ (snapshot 2026-12-31); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://www.klassikradio.de/programm/ (snapshot 2027-01-01); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -22,6 +22,30 @@
     }
   },
   "shows": {
+    "thomas-ohrner": {
+      "title": "Thomas Ohrner",
+      "category": "directo"
+    },
+    "stefan-ibelshauser": {
+      "title": "Stefan Ibelshäuser",
+      "category": "directo"
+    },
+    "musik-nonstop": {
+      "title": "Musik NonStop",
+      "category": "musica"
+    },
+    "furioso": {
+      "title": "Furioso",
+      "category": "directo"
+    },
+    "klassik-radio-dreams": {
+      "title": "Klassik Radio Dreams",
+      "category": "directo"
+    },
+    "stefan-ibelshauser-wochenende": {
+      "title": "Stefan Ibelshäuser Wochenende",
+      "category": "directo"
+    },
     "alexandra-berger": {
       "title": "Alexandra Berger",
       "category": "directo"
@@ -29,22 +53,6 @@
     "klara-jager": {
       "title": "Klara Jäger",
       "category": "directo"
-    },
-    "gesunde-stunde": {
-      "title": "Gesunde Stunde",
-      "category": "directo"
-    },
-    "klassik-radio-dreams": {
-      "title": "Klassik Radio Dreams",
-      "category": "directo"
-    },
-    "klassik-radio-spezial": {
-      "title": "Klassik Radio Spezial",
-      "category": "directo"
-    },
-    "musik-nonstop": {
-      "title": "Musik NonStop",
-      "category": "musica"
     },
     "sabrina-gander": {
       "title": "Sabrina Gander",
@@ -86,24 +94,36 @@
       "programs": [
         {
           "start": "07:00",
+          "end": "12:00",
+          "show_id": "thomas-ohrner",
+          "live": false
+        },
+        {
+          "start": "12:00",
           "end": "13:00",
-          "show_id": "alexandra-berger",
+          "show_id": "stefan-ibelshauser",
           "live": false
         },
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "klara-jager",
+          "show_id": "stefan-ibelshauser",
           "live": false
         },
         {
           "start": "18:00",
           "end": "19:00",
-          "show_id": "gesunde-stunde",
+          "show_id": "musik-nonstop",
           "live": false
         },
         {
           "start": "19:00",
+          "end": "20:00",
+          "show_id": "furioso",
+          "live": false
+        },
+        {
+          "start": "20:00",
           "end": "22:00",
           "show_id": "klassik-radio-dreams",
           "live": false
@@ -116,24 +136,36 @@
       "programs": [
         {
           "start": "07:00",
+          "end": "12:00",
+          "show_id": "thomas-ohrner",
+          "live": false
+        },
+        {
+          "start": "12:00",
           "end": "13:00",
-          "show_id": "alexandra-berger",
+          "show_id": "stefan-ibelshauser",
           "live": false
         },
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "klara-jager",
+          "show_id": "stefan-ibelshauser",
           "live": false
         },
         {
           "start": "18:00",
           "end": "19:00",
-          "show_id": "klassik-radio-spezial",
+          "show_id": "musik-nonstop",
           "live": false
         },
         {
           "start": "19:00",
+          "end": "20:00",
+          "show_id": "furioso",
+          "live": false
+        },
+        {
+          "start": "20:00",
           "end": "22:00",
           "show_id": "klassik-radio-dreams",
           "live": false
@@ -146,24 +178,36 @@
       "programs": [
         {
           "start": "07:00",
+          "end": "12:00",
+          "show_id": "thomas-ohrner",
+          "live": false
+        },
+        {
+          "start": "12:00",
           "end": "13:00",
-          "show_id": "alexandra-berger",
+          "show_id": "stefan-ibelshauser",
           "live": false
         },
         {
           "start": "13:00",
           "end": "18:00",
-          "show_id": "klara-jager",
+          "show_id": "stefan-ibelshauser-wochenende",
           "live": false
         },
         {
           "start": "18:00",
           "end": "19:00",
-          "show_id": "klassik-radio-spezial",
+          "show_id": "musik-nonstop",
           "live": false
         },
         {
           "start": "19:00",
+          "end": "20:00",
+          "show_id": "furioso",
+          "live": false
+        },
+        {
+          "start": "20:00",
           "end": "22:00",
           "show_id": "klassik-radio-dreams",
           "live": false

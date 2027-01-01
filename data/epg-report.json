@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-31T12:42:47.654Z",
+  "generated_at": "2027-01-01T13:10:02.366Z",
   "raw_dir": "data/raw",
   "out_dir": "public/EPGs",
   "html_only": true,
   "summary": {
     "stations": 41,
     "ok": 33,
-    "partial": 6,
-    "failed": 2,
+    "partial": 5,
+    "failed": 3,
     "skipped": 0,
     "extracted": 3186,
     "programmes": 2783,
-    "shows": 1181,
+    "shows": 1185,
     "missingTitles": 2,
     "invalidTimes": 18,
     "duplicates": 383,
-    "gaps": 636,
-    "gapMinutes": 130178,
+    "gaps": 635,
+    "gapMinutes": 129968,
     "overlapsClipped": 74
   },
   "stations": [
@@ -30,8 +30,8 @@
       "file": "radio-contrabanda.json",
       "confidence": 0.98,
       "stats": {
-        "extracted": 181,
-        "kept": 181,
+        "extracted": 179,
+        "kept": 179,
         "uniqueShows": 37,
         "missingTitles": 0,
         "invalidTimes": 0,
@@ -46,12 +46,12 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (84453 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (84530 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
         "strategy tabs: 0 programmes / 0 days — 7 day tabs, no matching 7-panel container",
-        "strategy columns: 181 programmes / 7 days — 7 day columns",
+        "strategy columns: 179 programmes / 7 days — 7 day columns",
         "strategy sections: 156 programmes / 7 days — 7 day headings",
         "strategy item-list: 25 programmes / 1 days — 26 item children",
         "strategy show-cards: 0 programmes / 0 days — no day+hours schedule cards",
@@ -92,7 +92,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (63046 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (63046 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -103,7 +103,7 @@
         "strategy show-cards: 0 programmes / 0 days — no day+hours schedule cards",
         "strategy day-ranges: 0 programmes / 0 days — no day+range lines",
         "strategy linear: 120 programmes / 5 days — linear text, 5 day headings",
-        "strategy single-day: 120 programmes / 1 days — single day assumed thursday (120 entries)"
+        "strategy single-day: 120 programmes / 1 days — single day assumed friday (120 entries)"
       ],
       "suggested_epg_file": "radio-arrebato.json"
     },
@@ -179,7 +179,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (72264 bytes, utf-8), language hint es, fallback day saturday",
+        "snapshot latest.html (72264 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -226,7 +226,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (109131 bytes, utf-8), language hint it, fallback day thursday",
+        "snapshot latest.html (109129 bytes, utf-8), language hint it, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -252,12 +252,12 @@
       "file": "radio-bip.json",
       "confidence": 0.98,
       "stats": {
-        "extracted": 27,
+        "extracted": 28,
         "kept": 23,
         "uniqueShows": 10,
         "missingTitles": 0,
         "invalidTimes": 0,
-        "duplicates": 4,
+        "duplicates": 5,
         "overlapsClipped": 0,
         "gapCount": 24,
         "gapMinutes": 9030,
@@ -267,25 +267,26 @@
         "monday: 4 gap(s), 1290 min (00:00-12:00, 12:30-16:00, 16:30-17:00, …)",
         "tuesday: 4 gap(s), 1200 min (00:00-12:00, 12:30-16:00, 18:30-20:30, …)",
         "wednesday: 4 gap(s), 1350 min (00:00-12:00, 12:30-16:00, 16:30-18:00, …)",
-        "thursday 12:00: duplicate start (kept \"Edition Informative de la Journée – Direct\", dropped \"Edition Informative de la Journée – Direct\")",
-        "thursday 16:00: duplicate start (kept \"Edition Informative de la Journée – Rediffusion\", dropped \"Edition Informative de la Journée – Rediffusion\")",
-        "thursday 18:00: duplicate start (kept \"Edition Informative de la Journée – Rediffusion\", dropped \"Edition Informative de la Journée – Rediffusion\")",
-        "thursday 18:30: duplicate start (kept \"Graffitis sur les murs du silence – Direct\", dropped \"Graffitis sur les murs du silence – Direct\")",
         "thursday: 4 gap(s), 1260 min (00:00-12:00, 12:30-16:00, 16:30-18:00, …)",
+        "friday 12:00: duplicate start (kept \"Edition Informative de la Journée – Direct\", dropped \"Edition Informative de la Journée – Direct\")",
+        "friday 16:00: duplicate start (kept \"Edition Informative de la Journée – Rediffusion\", dropped \"Edition Informative de la Journée – Rediffusion\")",
+        "friday 17:00: duplicate start (kept \"Bla bla bla … lecture\", dropped \"Bla bla bla … lecture\")",
+        "friday 18:00: duplicate start (kept \"Edition Informative de la Journée – Rediffusion\", dropped \"Edition Informative de la Journée – Rediffusion\")",
+        "friday 18:30: duplicate start (kept \"Les colères du vendredi – Direct\", dropped \"Les colères du vendredi – Direct\")",
         "friday: 4 gap(s), 1200 min (00:00-12:00, 12:30-16:00, 16:30-17:00, …)",
         "saturday: 2 gap(s), 1350 min (00:00-13:30, 15:00-24:00)",
         "sunday: 2 gap(s), 1380 min (00:00-10:00, 11:00-24:00)"
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (144869 bytes, utf-8), language hint fr, fallback day thursday",
+        "snapshot latest.html (146025 bytes, utf-8), language hint fr, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
         "strategy tabs: 0 programmes / 0 days — 7 day tabs, no matching 7-panel container",
         "strategy columns: 0 programmes / 0 days — 0 columns but only 0 blocks",
-        "strategy sections: 27 programmes / 7 days — 15 day headings",
-        "strategy item-list: 27 programmes / 1 days — 8 item children",
+        "strategy sections: 28 programmes / 7 days — 15 day headings",
+        "strategy item-list: 28 programmes / 1 days — 8 item children",
         "strategy show-cards: 0 programmes / 0 days — no day+hours schedule cards",
         "strategy day-ranges: 0 programmes / 0 days — no day+range lines",
         "strategy linear: 5 programmes / 5 days — linear text, 5 day headings",
@@ -342,30 +343,31 @@
       "stats": {
         "extracted": 22,
         "kept": 22,
-        "uniqueShows": 19,
+        "uniqueShows": 21,
         "missingTitles": 0,
         "invalidTimes": 0,
         "duplicates": 0,
         "overlapsClipped": 0,
-        "gapCount": 0,
-        "gapMinutes": 0,
+        "gapCount": 1,
+        "gapMinutes": 60,
         "daysWithPrograms": 1
       },
       "warnings": [
-        "no programmes extracted for: monday, tuesday, wednesday, friday, saturday, sunday",
+        "friday: 1 gap(s), 60 min (23:00-24:00)",
+        "no programmes extracted for: monday, tuesday, wednesday, thursday, saturday, sunday",
         "only one day extracted (the source may show only the active day)",
         "partial extraction: review the strategy diagnostics before publishing this guide"
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (1282220 bytes, utf-8), language hint de, fallback day thursday",
+        "snapshot latest.html (1283243 bytes, utf-8), language hint de, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
         "strategy tabs: 0 programmes / 0 days — 0 day labels",
         "strategy columns: 0 programmes / 0 days — 0 day columns",
         "strategy sections: 0 programmes / 0 days — no day headings",
-        "strategy item-list: 22 programmes / 1 days — 22 item children",
+        "strategy item-list: 22 programmes / 1 days — 24 item children",
         "strategy show-cards: 0 programmes / 0 days — no day+hours schedule cards",
         "strategy day-ranges: 0 programmes / 0 days — no day+range lines",
         "strategy linear: 0 programmes / 0 days — linear text, no day headings",
@@ -446,7 +448,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (717121 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (718449 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 105 programmes / 7 days — table #0 of 84",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -490,7 +492,7 @@
         "extraction produced only 1 usable programme(s)"
       ],
       "diagnostics": [
-        "snapshot latest.html (289339 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (289370 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 1 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -537,7 +539,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (47626 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (47626 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 62 programmes / 7 days — table #0 of 1",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -584,7 +586,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (56530 bytes, utf-8), language hint fr, fallback day thursday",
+        "snapshot latest.html (56530 bytes, utf-8), language hint fr, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 8 tables, none with a day header + time rows",
         "strategy nested-columns: 66 programmes / 7 days — nested day tables under a 7-day header",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -631,7 +633,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (2534772 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (2534757 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 150 programmes / 7 days — table #0 of 67",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -699,7 +701,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.json (185265 bytes, json)",
+        "snapshot latest.json (185169 bytes, json)",
         "sapo schedule: 142 programmes — 7 day blocks"
       ],
       "suggested_epg_file": "radio-vallekas.json"
@@ -785,18 +787,18 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (139196 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (139083 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 8 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 135 programmes / 7 days — hour rail + 7 day columns",
         "strategy tabs: 0 programmes / 0 days — 0 day labels",
         "strategy columns: 0 programmes / 0 days — 0 columns but only 0 blocks",
         "strategy sections: 1 programmes / 1 days — 14 day headings",
-        "strategy item-list: 20 programmes / 1 days — 20 item children",
+        "strategy item-list: 21 programmes / 1 days — 21 item children",
         "strategy show-cards: 6 programmes / 3 days — 6 day+hours schedule cards",
         "strategy day-ranges: 0 programmes / 0 days — no day+range lines",
-        "strategy linear: 30 programmes / 2 days — linear text, 2 day headings",
-        "strategy single-day: 30 programmes / 1 days — single day assumed thursday (30 entries)"
+        "strategy linear: 31 programmes / 2 days — linear text, 2 day headings",
+        "strategy single-day: 31 programmes / 1 days — single day assumed friday (31 entries)"
       ],
       "suggested_epg_file": "radio-almaina.json"
     },
@@ -839,7 +841,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (56202 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (56202 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 105 programmes / 7 days — table #0 of 1",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -886,12 +888,12 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (29157 bytes, utf-8), language hint it, fallback day thursday",
+        "snapshot latest.html (26574 bytes, utf-8), language hint it, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 7 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
         "strategy tabs: 0 programmes / 0 days — 0 day labels",
-        "strategy columns: 0 programmes / 0 days — 0 columns but only 0 blocks",
+        "strategy columns: 0 programmes / 0 days — 2 day columns",
         "strategy sections: 79 programmes / 7 days — 7 day headings",
         "strategy item-list: 13 programmes / 1 days — 13 item children",
         "strategy show-cards: 0 programmes / 0 days — no day+hours schedule cards",
@@ -909,29 +911,28 @@
       "status": "partial",
       "strategy": "item-list",
       "file": "radio-blackout.json",
-      "confidence": 0.41666666666666663,
+      "confidence": 0.43333333333333335,
       "stats": {
         "extracted": 11,
-        "kept": 10,
-        "uniqueShows": 10,
+        "kept": 11,
+        "uniqueShows": 11,
         "missingTitles": 0,
         "invalidTimes": 0,
-        "duplicates": 1,
+        "duplicates": 0,
         "overlapsClipped": 0,
         "gapCount": 2,
-        "gapMinutes": 660,
+        "gapMinutes": 570,
         "daysWithPrograms": 1
       },
       "warnings": [
-        "thursday 21:30: duplicate start (kept \"Pregio\", dropped \"2° e 4° giovedì del mese\")",
-        "thursday: 2 gap(s), 660 min (00:00-09:00, 11:00-13:00)",
-        "no programmes extracted for: monday, tuesday, wednesday, friday, saturday, sunday",
+        "friday: 2 gap(s), 570 min (00:00-09:00, 18:30-19:00)",
+        "no programmes extracted for: monday, tuesday, wednesday, thursday, saturday, sunday",
         "only one day extracted (the source may show only the active day)",
         "partial extraction: review the strategy diagnostics before publishing this guide"
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (509268 bytes, utf-8), language hint it, fallback day thursday",
+        "snapshot latest.html (508543 bytes, utf-8), language hint it, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -978,7 +979,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (91769 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (91795 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 9 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1025,7 +1026,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (71420 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (71420 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1036,7 +1037,7 @@
         "strategy show-cards: 0 programmes / 0 days — no day+hours schedule cards",
         "strategy day-ranges: 0 programmes / 0 days — no day+range lines",
         "strategy linear: 44 programmes / 7 days — linear text, 7 day headings",
-        "strategy single-day: 30 programmes / 1 days — single day assumed thursday (30 entries)"
+        "strategy single-day: 30 programmes / 1 days — single day assumed friday (30 entries)"
       ],
       "suggested_epg_file": "ahijuna.json"
     },
@@ -1074,7 +1075,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (114596 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (114596 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1161,7 +1162,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (556799 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (556799 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1172,7 +1173,7 @@
         "strategy show-cards: 26 programmes / 7 days — 26 day+hours schedule cards",
         "strategy day-ranges: 6 programmes / 4 days — 6 day+range lines over 4 days",
         "strategy linear: 8 programmes / 2 days — linear text, 2 day headings",
-        "strategy single-day: 12 programmes / 1 days — single day assumed thursday (12 entries)"
+        "strategy single-day: 12 programmes / 1 days — single day assumed friday (12 entries)"
       ],
       "suggested_epg_file": "mochileros.json"
     },
@@ -1200,7 +1201,7 @@
       "warnings": [],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (88197 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (88197 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 168 programmes / 7 days — table #0 of 1",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1322,7 +1323,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (408504 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (408504 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 1 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1333,7 +1334,7 @@
         "strategy show-cards: 1 programmes / 1 days — 1 day+hours schedule cards",
         "strategy day-ranges: 3 programmes / 3 days — 3 day+range lines over 3 days",
         "strategy linear: 155 programmes / 5 days — linear text, no day headings",
-        "strategy single-day: 45 programmes / 1 days — single day assumed thursday (45 entries)"
+        "strategy single-day: 45 programmes / 1 days — single day assumed friday (45 entries)"
       ],
       "suggested_epg_file": "cuac-fm.json"
     },
@@ -1377,7 +1378,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (117192 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (117192 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 20 programmes / 6 days — table #0 of 1",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1426,7 +1427,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (339644 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (339644 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 31 programmes / 7 days — table #0 of 1",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1469,7 +1470,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (123277 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (123536 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1480,7 +1481,7 @@
         "strategy show-cards: 0 programmes / 0 days — no day+hours schedule cards",
         "strategy day-ranges: 0 programmes / 0 days — no day+range lines",
         "strategy linear: 118 programmes / 7 days — linear text, 7 day headings",
-        "strategy single-day: 118 programmes / 1 days — single day assumed thursday (118 entries)"
+        "strategy single-day: 118 programmes / 1 days — single day assumed friday (118 entries)"
       ],
       "suggested_epg_file": "eco-leganes.json"
     },
@@ -1640,7 +1641,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (520258 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (520258 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 70 programmes / 7 days — table #0 of 34",
         "strategy nested-columns: 10 programmes / 7 days — nested day tables under a 7-day header",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1735,7 +1736,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (550029 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (549988 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 74 programmes / 7 days — table #0 of 29",
         "strategy nested-columns: 10 programmes / 6 days — nested day tables under a 7-day header",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1802,7 +1803,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (478785 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (478785 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1849,7 +1850,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (64792 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (64792 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1900,7 +1901,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (211811 bytes, utf-8), language hint es, fallback day thursday",
+        "snapshot latest.html (211811 bytes, utf-8), language hint es, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -1911,7 +1912,7 @@
         "strategy show-cards: 0 programmes / 0 days — no day+hours schedule cards",
         "strategy day-ranges: 47 programmes / 7 days — 47 day+range lines over 7 days",
         "strategy linear: 0 programmes / 0 days — linear text, no day headings",
-        "strategy single-day: 24 programmes / 1 days — single day assumed thursday (24 entries)"
+        "strategy single-day: 24 programmes / 1 days — single day assumed friday (24 entries)"
       ],
       "suggested_epg_file": "radio-kolor.json"
     },
@@ -1925,9 +1926,9 @@
       "file": "klassik-radio.json",
       "confidence": 0.98,
       "stats": {
-        "extracted": 30,
-        "kept": 30,
-        "uniqueShows": 14,
+        "extracted": 36,
+        "kept": 36,
+        "uniqueShows": 16,
         "missingTitles": 0,
         "invalidTimes": 0,
         "duplicates": 0,
@@ -1947,19 +1948,19 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (298122 bytes, utf-8), language hint de, fallback day monday",
+        "snapshot latest.html (325306 bytes, utf-8), language hint de, fallback day monday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
         "strategy tabs: 0 programmes / 0 days — 0 day labels",
         "strategy columns: 0 programmes / 0 days — 2 day columns",
         "strategy sections: 0 programmes / 0 days — 7 day headings but no programmes under them",
-        "strategy item-list: 30 programmes / 1 days — 7 item children",
+        "strategy item-list: 36 programmes / 1 days — 7 item children",
         "strategy show-cards: 0 programmes / 0 days — no day+hours schedule cards",
         "strategy day-ranges: 0 programmes / 0 days — no day+range lines",
-        "strategy linear: 30 programmes / 1 days — linear text, 1 day headings",
-        "strategy single-day: 0 programmes / 0 days — only 30 time-coded lines (1 titles)",
-        "strategy embedded-json: 30 programmes / 7 days — 2 day collection(s)"
+        "strategy linear: 36 programmes / 1 days — linear text, 1 day headings",
+        "strategy single-day: 0 programmes / 0 days — only 36 time-coded lines (1 titles)",
+        "strategy embedded-json: 36 programmes / 7 days — 2 day collection(s)"
       ],
       "suggested_epg_file": "klassik-radio.json"
     },
@@ -2070,7 +2071,7 @@
       ],
       "errors": [],
       "diagnostics": [
-        "snapshot latest.html (334689 bytes, utf-8), language hint en, fallback day thursday",
+        "snapshot latest.html (334689 bytes, utf-8), language hint en, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
@@ -2081,7 +2082,7 @@
         "strategy show-cards: 0 programmes / 0 days — no day+hours schedule cards",
         "strategy day-ranges: 0 programmes / 0 days — no day+range lines",
         "strategy linear: 23 programmes / 1 days — linear text, 1 day headings",
-        "strategy single-day: 24 programmes / 1 days — single day assumed thursday (24 entries)",
+        "strategy single-day: 24 programmes / 1 days — single day assumed friday (24 entries)",
         "strategy day-pages: 182 programmes / 7 days — 7 day page(s), 7 day(s)"
       ],
       "suggested_epg_file": "serenade-radio.json"
@@ -2091,44 +2092,37 @@
       "name": "Tiri 2",
       "source": "https://tiri2.webradiosite.com/scheduling/",
       "format": "html",
-      "status": "partial",
-      "strategy": "item-list",
-      "file": "tiri-2.json",
-      "confidence": 0.3333333333333333,
-      "stats": {
-        "extracted": 5,
-        "kept": 5,
-        "uniqueShows": 1,
-        "missingTitles": 0,
-        "invalidTimes": 0,
-        "duplicates": 0,
-        "overlapsClipped": 0,
-        "gapCount": 2,
-        "gapMinutes": 180,
-        "daysWithPrograms": 1
-      },
-      "warnings": [
-        "thursday: 2 gap(s), 180 min (00:00-02:00, 23:00-24:00)",
-        "no programmes extracted for: monday, tuesday, wednesday, friday, saturday, sunday",
-        "only one day extracted (the source may show only the active day)",
-        "partial extraction: review the strategy diagnostics before publishing this guide"
+      "status": "failed",
+      "strategy": null,
+      "file": null,
+      "confidence": 0,
+      "stats": {},
+      "warnings": [],
+      "errors": [
+        "no weekly schedule could be extracted"
       ],
-      "errors": [],
       "diagnostics": [
-        "snapshot latest.html (59108 bytes, utf-8), language hint en, fallback day thursday",
+        "snapshot latest.html (57588 bytes, utf-8), language hint en, fallback day saturday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
         "strategy tabs: 0 programmes / 0 days — 7 day tabs, no matching 7-panel container",
         "strategy columns: 0 programmes / 0 days — 0 day columns",
         "strategy sections: 0 programmes / 0 days — 14 day headings but no programmes under them",
-        "strategy item-list: 5 programmes / 1 days — 6 item children",
+        "strategy item-list: 0 programmes / 0 days — 5 item children",
         "strategy show-cards: 0 programmes / 0 days — no day+hours schedule cards",
         "strategy day-ranges: 0 programmes / 0 days — no day+range lines",
         "strategy linear: 0 programmes / 0 days — linear text, 0 day headings",
-        "strategy single-day: 0 programmes / 0 days — only 0 time-coded lines (0 titles)"
+        "strategy single-day: 0 programmes / 0 days — only 1 time-coded lines (1 titles)",
+        "day page friday.html: no programmes",
+        "day page monday.html: no programmes",
+        "day page saturday.html: no programmes",
+        "day page sunday.html: no programmes",
+        "day page thursday.html: no programmes",
+        "day page tuesday.html: no programmes",
+        "day page wednesday.html: no programmes"
       ],
-      "suggested_epg_file": "tiri-2.json"
+      "suggested_epg_file": null
     },
     {
       "id": 157,
@@ -2145,7 +2139,7 @@
         "no weekly schedule could be extracted"
       ],
       "diagnostics": [
-        "snapshot latest.html (15456 bytes, utf-8), language hint en, fallback day thursday",
+        "snapshot latest.html (15456 bytes, utf-8), language hint en, fallback day friday",
         "strategy tables: 0 programmes / 0 days — 0 tables, none with a day header + time rows",
         "strategy nested-columns: 0 programmes / 0 days — no nested day tables",
         "strategy hour-rail: 0 programmes / 0 days — no hour-rail column layout",
