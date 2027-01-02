@@ -4,9 +4,9 @@
   "station_id": 23,
   "schedule_type": "weekly",
   "timezone": "Europe/Madrid",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "source": "https://radioalmaina.org/programacion/",
-  "notes": "Generado automáticamente desde https://radioalmaina.org/programacion/ (snapshot 2027-01-01); revisar data/epg-report.json.",
+  "notes": "Generado automáticamente desde https://radioalmaina.org/programacion/ (snapshot 2027-01-02); revisar data/epg-report.json.",
   "generator": "scripts/convert-raw-epg.mjs",
   "metadata": {
     "categories": {
@@ -102,8 +102,8 @@
       "title": "La Hora del Tedio",
       "category": "directo"
     },
-    "talento-malgastado": {
-      "title": "Talento Malgastado",
+    "pendulum": {
+      "title": "Pendulum",
       "category": "directo"
     },
     "rockeando": {
@@ -346,10 +346,6 @@
       "title": "El Pájaro Observador",
       "category": "directo"
     },
-    "materia-prima": {
-      "title": "Materia Prima",
-      "category": "directo"
-    },
     "despues-de-la-fiebre-del-oro": {
       "title": "Después de la Fiebre del Oro",
       "category": "directo"
@@ -567,60 +563,60 @@
         {
           "start": "08:00",
           "end": "09:00",
-          "show_id": "talento-malgastado",
-          "live": false
-        },
-        {
-          "start": "09:00",
-          "end": "10:00",
-          "show_id": "rockeando",
+          "show_id": "pendulum",
           "live": false
         },
         {
           "start": "10:00",
           "end": "11:00",
-          "show_id": "barrio-canino-post-apocalipsis-nau",
+          "show_id": "rockeando",
           "live": false
         },
         {
           "start": "11:00",
           "end": "12:00",
-          "show_id": "mundofonias",
+          "show_id": "barrio-canino-post-apocalipsis-nau",
           "live": false
         },
         {
           "start": "12:00",
           "end": "13:00",
-          "show_id": "de-raiz",
+          "show_id": "mundofonias",
           "live": false
         },
         {
           "start": "13:00",
           "end": "14:00",
-          "show_id": "hardcore-radikal",
+          "show_id": "de-raiz",
           "live": false
         },
         {
           "start": "14:00",
           "end": "15:00",
-          "show_id": "radio-hortigas-tofus-2-furious",
+          "show_id": "hardcore-radikal",
           "live": false
         },
         {
           "start": "15:00",
           "end": "16:00",
-          "show_id": "el-universo-en-duda",
+          "show_id": "radio-hortigas-tofus-2-furious",
           "live": false
         },
         {
           "start": "16:00",
           "end": "17:00",
-          "show_id": "skandalo-en-las-ondas",
+          "show_id": "el-universo-en-duda",
           "live": false
         },
         {
           "start": "17:00",
           "end": "18:00",
+          "show_id": "skandalo-en-las-ondas",
+          "live": false
+        },
+        {
+          "start": "18:00",
+          "end": "19:00",
           "show_id": "musicas-sin-prejuicios",
           "live": false
         }
@@ -1125,7 +1121,7 @@
         {
           "start": "19:00",
           "end": "20:00",
-          "show_id": "materia-prima",
+          "show_id": "pendulum",
           "live": false
         },
         {
